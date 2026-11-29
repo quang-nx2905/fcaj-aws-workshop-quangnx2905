@@ -44,7 +44,7 @@ Tác động của đề xuất sẽ được đo trong phạm vi thử nghiệm
 
 ## 3. Kiến trúc giải pháp
 
-![Sơ đồ kiến trúc AWS của Tindy, từ CloudFront và ECS Fargate đến PostgreSQL, quét PDF và trích xuất hồ sơ](/images/2-Proposal/tindy-architecture.png)
+{{< architecture-image src="images/2-Proposal/tindy-architecture.png" alt="Sơ đồ kiến trúc AWS của Tindy, từ CloudFront và ECS Fargate đến PostgreSQL, quét PDF và trích xuất hồ sơ" >}}
 
 *Sơ đồ kiến trúc Tindy dùng cho đề xuất. Phần dưới diễn giải các điểm đánh số theo cấu hình và mã nguồn trong repository.*
 

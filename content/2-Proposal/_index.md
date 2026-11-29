@@ -44,7 +44,7 @@ The trial will measure the value of these workflows. For recruitment, record the
 
 ## 3. Solution Architecture
 
-![Tindy AWS architecture showing CloudFront, ECS Fargate, PostgreSQL, PDF scanning, and profile extraction](/images/2-Proposal/tindy-architecture.png)
+{{< architecture-image src="images/2-Proposal/tindy-architecture.png" alt="Tindy AWS architecture showing CloudFront, ECS Fargate, PostgreSQL, PDF scanning, and profile extraction" >}}
 
 *Tindy architecture diagram for the proposal. The numbered walkthrough below reflects the repository configuration and application code.*
 
