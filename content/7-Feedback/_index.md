@@ -1,6 +1,6 @@
 ---
 title: "Sharing and Feedback"
-date: 2024-01-01
+date: 2026-11-29
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
@@ -15,33 +15,30 @@ pre: " <b> 7. </b> "
 ### Overall Evaluation
 
 **1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+The FCAJ working environment is friendly, open, and suitable for learning. I felt comfortable asking questions and discussing technical problems with other members. The program also gave me enough independence to organize my tasks and improve my work step by step. More regular social or team-bonding activities would make communication between members even stronger.
 
 **2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+My mentor provided clear explanations when I had difficulties with AWS services, project architecture, or implementation details. I appreciated being encouraged to investigate problems and propose solutions before receiving further guidance. The team admin also helped with schedules, documents, and program-related communication, which made the internship easier to follow.
 
 **3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+The internship was closely related to my software engineering background. Working on Tindy allowed me to apply React, TypeScript, API integration, CORS, rate limiting, databases, and cloud deployment in a practical project. I also had the opportunity to learn and work directly with AWS Cloud services such as S3, CloudFront, ECS Fargate, RDS, IAM, and Amazon Bedrock. At the same time, AWS infrastructure and cloud architecture introduced me to areas that are difficult to learn fully through university courses alone.
+Through this practical experience, I also developed new Cloud skills and learned how to use and combine AWS services to deploy and operate applications more effectively.
 
 **4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+The program helped me build practical skills in AWS Cloud Practitioner concepts, CloudFormation, S3, CloudFront, ECS Fargate, RDS, IAM, Amazon Bedrock, and monitoring. I also improved my ability to read technical documentation, maintain bilingual worklogs, explain architecture, test application flows, and communicate progress. These experiences gave me a clearer direction for developing as a frontend and cloud-oriented software engineer.
 
 **5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+The team culture is respectful and supportive. Members are willing to share knowledge and help each other when a technical issue is difficult to resolve. I also had opportunities to join technical events and team activities, which helped me feel more connected to the FCAJ community. As an intern, I felt that my questions and contributions were taken seriously.
 
 **6. Internship Policies / Benefits**  
 The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
 
 ---
 
-### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
+### Satisfaction, Recommendation & Expectations
 
----
+I am very satisfied with my internship experience at the company. The friendly working environment, supportive mentor, practical AWS projects, and opportunities to participate in technical events helped me grow both technically and professionally. I especially appreciated being trusted to explore solutions independently while still receiving guidance whenever I needed it.
 
-### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+I would definitely recommend this internship program to my friends. It is a suitable environment for students who want to gain practical experience, learn about AWS Cloud and Generative AI, work with a supportive team, and better understand their future career direction. I would be happy to continue participating in this program in the future and hope AWS will continue creating opportunities for interns to learn and contribute to real projects.
+
+I sincerely thank AWS and the AWS team for supporting me and giving me such a wonderful OJT experience.

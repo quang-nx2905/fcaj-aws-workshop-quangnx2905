@@ -1,6 +1,6 @@
 ---
 title: "Chia sẻ, đóng góp ý kiến"
-date: 2024-01-01
+date: 2026-11-29
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
@@ -14,31 +14,29 @@ pre: " <b> 7. </b> "
 ### Đánh giá chung
 
 **1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Các thành viên trong FCAJ luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi giao lưu hoặc team bonding để mọi người hiểu nhau hơn.
+Môi trường làm việc tại FCAJ thân thiện, cởi mở và phù hợp cho việc học hỏi. Em cảm thấy thoải mái khi đặt câu hỏi và trao đổi các vấn đề kỹ thuật với các thành viên khác. Chương trình cũng cho em đủ sự chủ động để tự sắp xếp công việc và cải thiện từng bước. Nếu có thêm các buổi giao lưu hoặc team bonding định kỳ, sự kết nối giữa các thành viên sẽ còn tốt hơn.
 
 **2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
+Mentor giải thích rõ ràng khi em gặp khó khăn với AWS services, kiến trúc dự án hoặc các chi tiết triển khai. Em đánh giá cao việc được khuyến khích tự tìm hiểu nguyên nhân và đề xuất giải pháp trước khi nhận thêm hướng dẫn. Team admin cũng hỗ trợ về lịch trình, tài liệu và thông tin của chương trình, giúp kỳ thực tập diễn ra thuận lợi hơn.
 
 **3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
+Công việc trong kỳ thực tập phù hợp với nền tảng kỹ thuật phần mềm của em. Khi làm việc với Tindy, em có cơ hội áp dụng React, TypeScript, tích hợp API, CORS, rate limiting, cơ sở dữ liệu và triển khai cloud vào một dự án thực tế. Em cũng được học và trực tiếp làm việc với các AWS Cloud services như S3, CloudFront, ECS Fargate, RDS, IAM và Amazon Bedrock. Bên cạnh đó, AWS infrastructure và cloud architecture cũng mở rộng kiến thức mà em khó có thể học đầy đủ chỉ qua các môn ở trường.
+Thông qua công việc thực tế, em còn học thêm nhiều kỹ năng mới về Cloud và cách sử dụng, kết hợp các dịch vụ AWS để triển khai và vận hành ứng dụng hiệu quả hơn.
 
 **4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
+Chương trình giúp em phát triển kiến thức thực tế về AWS Cloud Practitioner, CloudFormation, S3, CloudFront, ECS Fargate, RDS, IAM, Amazon Bedrock và monitoring. Em cũng cải thiện khả năng đọc tài liệu kỹ thuật, duy trì worklog song ngữ, trình bày kiến trúc, kiểm thử các luồng ứng dụng và báo cáo tiến độ. Những trải nghiệm này giúp em định hướng rõ hơn trên con đường trở thành kỹ sư phần mềm thiên về frontend và cloud.
 
 **5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
+Văn hóa của team tôn trọng và hỗ trợ lẫn nhau. Các thành viên sẵn sàng chia sẻ kiến thức và hỗ trợ khi một vấn đề kỹ thuật khó giải quyết. Em cũng có cơ hội tham gia các sự kiện kỹ thuật và hoạt động của team, nhờ đó cảm thấy gắn kết hơn với cộng đồng FCAJ. Dù là thực tập sinh, em vẫn cảm thấy câu hỏi và đóng góp của mình được lắng nghe.
 
 **6. Chính sách / phúc lợi cho thực tập sinh**  
 Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi đào tạo nội bộ là một điểm cộng lớn.
 
 
-### Một số câu hỏi khác
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
+### Mức độ hài lòng, giới thiệu & mong muốn
 
+Em rất hài lòng với trải nghiệm thực tập tại công ty. Môi trường làm việc thân thiện, mentor hỗ trợ tận tình, các dự án AWS thực tế và cơ hội tham gia những sự kiện kỹ thuật đã giúp em phát triển cả về chuyên môn lẫn kỹ năng làm việc. Em đặc biệt đánh giá cao việc được tin tưởng tự tìm hiểu và đề xuất giải pháp, đồng thời vẫn nhận được hướng dẫn khi cần thiết.
 
-### Đề xuất & mong muốn
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-- Góp ý khác (tự do chia sẻ):
+Em chắc chắn sẽ giới thiệu chương trình thực tập này cho bạn bè. Đây là môi trường phù hợp cho sinh viên muốn tích lũy kinh nghiệm thực tế, học về AWS Cloud và Generative AI, làm việc cùng một team hỗ trợ tốt và hiểu rõ hơn về định hướng nghề nghiệp trong tương lai. Em mong muốn được tiếp tục tham gia chương trình này trong tương lai và hy vọng AWS sẽ tiếp tục tạo thêm cơ hội để thực tập sinh học hỏi, đóng góp vào các dự án thực tế, các buổi chia sẻ kỹ thuật và hoạt động cộng đồng.
+
+Em chân thành cảm ơn AWS và đội ngũ AWS đã hỗ trợ, đồng hành và giúp em có một kỳ OJT thật tuyệt vời.
