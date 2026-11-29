@@ -81,10 +81,6 @@ I attended the kickoff in person at Bitexco Financial Tower. The AI agent exerci
 
 *Group photo in the Buildrathon Kickoff hall.*
 
-{{< site-image src="images/4-EventParticipated/event-2/buildrathon-kickoff-group.png" alt="Small group photo taken at the Buildrathon Kickoff venue" >}}
-
-*Photo taken at the kickoff venue.*
-
 {{< site-image src="images/4-EventParticipated/event-2/the-thinking-behind-building-the-bot.jpg" alt="Attendee standing beside the The Thinking Behind Building the Bot event poster" >}}
 
 *Photo beside the The Thinking Behind Building the Bot poster.*

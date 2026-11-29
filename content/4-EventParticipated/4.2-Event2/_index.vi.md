@@ -81,10 +81,6 @@ Em có mặt trực tiếp tại buổi kickoff ở Bitexco Financial Tower. Hai
 
 *Ảnh tập thể tại hội trường Buildrathon Kickoff.*
 
-{{< site-image src="images/4-EventParticipated/event-2/buildrathon-kickoff-group.png" alt="Ảnh nhóm chụp tại khu vực tổ chức Buildrathon Kickoff" >}}
-
-*Ảnh lưu niệm tại địa điểm tổ chức.*
-
 {{< site-image src="images/4-EventParticipated/event-2/the-thinking-behind-building-the-bot.jpg" alt="Người tham dự đứng cạnh poster The Thinking Behind Building the Bot" >}}
 
 *Ảnh chụp cạnh poster The Thinking Behind Building the Bot.*
