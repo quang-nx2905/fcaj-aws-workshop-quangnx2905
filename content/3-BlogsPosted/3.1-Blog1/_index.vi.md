@@ -13,7 +13,7 @@ pre: " <b> 3.1. </b> "
 - **Ngày đăng** 17/11/2026
 - **Cập nhật lần cuối** 17/11/2026
 
-{{< site-image src="images/3-BlogsPosted/3.1-Blog1/kiro-workflows-cover.png" alt="Ảnh bìa bài viết Kiro Workflows về quy trình từ issue đến staging" >}}
+![Ảnh bìa bài viết Kiro Workflows về quy trình từ issue đến staging](/images/3-BlogsPosted/3.1-Blog1/kiro-workflows-cover.png)
 
 ## 1. Bài toán và kết quả
 
@@ -54,7 +54,7 @@ steps:
 
 Mỗi bước chạy trong phiên riêng. Bước `plan` cần đọc bản mô tả issue do `intake` ghi ra. Các reviewer cần thấy diff và tiêu chí cần kiểm tra. Bước `verify` cần biết kết quả review và lệnh kiểm thử. Việc chỉ định rõ tên, nơi lưu và mục đích của mỗi artifact giúp nhóm kiểm tra được công việc bàn giao giữa các bước.
 
-{{< site-image src="images/3-BlogsPosted/3.1-Blog1/issue-to-deploy-flow.png" alt="Sơ đồ chín bước của recipe issue-to-deploy, gồm vòng build và review, kiểm tra CI và phê duyệt staging" >}}
+![Sơ đồ chín bước của recipe issue-to-deploy, gồm vòng build và review, kiểm tra CI và phê duyệt staging](/images/3-BlogsPosted/3.1-Blog1/issue-to-deploy-flow.png)
 
 ### Chín bước từ issue đến staging
 
@@ -97,7 +97,7 @@ Tệp `gate.json` cần được khởi tạo lại theo lần chạy. Nếu t�
 
 ## 4. Kết quả lần thử với API ghi chú
 
-{{< site-image src="images/3-BlogsPosted/3.1-Blog1/kiro-workflow-run.png" alt="Bảng Kiro Workflows trong lần chạy issue-to-deploy, hai bước review đang chạy song song" >}}
+![Bảng Kiro Workflows trong lần chạy issue-to-deploy, hai bước review đang chạy song song](/images/3-BlogsPosted/3.1-Blog1/kiro-workflow-run.png)
 
 *Ảnh chụp lúc `intake`, `plan` và `build` đã xong. Hai lượt review đang chạy trong vòng đầu, còn `verify`, `ship` và `deploy` đang chờ.*
 
