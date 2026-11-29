@@ -18,4 +18,4 @@ Trước khi xuất bản, rà account ID và thông tin hiển thị trong ARN 
 
 Sau khi xóa cả sáu stack, chọn bộ lọc **Active**. Danh sách trống xác nhận môi trường hiện không còn stack hoạt động tại Region này.
 
-![CloudFormation Active stacks](/images/5-Workshop/cleanup/cleanup-33-no-active-tindy-stacks.png)
+![CloudFormation Active stacks](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-33-no-active-tindy-stacks.png)

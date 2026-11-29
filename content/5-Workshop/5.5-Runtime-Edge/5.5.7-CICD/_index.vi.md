@@ -43,13 +43,13 @@ Các flow demo còn lại được hoãn đến lúc quay video theo yêu cầu 
 
 Đã chọn Standard change set và Use existing template trên `tindy-foundation`, tên `tindy-foundation-restore-cicd`.
 
-![CI/CD uses existing template](/images/5-Workshop/deploy/deploy-79a-cicd-existing-template.png)
+![CI/CD uses existing template](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-79a-cicd-existing-template.png)
 
-![CI/CD change set name](/images/5-Workshop/deploy/deploy-79c-cicd-changeset-name.png)
+![CI/CD change set name](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-79c-cicd-changeset-name.png)
 
 Ảnh Parameters khớp bảng hướng dẫn: BackendDeployEnabled true, hai role API mới, distribution `E39MIF3N8DR3D6`, frontend OIDC subject đã đối chiếu backup và LifecycleWorkflowsEnabled true. GitHubOidcProviderMode tiếp tục Create và InfraPlannerEnabled true.
 
-![CI/CD Foundation parameters](/images/5-Workshop/deploy/deploy-79b-cicd-parameters.png)
+![CI/CD Foundation parameters](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-79b-cicd-parameters.png)
 
 Các giá trị này khôi phục quyền GitHub Actions theo tài nguyên mới. Đây là cấu hình OIDC cho CI/CD. Các bước cấu hình đăng nhập người dùng bằng OAuth không thuộc nội dung workshop.
 
@@ -65,7 +65,7 @@ Tiếp tục Next, giữ options, xác nhận IAM capability và tạo Change Se
 | `FrontendDeployRole` | Phát hành frontend lên bucket và invalidate distribution đã cấu hình. |
 | `LifecycleRole` | Phục vụ workflow xác minh trạng thái và tạo snapshot theo quyền trong template. |
 
-![Three CI/CD role additions](/images/5-Workshop/deploy/deploy-80-cicd-three-role-adds.png)
+![Three CI/CD role additions](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-80-cicd-three-role-adds.png)
 
 Danh sách khớp phạm vi khôi phục quyền CI/CD. Ảnh chỉ hiển thị Resource changes, không có phần Overview xác nhận trạng thái Change Set. Trên Console, kiểm tra **CREATE_COMPLETE / AVAILABLE**, rồi bấm Execute change set, giữ rollback và Use deletion policy nếu được hỏi. Chờ Foundation **UPDATE_COMPLETE**.
 
@@ -82,13 +82,13 @@ Danh sách khớp phạm vi khôi phục quyền CI/CD. Ảnh chỉ hiển thị
 | LifecycleRoleArn | `arn:aws:iam::572454213668:role/tindy-foundation-LifecycleRole-VTyUOZ4hpsjt` |
 | InfraPlannerRoleArn | `arn:aws:iam::572454213668:role/tindy-foundation-InfraPlannerRole-xhQ3LjfCL4Xt` |
 
-![Frontend deploy role](/images/5-Workshop/deploy/deploy-81a-frontend-deploy-role-output.png)
+![Frontend deploy role](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-81a-frontend-deploy-role-output.png)
 
-![Backend deploy role](/images/5-Workshop/deploy/deploy-81b-backend-deploy-role-output.png)
+![Backend deploy role](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-81b-backend-deploy-role-output.png)
 
-![Lifecycle role](/images/5-Workshop/deploy/deploy-81c-lifecycle-role-output.png)
+![Lifecycle role](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-81c-lifecycle-role-output.png)
 
-![Infra planner role](/images/5-Workshop/deploy/deploy-81d-infra-planner-role-output.png)
+![Infra planner role](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-81d-infra-planner-role-output.png)
 
 ## 6. Cập nhật GitHub repository variables
 
@@ -100,11 +100,11 @@ Trong từng repository, mở **Settings → Secrets and variables → Actions �
 
 Frontend có đủ bốn biến. Giá trị bucket, distribution ID và hostname hiển thị khớp hướng dẫn. Backend có biến role deploy. Infrastructure có biến planner và lifecycle. Các hàng ghi nhận vừa cập nhật, nhưng giá trị ARN bị rút gọn trong ảnh nên chưa xác nhận toàn bộ ARN từ ảnh này.
 
-![Frontend repository variables](/images/5-Workshop/deploy/deploy-82a-frontend-repository-variables.png)
+![Frontend repository variables](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-82a-frontend-repository-variables.png)
 
-![Backend repository variable](/images/5-Workshop/deploy/deploy-82b-backend-repository-variable.png)
+![Backend repository variable](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-82b-backend-repository-variable.png)
 
-![Infrastructure repository variables](/images/5-Workshop/deploy/deploy-82c-infra-repository-variables.png)
+![Infrastructure repository variables](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-82c-infra-repository-variables.png)
 
 ## 8. Kiểm tra federation bằng workflow hiện có
 
@@ -118,10 +118,10 @@ Trong repo frontend, mở **Actions → Deploy frontend → Run workflow**, ch�
 
 **Verify backend OIDC #2** trên main, commit rút gọn `844ff5a`, đạt **Success**, tổng thời gian 26 giây, job verify-oidc thành công. Theo mã workflow đã đối chiếu, job kiểm tra biến, assume role qua OIDC và đối chiếu STS identity. Ảnh Summary ghi nhận kết quả run, chưa có ảnh log riêng của identity.
 
-![Backend OIDC verification success](/images/5-Workshop/deploy/deploy-83-backend-oidc-success.png)
+![Backend OIDC verification success](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-83-backend-oidc-success.png)
 
 **Deploy frontend #4** trên main, commit rút gọn `233bbff`, đạt **Success**, tổng thời gian 21 giây. Build skipped, publish thành công, khớp chế độ verify-oidc đã hướng dẫn. Đây là kiểm tra federation, không ghi nhận phát hành frontend mới.
 
-![Frontend OIDC verification success](/images/5-Workshop/deploy/deploy-84-frontend-oidc-success.png)
+![Frontend OIDC verification success](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-84-frontend-oidc-success.png)
 
 Hai ảnh có notice về thay đổi runner ubuntu-latest, các workflow vẫn Success. Frontend/backend federation đã đạt theo kết quả run. Chưa thực hiện backend release, frontend deploy thực tế hoặc run planner/lifecycle sau redeploy. Các flow demo còn lại sẽ được kiểm tra khi quay video theo kế hoạch của người thực hiện.

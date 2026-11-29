@@ -16,7 +16,7 @@ Sau khi hoàn tất thực hành, người đọc có thể triển khai các st
 
 Sơ đồ thể hiện cách bố trí các nhóm dịch vụ và thành phần ứng dụng.
 
-![Sơ đồ kiến trúc bổ sung của Tindy](/images/5-Workshop/overview/tindy-architecture-supplement.png)
+![Sơ đồ kiến trúc bổ sung của Tindy](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/overview/tindy-architecture-supplement.png)
 
 | Thành phần | Vai trò trong hệ thống |
 | --- | --- |

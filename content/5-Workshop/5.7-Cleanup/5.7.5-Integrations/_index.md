@@ -17,11 +17,11 @@ After Runtime and Database deletion, select **CloudFormation → Stacks → Acti
 
 **📸 Capture the stack state and both parts of the resource list.**
 
-![Integrations before deletion](/images/5-Workshop/cleanup/cleanup-18-integrations-resources-before.png)
+![Integrations before deletion](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-18-integrations-resources-before.png)
 
-![Scanning and alarm resources](/images/5-Workshop/cleanup/cleanup-18a-integrations-resources-top.png)
+![Scanning and alarm resources](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-18a-integrations-resources-top.png)
 
-![SNS and SQS resources](/images/5-Workshop/cleanup/cleanup-18b-integrations-resources-bottom.png)
+![SNS and SQS resources](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-18b-integrations-resources-bottom.png)
 
 3. An AWS CLI check preceding these screenshots returned `0` for visible, in-flight and delayed messages in both `tindy-integrations-pdf-scan` and `tindy-integrations-pdf-scan-dlq`. These are approximate values at the time of that check.
 
@@ -29,13 +29,13 @@ After Runtime and Database deletion, select **CloudFormation → Stacks → Acti
 
 **📸 Capture the deletion confirmation dialog.**
 
-![Integrations deletion confirmation](/images/5-Workshop/cleanup/cleanup-19-integrations-delete-confirm.png)
+![Integrations deletion confirmation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-19-integrations-delete-confirm.png)
 
 5. Confirm deletion. When the stack disappears from Active, select **Deleted** and identify the stack created on **13 November 2026 at 20:29:01 UTC+07**.
 6. Verify the stack reports `DELETE_COMPLETE`. The Resources screenshot also shows completed deletion of the displayed alarms, protection plan, EventBridge rule, IAM role and SNS subscription.
 
 **📸 Capture the stack status and deleted resources.**
 
-![Integrations deleted](/images/5-Workshop/cleanup/cleanup-20-integrations-deleted.png)
+![Integrations deleted](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-20-integrations-deleted.png)
 
 Integrations deletion is complete. Edge, Network and Foundation are next.

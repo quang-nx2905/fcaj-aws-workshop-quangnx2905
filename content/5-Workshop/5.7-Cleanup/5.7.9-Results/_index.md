@@ -18,4 +18,4 @@ Review account IDs and information in screenshot ARNs before publishing. Subsequ
 
 After deleting all six stacks, select **Active**. The empty list confirms no active stacks remain in this Region.
 
-![CloudFormation Active stacks](/images/5-Workshop/cleanup/cleanup-33-no-active-tindy-stacks.png)
+![CloudFormation Active stacks](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-33-no-active-tindy-stacks.png)

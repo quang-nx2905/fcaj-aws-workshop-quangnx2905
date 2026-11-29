@@ -15,27 +15,27 @@ After Runtime, Database, Integrations and Edge deletion, inspect VPC dependencie
 
 **📸 Capture both parts of the resource list.**
 
-![Network resources](/images/5-Workshop/cleanup/cleanup-24-network-resources-before.png)
+![Network resources](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-24-network-resources-before.png)
 
-![Subnets, route tables and VPC](/images/5-Workshop/cleanup/cleanup-24a-network-resources-bottom.png)
+![Subnets, route tables and VPC](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-24a-network-resources-bottom.png)
 
 3. Select **Stack actions → Edit termination protection**, confirm `tindy-network` and choose **Deactivated**.
 
 **📸 Capture the selection before saving.**
 
-![Disable Network termination protection](/images/5-Workshop/cleanup/cleanup-25-network-disable-termination-protection.png)
+![Disable Network termination protection](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-25-network-disable-termination-protection.png)
 
 4. Save, reopen **Delete stack**, enter `tindy-network` and leave Express mode unchecked.
 
 **📸 Capture the deletion confirmation.**
 
-![Network deletion confirmation](/images/5-Workshop/cleanup/cleanup-26-network-delete-confirm.png)
+![Network deletion confirmation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-26-network-delete-confirm.png)
 
 5. Confirm deletion and monitor Events. If the stack disappears, select **Deleted** and locate `tindy-network`.
 6. Verify `tindy-network — DELETE_COMPLETE`. The image also confirms completed deletion of the VPC and Internet Gateway.
 
 **📸 Capture completed stack deletion.**
 
-![Network deleted](/images/5-Workshop/cleanup/cleanup-27-network-deleted.png)
+![Network deleted](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-27-network-deleted.png)
 
 Network deletion is complete. For `DELETE_FAILED` in another run, inspect Logical ID and Status reason to resolve dependencies before retrying.

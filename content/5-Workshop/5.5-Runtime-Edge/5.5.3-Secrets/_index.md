@@ -27,7 +27,7 @@ The script outputs `DBEndpointAddress`, `DBMasterSecretArn`, `MigrationConnectio
 
 This script prepares configuration. Database bootstrap, migration and seed run sequentially as one-off ECS tasks later. The script completed successfully and returned all four fields shown below.
 
-![Runtime secret preparation results](/images/5-Workshop/deploy/deploy-39-runtime-secrets-prepared.png)
+![Runtime secret preparation results](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-39-runtime-secrets-prepared.png)
 
 The screenshot records the current endpoint and three ARNs for task configuration. Next, verify API/migration connection settings against the Fresh DB, then update the four Runtime parameters through a change set while retaining DesiredCount 0.
 
@@ -47,21 +47,21 @@ Template conditions enable three execution role/task definition pairs for bootst
 
 Selected **Create a change set**, retained the existing template and named it `tindy-runtime-enable-db-tasks`.
 
-![DB task change set menu](/images/5-Workshop/deploy/deploy-40a-runtime-db-tasks-menu.png)
+![DB task change set menu](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40a-runtime-db-tasks-menu.png)
 
-![Existing Runtime template](/images/5-Workshop/deploy/deploy-40b-runtime-db-tasks-existing-template.png)
+![Existing Runtime template](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40b-runtime-db-tasks-existing-template.png)
 
-![DB task change set name](/images/5-Workshop/deploy/deploy-40c-runtime-db-tasks-changeset-name.png)
+![DB task change set name](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40c-runtime-db-tasks-changeset-name.png)
 
 The four new values match the script output. `DBProvisionMode = Fresh`, `DesiredCount = 0` and `AiPdfUploadsEnabled = false`. Image, Edge, networking and Integrations references match the initial Runtime configuration.
 
-![Image and Edge inputs](/images/5-Workshop/deploy/deploy-40d-runtime-db-tasks-image-edge.png)
+![Image and Edge inputs](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40d-runtime-db-tasks-image-edge.png)
 
-![Database inputs and DesiredCount](/images/5-Workshop/deploy/deploy-40-runtime-db-task-parameters.png)
+![Database inputs and DesiredCount](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40-runtime-db-task-parameters.png)
 
-![Migration secret and Integrations inputs](/images/5-Workshop/deploy/deploy-40e-runtime-db-tasks-migration.png)
+![Migration secret and Integrations inputs](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40e-runtime-db-tasks-migration.png)
 
-![Seed secret and networking](/images/5-Workshop/deploy/deploy-40f-runtime-db-tasks-seed-network.png)
+![Seed secret and networking](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40f-runtime-db-tasks-seed-network.png)
 
 Click Next, retain options and acknowledge IAM capabilities, then create the change set. **📸 Capture Resource changes at CREATE_COMPLETE and AVAILABLE**, expecting six Add actions. Change set creation succeeded; see the results below.
 
@@ -69,11 +69,11 @@ Click Next, retain options and acknowledge IAM capabilities, then create the cha
 
 IAM capabilities were acknowledged. Change set `tindy-runtime-enable-db-tasks` reached **CREATE_COMPLETE** and **AVAILABLE**.
 
-![DB task IAM acknowledgement](/images/5-Workshop/deploy/deploy-40g-runtime-db-tasks-iam.png)
+![DB task IAM acknowledgement](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40g-runtime-db-tasks-iam.png)
 
 The six Add actions create `DbBootstrapExecutionRole`/`DbBootstrapTaskDefinition`, `MigrationExecutionRole`/`MigrationTaskDefinition`, and `SeedExecutionRole`/`SeedTaskDefinition`.
 
-![Six DB task Add actions](/images/5-Workshop/deploy/deploy-41-runtime-db-tasks-changeset.png)
+![Six DB task Add actions](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-41-runtime-db-tasks-changeset.png)
 
 Execute the change set, retaining Use deletion policy if requested, and wait for Runtime UPDATE_COMPLETE. Open Outputs and record `DbBootstrapTaskDefinitionArn`, `MigrationTaskDefinitionArn` and `SeedTaskDefinitionArn`.
 
@@ -81,12 +81,12 @@ Execute the change set, retaining Use deletion policy if requested, and wait for
 
 The execution dialog selects Roll back all stack resources and Use deletion policy. Execute the change set and monitor Events until UPDATE_COMPLETE.
 
-![DB task change set execution confirmation](/images/5-Workshop/deploy/deploy-41a-runtime-db-tasks-execute-confirm.png)
+![DB task change set execution confirmation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-41a-runtime-db-tasks-execute-confirm.png)
 
 ## 5. Runtime update results
 
 The stack reached **UPDATE_COMPLETE** with **Outputs (9)**. New Outputs identify `tindy-runtime-db-bootstrap:2`, `tindy-runtime-migration:5` and `tindy-runtime-seed:5`.
 
-![Completed Runtime update and DB task Outputs](/images/5-Workshop/deploy/deploy-43-runtime-db-task-outputs.png)
+![Completed Runtime update and DB task Outputs](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-43-runtime-db-task-outputs.png)
 
 Definitions are ready. Run bootstrap, migrations and seed sequentially, verifying exit code 0 and completion logs before the next task.

@@ -15,7 +15,7 @@ pre: " <b> 5.3.2. </b> "
 
 **📸 Capture the selected network.yaml file.**
 
-![Upload network.yaml](/images/5-Workshop/deploy/deploy-15-network-template.png)
+![Upload network.yaml](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-15-network-template.png)
 
 3. Click Next and name the stack `tindy-network`. This template has no Parameters section.
 
@@ -35,12 +35,12 @@ Outputs include `VpcId`, `PublicTaskSubnetIds` for ECS tasks, `PrivateAppSubnetI
 
 The stack was named `tindy-network` and the Console confirmed no template parameters.
 
-![Network stack name](/images/5-Workshop/deploy/deploy-16-network-stack-name.png)
+![Network stack name](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-16-network-stack-name.png)
 
 Project, Environment and Owner tags were configured.
 
-![Network tags](/images/5-Workshop/deploy/deploy-16a-network-tags.png)
+![Network tags](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-16a-network-tags.png)
 
 The stack reached **CREATE_COMPLETE** with **Outputs (9)**. The screenshot records completed stack status and new networking references for Database and Runtime. Use the new stack IDs for subsequent deployments.
 
-![Network completed and Outputs](/images/5-Workshop/deploy/deploy-18-network-outputs.png)
+![Network completed and Outputs](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-18-network-outputs.png)

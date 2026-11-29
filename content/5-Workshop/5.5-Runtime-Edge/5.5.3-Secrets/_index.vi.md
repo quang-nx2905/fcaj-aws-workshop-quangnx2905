@@ -27,7 +27,7 @@ Script xuất bốn trường `DBEndpointAddress`, `DBMasterSecretArn`, `Migrati
 
 Chạy script chuẩn bị secrets mới thực hiện giai đoạn cấu hình. Bootstrap DB, migration và seed được chạy lần lượt bằng one-off ECS task ở bước sau. Script đã chạy thành công và trả đủ bốn trường như ảnh bên dưới.
 
-![Kết quả chuẩn bị Runtime secrets](/images/5-Workshop/deploy/deploy-39-runtime-secrets-prepared.png)
+![Kết quả chuẩn bị Runtime secrets](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-39-runtime-secrets-prepared.png)
 
 Ảnh ghi nhận DB endpoint hiện tại và ba ARN phục vụ cấu hình task. Bước tiếp theo là đối chiếu connectionString trong secret API/migration với DB Fresh, sau đó cập nhật bốn tham số tương ứng của Runtime qua Change Set, vẫn giữ DesiredCount 0.
 
@@ -47,21 +47,21 @@ Các điều kiện trong runtime.yaml sẽ bật ba cặp execution role/task d
 
 Đã chọn **Create a change set**, giữ template hiện tại và đặt tên `tindy-runtime-enable-db-tasks`.
 
-![Menu tạo Change Set task DB](/images/5-Workshop/deploy/deploy-40a-runtime-db-tasks-menu.png)
+![Menu tạo Change Set task DB](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40a-runtime-db-tasks-menu.png)
 
-![Dùng template hiện tại](/images/5-Workshop/deploy/deploy-40b-runtime-db-tasks-existing-template.png)
+![Dùng template hiện tại](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40b-runtime-db-tasks-existing-template.png)
 
-![Tên Change Set task DB](/images/5-Workshop/deploy/deploy-40c-runtime-db-tasks-changeset-name.png)
+![Tên Change Set task DB](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40c-runtime-db-tasks-changeset-name.png)
 
 Đã đối chiếu bốn giá trị mới với kết quả script. `DBProvisionMode = Fresh`, `DesiredCount = 0` và `AiPdfUploadsEnabled = false`. Image, Edge, mạng và các tham chiếu Integrations vẫn khớp cấu hình giai đoạn tạo Runtime.
 
-![Image và Edge khi bổ sung task DB](/images/5-Workshop/deploy/deploy-40d-runtime-db-tasks-image-edge.png)
+![Image và Edge khi bổ sung task DB](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40d-runtime-db-tasks-image-edge.png)
 
-![DB endpoint, master secret và DesiredCount](/images/5-Workshop/deploy/deploy-40-runtime-db-task-parameters.png)
+![DB endpoint, master secret và DesiredCount](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40-runtime-db-task-parameters.png)
 
-![Migration secret và cấu hình Integrations](/images/5-Workshop/deploy/deploy-40e-runtime-db-tasks-migration.png)
+![Migration secret và cấu hình Integrations](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40e-runtime-db-tasks-migration.png)
 
-![Seed secret và subnet task](/images/5-Workshop/deploy/deploy-40f-runtime-db-tasks-seed-network.png)
+![Seed secret và subnet task](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40f-runtime-db-tasks-seed-network.png)
 
 Bấm Next, giữ Options hiện tại và xác nhận IAM capability, sau đó tạo Change Set. **📸 Chụp Resource changes khi CREATE_COMPLETE và AVAILABLE**, dự kiến sáu mục Add. Change Set đã tạo thành công, xem kết quả bên dưới.
 
@@ -69,7 +69,7 @@ Bấm Next, giữ Options hiện tại và xác nhận IAM capability, sau đó 
 
 Đã xác nhận IAM capability. Change Set `tindy-runtime-enable-db-tasks` đạt **CREATE_COMPLETE**, execution status **AVAILABLE**.
 
-![Xác nhận IAM cho task DB](/images/5-Workshop/deploy/deploy-40g-runtime-db-tasks-iam.png)
+![Xác nhận IAM cho task DB](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-40g-runtime-db-tasks-iam.png)
 
 Resource changes gồm đúng sáu mục Add.
 
@@ -79,7 +79,7 @@ Resource changes gồm đúng sáu mục Add.
 | `MigrationExecutionRole` | `MigrationTaskDefinition` |
 | `SeedExecutionRole` | `SeedTaskDefinition` |
 
-![Sáu mục Add cho task DB](/images/5-Workshop/deploy/deploy-41-runtime-db-tasks-changeset.png)
+![Sáu mục Add cho task DB](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-41-runtime-db-tasks-changeset.png)
 
 Bấm Execute change set, giữ Use deletion policy nếu Console yêu cầu, chờ Runtime UPDATE_COMPLETE. Sau đó mở Outputs lấy `DbBootstrapTaskDefinitionArn`, `MigrationTaskDefinitionArn` và `SeedTaskDefinitionArn`.
 
@@ -87,12 +87,12 @@ Bấm Execute change set, giữ Use deletion policy nếu Console yêu cầu, ch
 
 Hộp thoại Execute đã chọn Roll back all stack resources và Use deletion policy. Bấm Execute change set để áp dụng, rồi theo dõi Events đến UPDATE_COMPLETE.
 
-![DB task change set execution confirmation](/images/5-Workshop/deploy/deploy-41a-runtime-db-tasks-execute-confirm.png)
+![DB task change set execution confirmation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-41a-runtime-db-tasks-execute-confirm.png)
 
 ## 5. Kết quả cập nhật Runtime
 
 Stack đạt **UPDATE_COMPLETE** và có **Outputs (9)**. Ba Outputs mới trỏ tới `tindy-runtime-db-bootstrap:2`, `tindy-runtime-migration:5` và `tindy-runtime-seed:5`.
 
-![Runtime cập nhật hoàn tất và task DB Outputs](/images/5-Workshop/deploy/deploy-43-runtime-db-task-outputs.png)
+![Runtime cập nhật hoàn tất và task DB Outputs](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-43-runtime-db-task-outputs.png)
 
 Các task definition đã sẵn sàng. Tiếp tục chạy bootstrap, migration, seed theo thứ tự, xác minh exit code 0 và log trước khi chạy task kế tiếp.

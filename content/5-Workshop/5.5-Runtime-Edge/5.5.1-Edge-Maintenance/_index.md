@@ -12,13 +12,13 @@ pre: " <b> 5.5.1. </b> "
 
 **📸 Capture the selected filename.**
 
-![Uploaded Edge template](/images/5-Workshop/deploy/deploy-29-edge-template.png)
+![Uploaded Edge template](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-29-edge-template.png)
 
 2. Name the stack `tindy-edge`. Set `FrontendBucketName` from Foundation Outputs, use `EdgeMode = maintenance`, and leave `VpcOriginId` and `AlbDnsName` empty.
 
 **📸 Capture the stack name and all four parameters.**
 
-![Edge maintenance parameters](/images/5-Workshop/deploy/deploy-30-edge-maintenance-parameters.png)
+![Edge maintenance parameters](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-30-edge-maintenance-parameters.png)
 
 3. Add tags `Project=Tindy`, `Environment=tindy`, `Owner=TindyTeam`. Keep Express mode disabled and rollback enabled, review and create the stack.
 4. Wait for `CREATE_COMPLETE`, then record `DistributionId`, `DistributionDomainName` and `EdgeMode` from Outputs.
@@ -39,15 +39,15 @@ Verify HTTP `503` and `{"status":"maintenance"}`. Keep maintenance enabled until
 
 The edge.yaml template is selected, with stack name tindy-edge, the Foundation frontend bucket, EdgeMode maintenance and empty AlbDnsName/VpcOriginId. All three operations tags were entered.
 
-![Edge tags](/images/5-Workshop/deploy/deploy-30a-edge-tags.png)
+![Edge tags](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-30a-edge-tags.png)
 
 Review shows the **Submit** button and termination protection **Deactivated**.
 
-![Edge Review before Submit](/images/5-Workshop/deploy/deploy-30b-edge-review-submit.png)
+![Edge Review before Submit](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-30b-edge-review-submit.png)
 
 The stack reached **CREATE_COMPLETE**. Outputs confirm distribution `E39MIF3N8DR3D6`, hostname `d1vcn4g2ifl3k8.cloudfront.net` and mode `maintenance`.
 
-![Edge completed and new Outputs](/images/5-Workshop/deploy/deploy-32-edge-outputs.png)
+![Edge completed and new Outputs](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-32-edge-outputs.png)
 
 Use this hostname for Runtime `CloudFrontPublicHost`. Check maintenance over HTTPS.
 
@@ -61,4 +61,4 @@ curl.exe -i https://d1vcn4g2ifl3k8.cloudfront.net/api/health/ready
 
 
 
-![HTTPS 503 maintenance](/images/5-Workshop/deploy/deploy-33-edge-maintenance-check.png)
+![HTTPS 503 maintenance](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-33-edge-maintenance-check.png)

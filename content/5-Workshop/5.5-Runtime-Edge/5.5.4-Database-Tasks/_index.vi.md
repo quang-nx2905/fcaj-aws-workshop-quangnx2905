@@ -55,31 +55,31 @@ Sau khi xác minh bootstrap, dùng cùng cluster và cấu hình Networking đ�
 
 Danh sách ECS có cluster `tindy-runtime`, một service và chưa có task đang chạy. Mở cluster để kiểm tra service `tindy-api` Active, hiển thị `0/0 Tasks running`. Đây là trạng thái phù hợp khi chuẩn bị Database Fresh vì API chưa khởi chạy.
 
-![Danh sách ECS cluster](/images/5-Workshop/deploy/deploy-44a-ecs-clusters.png)
+![Danh sách ECS cluster](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-44a-ecs-clusters.png)
 
-![Service API đang bằng 0](/images/5-Workshop/deploy/deploy-44b-runtime-service-zero.png)
+![Service API đang bằng 0](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-44b-runtime-service-zero.png)
 
 Trong tab **Tasks**, bấm **Run new task**. Ảnh đang lọc desired status **Stopped** và chưa có task trong danh sách này. Sau khi khởi chạy, thay bộ lọc phù hợp để tìm task đang chạy hoặc đã dừng.
 
-![Tab Tasks trước khi chạy bootstrap](/images/5-Workshop/deploy/deploy-44c-runtime-tasks.png)
+![Tab Tasks trước khi chạy bootstrap](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-44c-runtime-tasks.png)
 
 ### Task details
 
 Chọn family `tindy-runtime-db-bootstrap`, revision `2` và Desired tasks `1`. Family xác định tác vụ bootstrap, revision chọn đúng cấu hình đã tạo từ CloudFormation, còn Desired tasks là số tác vụ khởi chạy trong lần này. Task group có thể để trống.
 
-![Task details cho bootstrap](/images/5-Workshop/deploy/deploy-44d-bootstrap-task-details.png)
+![Task details cho bootstrap](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-44d-bootstrap-task-details.png)
 
 ### Environment và compute
 
 Existing cluster là `tindy-runtime`. Trong Compute configuration, chọn **Launch type → Fargate**, Platform version **LATEST**. Các mục Troubleshooting và Monitoring đang thu gọn, giữ cấu hình mặc định cho lần chạy này.
 
-![Fargate và platform version](/images/5-Workshop/deploy/deploy-44e-bootstrap-fargate.png)
+![Fargate và platform version](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-44e-bootstrap-fargate.png)
 
 ### Networking
 
 Ảnh xác nhận VPC `vpc-0209344341dce92fb`, hai subnet `tindy-ecs-public-a` và `tindy-ecs-public-b`, security group `sg-03032e44e0d9f2bf7` (`tindy-migration-sg`) và Public IP **Turned on**. Public subnet cùng public IP cung cấp kết nối outbound để tải image và chứng chỉ CA. Migration security group là nguồn truy cập được cấu hình cho các tác vụ chuẩn bị database.
 
-![Networking của bootstrap](/images/5-Workshop/deploy/deploy-44f-bootstrap-network.png)
+![Networking của bootstrap](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-44f-bootstrap-network.png)
 
 **Tiến độ đã xác minh:** cấu hình trước khi chạy đã khớp hướng dẫn. Chưa có ảnh xác nhận task đã khởi chạy hoặc hoàn tất. Bước tiếp theo là bấm Run/Create, mở task và kiểm tra exit code cùng log theo mục 2 ở trên.
 
@@ -87,13 +87,13 @@ Existing cluster là `tindy-runtime`. Trong Compute configuration, chọn **Laun
 
 Task `e5c9c5841c004c6eb10289e9a40be2d9` đã xuất hiện trong danh sách. Ảnh ghi nhận Last status **Deprovisioning**, Desired status **Stopped** và Health status **Unknown**. ECS đang thu hồi tài nguyên của task. Cần mở chi tiết container để kiểm tra exit code và Logs trước khi xác nhận bootstrap thành công hoặc chạy migration.
 
-![Bootstrap đang deprovisioning](/images/5-Workshop/deploy/deploy-45a-bootstrap-deprovisioning.png)
+![Bootstrap đang deprovisioning](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-45a-bootstrap-deprovisioning.png)
 
 ### Bootstrap kết thúc với exit code 0
 
 Task `e5c9c5841c004c6eb10289e9a40be2d9`, task definition `tindy-runtime-db-bootstrap:2`, đã **Stopped**. Chi tiết container `db-bootstrap` xác nhận **Exit code 0**. Thông báo `Essential container in task exited` mô tả việc container chính đã kết thúc. Kết hợp với exit code 0, đây là kết quả tiến trình hoàn tất thành công của tác vụ chạy một lần.
 
-![Bootstrap stopped với exit code 0](/images/5-Workshop/deploy/deploy-45b-bootstrap-exit-zero.png)
+![Bootstrap stopped với exit code 0](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-45b-bootstrap-exit-zero.png)
 
 Bằng chứng exit code đã có. Tiếp tục mở tab Logs để ghi nhận `Database bootstrap complete.` trước khi chuyển sang migration. Chưa có ảnh Logs trong mốc này.
 
@@ -101,7 +101,7 @@ Bằng chứng exit code đã có. Tiếp tục mở tab Logs để ghi nhận `
 
 Log container `db-bootstrap` đã ghi đủ bốn thông báo tạo role qua verified TLS, cấu hình grants cho đối tượng do migration role tạo, kiểm tra API role qua verified TLS và `Database bootstrap complete.`. Kết hợp với exit code 0 ở ảnh trước, bootstrap đã hoàn tất thành công.
 
-![Bootstrap completion logs](/images/5-Workshop/deploy/deploy-46-bootstrap-complete-logs.png)
+![Bootstrap completion logs](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-46-bootstrap-complete-logs.png)
 
 ## 4. Chạy migration
 
@@ -117,19 +117,19 @@ Migration và seed chưa được xác nhận đã chạy tại mốc này.
 
 Trước khi tạo task migration, cluster có task bootstrap đã Stopped, tổng số running/pending bằng 0. Banner Tasks launched trong ảnh vẫn trỏ tới task bootstrap `e5c9c5841c004c6eb10289e9a40be2d9`. Ảnh này ghi nhận điểm bắt đầu bước migration, chưa xác nhận migration đã khởi chạy.
 
-![Cluster trước khi chạy migration](/images/5-Workshop/deploy/deploy-47a-before-migration.png)
+![Cluster trước khi chạy migration](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-47a-before-migration.png)
 
 **Task details:** family `tindy-runtime-migration`, revision `5`, Desired tasks `1`, Task group để trống. Task definition này chạy lệnh `migrate-db` để tạo/cập nhật schema bằng migration credential đã chuẩn bị. Desired tasks ở màn hình này chỉ quyết định số task chạy một lần, còn service API vẫn giữ DesiredCount 0.
 
-![Migration task details](/images/5-Workshop/deploy/deploy-47b-migration-task-details.png)
+![Migration task details](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-47b-migration-task-details.png)
 
 **Environment:** existing cluster `tindy-runtime`, Compute options chọn Launch type, Launch type Fargate, Platform version LATEST. Đây là cấu hình compute cho tác vụ migration.
 
-![Migration Fargate configuration](/images/5-Workshop/deploy/deploy-47c-migration-fargate.png)
+![Migration Fargate configuration](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-47c-migration-fargate.png)
 
 **Networking:** VPC `vpc-0209344341dce92fb`, public subnet `subnet-0a7df83a7449da864` và `subnet-01748b133fa7297ac`, existing security group `sg-03032e44e0d9f2bf7` (`tindy-migration-sg`), Public IP Turned on. Cấu hình dùng lại đường mạng đã chạy bootstrap thành công để kéo image và kết nối RDS theo quyền security group.
 
-![Migration networking](/images/5-Workshop/deploy/deploy-47d-migration-network.png)
+![Migration networking](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-47d-migration-network.png)
 
 Các ảnh xác nhận cấu hình trước khi chạy đã khớp. Tiếp tục bấm Run/Create, mở task migration mới rồi kiểm tra exit code của container `migration` và Logs. Chưa ghi nhận kết quả migration tại mốc này.
 
@@ -137,13 +137,13 @@ Các ảnh xác nhận cấu hình trước khi chạy đã khớp. Tiếp tục
 
 Task `d6839873357f48e2a4cc830dbc480677` dùng `tindy-runtime-migration:5`, command `migrate-db`, đã Stopped với container exit code **0**.
 
-![Migration exit code 0](/images/5-Workshop/deploy/deploy-48-migration-exit-zero.png)
+![Migration exit code 0](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-48-migration-exit-zero.png)
 
 Log xác nhận `Database migration complete. Applied history: 26. Latest migration: 20261112124706_Media_AllowAiPdfQuarantine.`. Mã lệnh migration chỉ ghi dòng hoàn tất sau khi cập nhật schema và đọc migration history thành công.
 
 Log cũng có thông báo không tải được `libgssapi_krb5.so.2`. Trong lần chạy này, thông báo đó không ngăn migration hoàn tất, theo exit code 0 và dòng kết quả sau đó. Nguyên nhân phát sinh thông báo thư viện chưa được xác minh tại mốc này.
 
-![Migration completion and library diagnostic](/images/5-Workshop/deploy/deploy-49-migration-complete-logs.png)
+![Migration completion and library diagnostic](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-49-migration-complete-logs.png)
 
 ## 5. Chạy seed demo cho Database Fresh
 
@@ -157,19 +157,19 @@ Dùng lại VPC `vpc-0209344341dce92fb`, hai public subnet `subnet-01748b133fa72
 
 Cluster hiển thị hai task bootstrap và migration đã Stopped, với tổng running/pending bằng 0. Exit code và log thành công của hai task đã được ghi nhận ở trên. Đây là trạng thái trước khi khởi chạy seed.
 
-![Cluster trước khi chạy seed](/images/5-Workshop/deploy/deploy-50a-before-seed.png)
+![Cluster trước khi chạy seed](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-50a-before-seed.png)
 
 **Task details:** chọn family `tindy-runtime-seed`, revision `5`, Desired tasks `1`, Task group để trống. Task definition thực thi `seed-demo --fresh` để tạo dữ liệu demo trên database Fresh đã có schema. Số task ở đây chỉ áp dụng cho lần chạy seed, service API tiếp tục giữ DesiredCount 0.
 
-![Seed task details](/images/5-Workshop/deploy/deploy-50b-seed-task-details.png)
+![Seed task details](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-50b-seed-task-details.png)
 
 **Environment:** cluster `tindy-runtime`, Compute options chọn Launch type, Launch type Fargate, Platform version LATEST. Giữ nguyên command, environment và các tham chiếu secret trong task definition.
 
-![Seed Fargate configuration](/images/5-Workshop/deploy/deploy-50c-seed-fargate.png)
+![Seed Fargate configuration](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-50c-seed-fargate.png)
 
 **Networking:** VPC `vpc-0209344341dce92fb`, public subnet `subnet-0a7df83a7449da864` và `subnet-01748b133fa7297ac`, existing security group `sg-03032e44e0d9f2bf7` (`tindy-migration-sg`), Public IP Turned on. Cấu hình dùng lại đường mạng đã chạy bootstrap và migration thành công.
 
-![Seed networking](/images/5-Workshop/deploy/deploy-50d-seed-network.png)
+![Seed networking](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-50d-seed-network.png)
 
 Ảnh xác nhận cấu hình trước khi chạy đã khớp. Bấm Run/Create, mở task seed mới và kiểm tra container `seed` có exit code 0 cùng log hoàn tất. Chưa có bằng chứng seed đã khởi chạy hoặc hoàn tất tại mốc này.
 
@@ -177,11 +177,11 @@ Cluster hiển thị hai task bootstrap và migration đã Stopped, với tổng
 
 Task `1e49f952ecc14f6eaed0dfe72a6144b5` dùng `tindy-runtime-seed:5`, command `seed-demo --fresh`, đã Stopped với container `seed` có **Exit code 0**.
 
-![Seed exit code 0](/images/5-Workshop/deploy/deploy-51-seed-exit-zero.png)
+![Seed exit code 0](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-51-seed-exit-zero.png)
 
 Tab Logs xác nhận `Demo seed completed.`. Các dòng SQL INSERT trong ảnh là log thao tác tạo dữ liệu. Exit code 0 cùng dòng hoàn tất xác nhận tiến trình seed thành công. Chưa có kiểm tra độc lập số lượng bản ghi hoặc luồng web tại mốc này.
 
-![Demo seed completed](/images/5-Workshop/deploy/deploy-52-seed-complete-logs.png)
+![Demo seed completed](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-52-seed-complete-logs.png)
 
 | Tác vụ | Bằng chứng hoàn tất |
 | --- | --- |

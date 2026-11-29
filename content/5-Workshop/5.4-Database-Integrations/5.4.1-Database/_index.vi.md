@@ -15,7 +15,7 @@ pre: " <b> 5.4.1. </b> "
 
 **📸 Chụp tên file đã chọn.**
 
-![Upload database.yaml](/images/5-Workshop/deploy/deploy-19-database-template.png)
+![Upload database.yaml](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-19-database-template.png)
 
 3. Bấm Next, đặt tên stack `tindy-database` và điền tham số theo bảng.
 
@@ -29,7 +29,7 @@ pre: " <b> 5.4.1. </b> "
 
 **📸 Chụp tên stack và toàn bộ tham số trước khi chuyển tiếp.**
 
-![Tham số Database Fresh](/images/5-Workshop/deploy/deploy-20-database-fresh-parameters.png)
+![Tham số Database Fresh](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-20-database-fresh-parameters.png)
 
 4. Thêm tag `Project=Tindy`, `Environment=tindy`, `Owner=TindyTeam`. Giữ Express mode tắt và rollback bật, review rồi tạo stack.
 5. Chờ stack `CREATE_COMPLETE`, mở Outputs để ghi endpoint, port, provision mode và master secret ARN nếu được xuất ở chế độ Fresh.
@@ -43,16 +43,16 @@ Database mới cần bootstrap, migration và seed ở giai đoạn Runtime trư
 
 Đã cấu hình đủ tag, Express mode tắt, rollback bật và **Use deletion policy**, rồi Review tên stack cùng template.
 
-![Tag Database](/images/5-Workshop/deploy/deploy-20a-database-tags.png)
+![Tag Database](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-20a-database-tags.png)
 
-![Options Database](/images/5-Workshop/deploy/deploy-20b-database-options.png)
+![Options Database](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-20b-database-options.png)
 
-![Review Database](/images/5-Workshop/deploy/deploy-20c-database-review.png)
+![Review Database](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-20c-database-review.png)
 
 Stack `tindy-database` đạt **CREATE_COMPLETE**, có **Outputs (5)**. `DBProvisionMode` là `Fresh`, cổng `5432`, DB identifier `tindy-database-postgres`. Đã có `DBEndpointAddress` và `DBMasterSecretArn` cho bước bootstrap sau này.
 
 **📸 Ảnh Outputs ghi nhận đồng thời trạng thái stack hoàn tất.**
 
-![Database Fresh CREATE_COMPLETE và Outputs](/images/5-Workshop/deploy/deploy-22-database-outputs.png)
+![Database Fresh CREATE_COMPLETE và Outputs](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-22-database-outputs.png)
 
 Master secret do RDS quản lý phục vụ bootstrap. API sử dụng credential DB riêng thông qua application connection secret, được chuẩn bị ở giai đoạn Runtime. Tiếp theo triển khai Integrations.

@@ -51,7 +51,7 @@ Hoàn thành các bước Basic information, Technical skills, Preferred role, A
 
 Các dữ liệu này giúp người dùng giới thiệu năng lực và cung cấp đầu vào cho matching. Điểm matching được quan sát ở các bước sau là **Rule-based match**.
 
-![Chọn kỹ năng trong onboarding](/images/5-Workshop/demo/frame-50.jpg)
+![Chọn kỹ năng trong onboarding](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-50.jpg)
 
 ## 3. Tạo dự án và vị trí tuyển
 
@@ -61,7 +61,7 @@ Wizard gồm **The big picture → People & skills → Commitment & review**. Đ
 
 Sau khi lưu, dự án xuất hiện trong Leader Workspace với trạng thái tuyển dụng. Đây là điểm bắt đầu cho việc nhận application và tìm teammate của chính dự án đó.
 
-![Dự án xuất hiện sau khi tạo](/images/5-Workshop/demo/frame-180.jpg)
+![Dự án xuất hiện sau khi tạo](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-180.jpg)
 
 ## 4. Tìm dự án và xử lý application
 
@@ -71,7 +71,7 @@ Video gửi application cho `Learning Roadmap Board [Demo]`, chọn vị trí Ba
 
 Không dùng số điểm cụ thể trong video làm yêu cầu cố định cho mọi tài khoản. Kết quả phụ thuộc hồ sơ, vị trí, thời gian và dữ liệu hiện tại.
 
-![Leader xem application và thao tác chấp nhận](/images/5-Workshop/demo/frame-230.jpg)
+![Leader xem application và thao tác chấp nhận](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-230.jpg)
 
 ## 5. Chat giữa các thành viên
 
@@ -79,7 +79,7 @@ Mở **Messages → Project chats**, chọn dự án mà hai tài khoản cùng 
 
 Video thể hiện trao đổi hai chiều trong project chat của `Learning Roadmap Board [Demo]`. Sau khi nhận teammate, project chat của `Campus Study Hub [Demo]` cũng hiển thị thành viên và tin nhắn. Đây là bằng chứng hành vi trên giao diện; video không có màn hình DevTools xác nhận riêng mã WebSocket 101.
 
-![Hai phiên trao đổi trong project chat](/images/5-Workshop/demo/frame-250.jpg)
+![Hai phiên trao đổi trong project chat](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-250.jpg)
 
 ## 6. Tìm teammate và gửi lời mời
 
@@ -87,9 +87,9 @@ Chuyển sang **Find Teammates**, chọn dự án mình làm leader và vị tr�
 
 Thực hiện luồng shortlist/lời mời trên ứng viên phù hợp. Phía tài khoản nhận mở **My Projects → Invited** để xem và phản hồi. Video có trạng thái invitation **Accepted**, thông báo thành viên tham gia và project chat của nhóm.
 
-![Ứng viên cho vị trí Frontend Developer](/images/5-Workshop/demo/frame-310.jpg)
+![Ứng viên cho vị trí Frontend Developer](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-310.jpg)
 
-![Lời mời Accepted và project chat](/images/5-Workshop/demo/frame-350.jpg)
+![Lời mời Accepted và project chat](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-350.jpg)
 
 ## 7. Thực hành bổ sung: chứng chỉ và tài liệu hồ sơ
 
@@ -105,9 +105,9 @@ Trong video, `CV_Backend.pdf` hiển thị **Scan complete. Ready to extract.**.
 
 Người dùng review kết quả trước khi lưu vào hồ sơ. Điểm Rule-based match ở Discovery và nội dung trích xuất trong AI Studio là hai chức năng khác nhau.
 
-![CV đã scan và danh sách gợi ý](/images/5-Workshop/demo/frame-410.jpg)
+![CV đã scan và danh sách gợi ý](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-410.jpg)
 
-![Hồ sơ ở cuối video](/images/5-Workshop/demo/frame-435.jpg)
+![Hồ sơ ở cuối video](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-435.jpg)
 
 ## Kết quả và phạm vi nghiệm thu
 

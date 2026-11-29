@@ -12,13 +12,13 @@ pre: " <b> 5.5.1. </b> "
 
 **📸 Chụp tên file đã chọn.**
 
-![Template Edge đã upload](/images/5-Workshop/deploy/deploy-29-edge-template.png)
+![Template Edge đã upload](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-29-edge-template.png)
 
 2. Đặt tên `tindy-edge`. Điền `FrontendBucketName` theo Foundation Outputs, chọn `EdgeMode = maintenance`, để trống `VpcOriginId` và `AlbDnsName`.
 
 **📸 Chụp tên stack và đủ bốn tham số.**
 
-![Tham số Edge maintenance](/images/5-Workshop/deploy/deploy-30-edge-maintenance-parameters.png)
+![Tham số Edge maintenance](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-30-edge-maintenance-parameters.png)
 
 3. Thêm tag `Project=Tindy`, `Environment=tindy`, `Owner=TindyTeam`. Giữ Express mode tắt và rollback bật. Review rồi tạo stack.
 4. Chờ stack `CREATE_COMPLETE`, mở Outputs lấy `DistributionId`, `DistributionDomainName` và `EdgeMode`.
@@ -39,11 +39,11 @@ Xác minh HTTP `503` và JSON `{"status":"maintenance"}`. CloudFront giữ maint
 
 Đã chọn template edge.yaml, đặt tên stack tindy-edge, chọn frontend bucket từ Foundation, EdgeMode maintenance và để trống AlbDnsName/VpcOriginId. Đã thêm đủ ba tag vận hành.
 
-![Tag Edge](/images/5-Workshop/deploy/deploy-30a-edge-tags.png)
+![Tag Edge](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-30a-edge-tags.png)
 
 Trang Review hiển thị nút **Submit**. Termination protection hiện **Deactivated** theo ảnh Review.
 
-![Review trước khi Submit Edge](/images/5-Workshop/deploy/deploy-30b-edge-review-submit.png)
+![Review trước khi Submit Edge](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-30b-edge-review-submit.png)
 
 Đã Submit và xác minh stack `tindy-edge` đạt **CREATE_COMPLETE**. Ảnh Outputs ghi nhận đủ ba giá trị.
 
@@ -53,7 +53,7 @@ Trang Review hiển thị nút **Submit**. Termination protection hiện **Deact
 | `DistributionDomainName` | `d1vcn4g2ifl3k8.cloudfront.net` |
 | `EdgeMode` | `maintenance` |
 
-![Edge CREATE_COMPLETE và Outputs mới](/images/5-Workshop/deploy/deploy-32-edge-outputs.png)
+![Edge CREATE_COMPLETE và Outputs mới](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-32-edge-outputs.png)
 
 Dùng hostname mới để cấu hình `CloudFrontPublicHost` của Runtime. Chạy kiểm tra maintenance bằng HTTPS trước khi tiếp tục.
 
@@ -67,4 +67,4 @@ curl.exe -i https://d1vcn4g2ifl3k8.cloudfront.net/api/health/ready
 
 
 
-![HTTPS 503 maintenance](/images/5-Workshop/deploy/deploy-33-edge-maintenance-check.png)
+![HTTPS 503 maintenance](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-33-edge-maintenance-check.png)

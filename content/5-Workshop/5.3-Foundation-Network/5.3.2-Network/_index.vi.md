@@ -15,7 +15,7 @@ pre: " <b> 5.3.2. </b> "
 
 **📸 Chụp trang có tên network.yaml đã chọn.**
 
-![Upload template network.yaml](/images/5-Workshop/deploy/deploy-15-network-template.png)
+![Upload template network.yaml](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-15-network-template.png)
 
 3. Bấm Next, nhập Stack name `tindy-network`. Template này có tài nguyên và Outputs, không khai báo Parameters.
 
@@ -45,12 +45,12 @@ pre: " <b> 5.3.2. </b> "
 
 Đã đặt tên `tindy-network` và Console xác nhận template không khai báo tham số.
 
-![Tên stack Network](/images/5-Workshop/deploy/deploy-16-network-stack-name.png)
+![Tên stack Network](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-16-network-stack-name.png)
 
 Đã thêm các tag Project, Environment và Owner theo hướng dẫn.
 
-![Tag của Network](/images/5-Workshop/deploy/deploy-16a-network-tags.png)
+![Tag của Network](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-16a-network-tags.png)
 
 Stack đạt **CREATE_COMPLETE** và có đủ **Outputs (9)**. Ảnh Outputs ghi nhận cả trạng thái hoàn tất và các tham chiếu mạng mới dùng cho Database và Runtime. Dùng ID từ stack mới trong các lần triển khai tiếp theo.
 
-![Network CREATE_COMPLETE và Outputs](/images/5-Workshop/deploy/deploy-18-network-outputs.png)
+![Network CREATE_COMPLETE và Outputs](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-18-network-outputs.png)

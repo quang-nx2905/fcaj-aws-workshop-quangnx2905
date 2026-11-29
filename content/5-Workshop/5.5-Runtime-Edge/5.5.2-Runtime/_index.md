@@ -73,19 +73,19 @@ These values have been checked against the parameter screenshots. New Runtime cr
 
 Uploaded `runtime.yaml` and named the stack `tindy-runtime`.
 
-![Runtime template](/images/5-Workshop/deploy/deploy-34-runtime-template.png)
+![Runtime template](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-34-runtime-template.png)
 
-![Runtime stack name](/images/5-Workshop/deploy/deploy-35-runtime-stack-name.png)
+![Runtime stack name](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-35-runtime-stack-name.png)
 
 The image digest, Edge hostname and prefix list, secret/GuardDuty references, feature flags and new networking IDs match the prepared values. `DesiredCount = 0`, `DBProvisionMode = Fresh` and `AiPdfUploadsEnabled = false`. The four one-off task inputs remain empty for initial creation.
 
-![Image and Edge parameters](/images/5-Workshop/deploy/deploy-35a-runtime-parameters-image-edge.png)
+![Image and Edge parameters](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-35a-runtime-parameters-image-edge.png)
 
-![Database and task count parameters](/images/5-Workshop/deploy/deploy-35b-runtime-parameters-database.png)
+![Database and task count parameters](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-35b-runtime-parameters-database.png)
 
-![Integration and secret references](/images/5-Workshop/deploy/deploy-35c-runtime-parameters-integrations.png)
+![Integration and secret references](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-35c-runtime-parameters-integrations.png)
 
-![Subnet and VPC parameters](/images/5-Workshop/deploy/deploy-35d-runtime-parameters-subnets.png)
+![Subnet and VPC parameters](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-35d-runtime-parameters-subnets.png)
 
 ## 5. Create the stack and collect Outputs
 
@@ -97,21 +97,21 @@ Wait for `tindy-runtime — CREATE_COMPLETE`, then record `AlbDnsName`, `VpcOrig
 
 Verified tags, disabled Express mode, Roll back all resources, Use deletion policy and IAM capability acknowledgement.
 
-![Runtime tags](/images/5-Workshop/deploy/deploy-36-runtime-tags.png)
+![Runtime tags](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-36-runtime-tags.png)
 
-![Runtime options](/images/5-Workshop/deploy/deploy-36a-runtime-options.png)
+![Runtime options](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-36a-runtime-options.png)
 
-![Runtime IAM acknowledgement](/images/5-Workshop/deploy/deploy-36b-runtime-iam-capabilities.png)
+![Runtime IAM acknowledgement](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-36b-runtime-iam-capabilities.png)
 
 Review shows the Submit button to start stack creation.
 
-![Runtime Review before Submit](/images/5-Workshop/deploy/deploy-36c-runtime-review-submit.png)
+![Runtime Review before Submit](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-36c-runtime-review-submit.png)
 
 Runtime reached **CREATE_COMPLETE** with **Outputs (6)**.
 
-![Runtime completed](/images/5-Workshop/deploy/deploy-37-runtime-complete.png)
+![Runtime completed](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-37-runtime-complete.png)
 
-![Six Runtime Outputs](/images/5-Workshop/deploy/deploy-38-runtime-outputs.png)
+![Six Runtime Outputs](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-38-runtime-outputs.png)
 
 `AlbDnsName` and `VpcOriginId` configure Edge live mode. `ApiTargetGroupArn` supports health verification and alarm dimensions. `ApiTaskDefinitionArn`, `ApiServiceName` and `ClusterName` identify the API configuration and ECS resources.
 

@@ -16,7 +16,7 @@ Deploy stacks in dependency order, use stack Outputs as subsequent inputs, provi
 
 The diagram shows the arrangement of service groups and application components.
 
-![Additional Tindy architecture diagram](/images/5-Workshop/overview/tindy-architecture-supplement.png)
+![Additional Tindy architecture diagram](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/overview/tindy-architecture-supplement.png)
 
 | Component | Role |
 | --- | --- |

@@ -14,7 +14,7 @@ pre: " <b> 5.4.2. </b> "
 
 **📸 Chụp tên file đã chọn.**
 
-![Upload integrations.yaml](/images/5-Workshop/deploy/deploy-23-integrations-template.png)
+![Upload integrations.yaml](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-23-integrations-template.png)
 
 2. Đặt tên stack `tindy-integrations` và điền các tham số sau.
 
@@ -29,7 +29,7 @@ Runtime chưa có ALB và target group mới, nên hai metric dimension để tr
 
 **📸 Chụp tên stack và tham số, che email khi xuất bản nếu cần.**
 
-![Tham số Integrations](/images/5-Workshop/deploy/deploy-24-integrations-parameters.png)
+![Tham số Integrations](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-24-integrations-parameters.png)
 
 3. Thêm tag `Project=Tindy`, `Environment=tindy`, `Owner=TindyTeam`. Giữ Express mode tắt và rollback bật, xác nhận IAM capability theo Console, review rồi tạo stack.
 4. Chờ `CREATE_COMPLETE`, mở Outputs để lấy `GuardDutyProtectionPlanArn` và `GuardDutyQueueUrl` cho Runtime.
@@ -44,33 +44,33 @@ Runtime chưa có ALB và target group mới, nên hai metric dimension để tr
 
 Đã thêm đủ tag Project, Environment, Owner, tắt Express mode, bật rollback, giữ Use deletion policy và xác nhận IAM capability.
 
-![Tag Integrations](/images/5-Workshop/deploy/deploy-24a-integrations-tags.png)
+![Tag Integrations](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-24a-integrations-tags.png)
 
-![Options Integrations](/images/5-Workshop/deploy/deploy-24b-integrations-options.png)
+![Options Integrations](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-24b-integrations-options.png)
 
-![Xác nhận IAM capability Integrations](/images/5-Workshop/deploy/deploy-24c-integrations-iam-capabilities.png)
+![Xác nhận IAM capability Integrations](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-24c-integrations-iam-capabilities.png)
 
 ## Kết quả tạo stack và xác nhận SNS
 
 Stack `tindy-integrations` đã đạt **CREATE_COMPLETE**. Ảnh Outputs ghi nhận trạng thái hoàn tất và đủ **Outputs (7)**.
 
-![Integrations CREATE_COMPLETE](/images/5-Workshop/deploy/deploy-25-integrations-complete.png)
+![Integrations CREATE_COMPLETE](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-25-integrations-complete.png)
 
-![Bảy Outputs Integrations](/images/5-Workshop/deploy/deploy-26-integrations-outputs.png)
+![Bảy Outputs Integrations](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-26-integrations-outputs.png)
 
 Các tham chiếu Runtime cần sử dụng là `GuardDutyProtectionPlanArn` và `GuardDutyQueueUrl`. Các Outputs còn lại cung cấp protection plan ID, queue ARN, DLQ URL, tên DLQ alarm và SNS topic ARN.
 
 1. Mở thư **AWS Notification - Subscription Confirmation**, đối chiếu topic `tindy-integrations-scan-alerts` và bấm **Confirm subscription**.
 
-![Thư xác nhận SNS](/images/5-Workshop/deploy/deploy-27-integrations-sns-email.png)
+![Thư xác nhận SNS](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-27-integrations-sns-email.png)
 
 2. Tại trang xác nhận của SNS, bấm **Confirm Subscription**.
 
-![Trang xác nhận SNS](/images/5-Workshop/deploy/deploy-27a-integrations-sns-confirm-page.png)
+![Trang xác nhận SNS](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-27a-integrations-sns-confirm-page.png)
 
 3. Kiểm tra kết quả **Subscription confirmed!** và subscription ARN.
 
-![SNS Subscription confirmed](/images/5-Workshop/deploy/deploy-27b-integrations-sns-confirmed.png)
+![SNS Subscription confirmed](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-27b-integrations-sns-confirmed.png)
 
 Đã có bằng chứng SNS xác nhận thành công. Tiếp tục kiểm tra protection plan **Active**, tagging và hai prefix PDF để hoàn tất xác minh Integrations.
 
@@ -86,15 +86,15 @@ Mục 5.4.2 đã xác minh cấu hình hoạt động của các tài nguyên. �
 
 1. Mở **GuardDuty → Malware Protection**, tại ô **S3**, bấm **View feature**. Console ghi nhận bảo vệ một bucket.
 
-![GuardDuty Malware Protection](/images/5-Workshop/deploy/deploy-28a-guardduty-malware-protection.png)
+![GuardDuty Malware Protection](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-28a-guardduty-malware-protection.png)
 
 2. Tại **Protected buckets**, xác nhận đúng media bucket của Foundation, protection plan mới và trạng thái **Active**. Bảng hiển thị **2 prefix**.
 
-![Bucket được bảo vệ](/images/5-Workshop/deploy/deploy-28b-guardduty-protected-bucket.png)
+![Bucket được bảo vệ](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-28b-guardduty-protected-bucket.png)
 
 3. Mở bucket trong danh sách. Trang chi tiết xác nhận **Status = Active** và **Tag scanned objects = Yes**. Hai prefix đã được đối chiếu riêng bằng CLI là `certificates/pdf/` và `ai-input/pdf/`.
 
-![Chi tiết GuardDuty plan Active và tagging](/images/5-Workshop/deploy/deploy-28-integrations-guardduty-active.png)
+![Chi tiết GuardDuty plan Active và tagging](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-28-integrations-guardduty-active.png)
 
 Đã hoàn tất xác minh mục 5.4.2 gồm stack CREATE_COMPLETE, Outputs, SNS subscription confirmed và GuardDuty plan Active. Kiểm thử upload PDF sẽ thực hiện khi API và schema đã sẵn sàng.
 
@@ -123,19 +123,19 @@ Dự kiến Change Set Add ba alarm và Modify `ScanAlarmTopicPolicy` để cho 
 
 Ảnh trước khi cập nhật ghi nhận `tindy-integrations` CREATE_COMPLETE với bảy Outputs, gồm queue, DLQ, GuardDuty protection plan và scan alarm. Các tài nguyên tích hợp đang tồn tại trước khi bổ sung alarm ALB.
 
-![Integrations before monitoring update](/images/5-Workshop/deploy/deploy-68a-integrations-before-monitoring.png)
+![Integrations before monitoring update](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-68a-integrations-before-monitoring.png)
 
 Wizard chọn **Standard change set** và **Use existing template** trên stack `tindy-integrations`. Bước này dùng template hiện tại để bật các alarm có điều kiện bằng tham số.
 
-![Monitoring uses existing template](/images/5-Workshop/deploy/deploy-68b-monitoring-existing-template.png)
+![Monitoring uses existing template](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-68b-monitoring-existing-template.png)
 
 `AlbMetricLoadBalancer` đã điền `app/tindy--Inter-KlwCTvMOHRHo/e543836fc18c01a4`, khớp suffix ARN của InternalAlb hiện tại. CloudWatch dùng dimension này để xác định load balancer cần theo dõi.
 
-![ALB metric dimension](/images/5-Workshop/deploy/deploy-68c-monitoring-alb-dimension.png)
+![ALB metric dimension](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-68c-monitoring-alb-dimension.png)
 
 `AlbMetricTargetGroup` đã điền `targetgroup/tindy-ApiTa-VBQVMEGFV6ZL/9ba7ccbfe0bd71fa`, khớp suffix ARN của ApiTargetGroup hiện tại. Dimension này xác định nhóm target của API trong alarm HealthyHostCount và target 5xx.
 
-![Target group metric dimension](/images/5-Workshop/deploy/deploy-68d-monitoring-target-group-dimension.png)
+![Target group metric dimension](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-68d-monitoring-target-group-dimension.png)
 
 Hai tham số đã khớp dữ liệu read-only từ AWS. Tiếp tục Next, giữ các tham số và options khác, xác nhận IAM capability nếu yêu cầu rồi tạo Change Set. **📸 Chụp Resource changes khi CREATE_COMPLETE / AVAILABLE.** Chưa có bằng chứng Change Set được tạo hoặc monitoring update đã Execute tại mốc này.
 
@@ -152,7 +152,7 @@ Change Set `tindy-integrations-enable-alb-alarms` đạt **CREATE_COMPLETE**, Ex
 
 Ba alarm được thêm để theo dõi ALB/API, policy SNS được cập nhật tại chỗ để cho phép thông báo từ các alarm mới. Phạm vi thay đổi khớp hướng dẫn. Chưa có bằng chứng Execute tại mốc này.
 
-![Monitoring change set reviewed](/images/5-Workshop/deploy/deploy-69-monitoring-changeset.png)
+![Monitoring change set reviewed](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-69-monitoring-changeset.png)
 
 Bấm **Execute change set**, giữ rollback hiện tại và Use deletion policy nếu được hỏi, rồi xác nhận. Chờ stack **UPDATE_COMPLETE**. **📸 Chụp stack sau cập nhật.** Sau đó vào **CloudWatch → Alarms → All alarms**, Region N. Virginia, tìm `tindy-integrations`. **📸 Chụp danh sách bốn alarm** gồm ba alarm mới và ScanDeadLetterAlarm hiện có, cùng trạng thái thực tế. Nếu alarm mới còn INSUFFICIENT_DATA, refresh sau vài phút. Nếu ALARM, mở chi tiết xem State reason và metric trước khi kết luận.
 
@@ -160,10 +160,10 @@ Bấm **Execute change set**, giữ rollback hiện tại và Use deletion polic
 
 Hộp thoại Execute giữ rollback và Use deletion policy. Sau thực thi, `tindy-integrations` đạt **UPDATE_COMPLETE**.
 
-![Monitoring execution confirmation](/images/5-Workshop/deploy/deploy-70a-monitoring-execute.png)
+![Monitoring execution confirmation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-70a-monitoring-execute.png)
 
-![Integrations monitoring update complete](/images/5-Workshop/deploy/deploy-70b-monitoring-update-complete.png)
+![Integrations monitoring update complete](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-70b-monitoring-update-complete.png)
 
 CloudWatch hiển thị đủ bốn alarm **OK**, tất cả **Actions enabled**: ApiTarget5xxAlarm, AlbGenerated5xxAlarm, AlbNoHealthyTargetsAlarm và ScanDeadLetterAlarm. Đây là trạng thái tại thời điểm chụp. Chưa thực hiện thử nghiệm gây lỗi để xác minh phát thông báo alarm.
 
-![Four alarms OK with actions enabled](/images/5-Workshop/deploy/deploy-71-monitoring-four-alarms-ok.png)
+![Four alarms OK with actions enabled](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-71-monitoring-four-alarms-ok.png)

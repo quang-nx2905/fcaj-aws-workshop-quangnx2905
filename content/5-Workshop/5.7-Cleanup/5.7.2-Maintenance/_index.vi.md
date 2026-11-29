@@ -17,30 +17,30 @@ pre: " <b> 5.7.2. </b> "
 
 **📸 Chụp tham số trước khi tạo Change Set.**
 
-![Tham số Edge maintenance](/images/5-Workshop/cleanup/cleanup-03a-edge-maintenance-parameters.png)
+![Tham số Edge maintenance](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-03a-edge-maintenance-parameters.png)
 
 5. Giữ **Use existing role**, Express mode bỏ chọn, **Roll back all resources** và deployment validations bật. Tạo Change Set.
 
-![Tùy chọn Change Set Edge](/images/5-Workshop/cleanup/cleanup-03b-edge-maintenance-options.png)
+![Tùy chọn Change Set Edge](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-03b-edge-maintenance-options.png)
 
 6. Chờ `CREATE_COMPLETE` và execution status `AVAILABLE`.
 7. Trong Resource changes, xác nhận duy nhất `EdgeDistribution → Modify → Replacement = False`.
 
 **📸 Chụp Resource changes trước khi Execute.**
 
-![Change Set Edge](/images/5-Workshop/cleanup/cleanup-03-edge-maintenance-changeset.png)
+![Change Set Edge](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-03-edge-maintenance-changeset.png)
 
 8. Bấm **Execute change set**, giữ **Use deletion policy** và xác nhận.
 
-![Xác nhận Execute Edge](/images/5-Workshop/cleanup/cleanup-03c-edge-maintenance-execute.png)
+![Xác nhận Execute Edge](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-03c-edge-maintenance-execute.png)
 
 9. Mở **Events**, Refresh đến khi `tindy-edge — UPDATE_COMPLETE`.
 
-![Edge cập nhật hoàn tất](/images/5-Workshop/cleanup/cleanup-04-edge-maintenance-complete.png)
+![Edge cập nhật hoàn tất](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-04-edge-maintenance-complete.png)
 
 10. Mở **Outputs**, xác nhận `EdgeMode = maintenance`.
 
-![Outputs xác nhận maintenance](/images/5-Workshop/cleanup/cleanup-04a-edge-maintenance-outputs.png)
+![Outputs xác nhận maintenance](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-04a-edge-maintenance-outputs.png)
 
 11. Trong PowerShell, thay `<cloudfront-hostname>` bằng `DistributionDomainName` đã lưu và chạy lệnh sau.
 
@@ -52,4 +52,4 @@ Kết quả đã xác minh gồm HTTP `503 Service Unavailable`, `Server: CloudF
 
 **📸 Chụp lệnh, mã HTTP và JSON phản hồi trong cùng khung hình.**
 
-![API trả HTTP 503 maintenance](/images/5-Workshop/cleanup/cleanup-05-api-maintenance.png)
+![API trả HTTP 503 maintenance](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-05-api-maintenance.png)

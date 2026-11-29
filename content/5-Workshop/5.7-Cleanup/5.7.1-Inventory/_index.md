@@ -13,8 +13,8 @@ pre: " <b> 5.7.1. </b> "
 
 **📸 Capture the six stack names and status.**
 
-![Initial Tindy stacks](/images/5-Workshop/cleanup/cleanup-01-stacks-before.png)
+![Initial Tindy stacks](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-01-stacks-before.png)
 
 3. Open **tindy-edge → Outputs**, record `DistributionId`, `DistributionDomainName` and `EdgeMode`, initially `live`.
 
-![Initial Edge outputs](/images/5-Workshop/cleanup/cleanup-02-edge-before.png)
+![Initial Edge outputs](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-02-edge-before.png)

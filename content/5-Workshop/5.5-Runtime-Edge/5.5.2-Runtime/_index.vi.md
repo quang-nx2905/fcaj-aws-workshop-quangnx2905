@@ -73,19 +73,19 @@ Các giá trị trên đã được đối chiếu với ảnh nhập tham số.
 
 Đã upload đúng `runtime.yaml`, đặt tên stack `tindy-runtime`.
 
-![Upload runtime.yaml](/images/5-Workshop/deploy/deploy-34-runtime-template.png)
+![Upload runtime.yaml](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-34-runtime-template.png)
 
-![Tên stack Runtime](/images/5-Workshop/deploy/deploy-35-runtime-stack-name.png)
+![Tên stack Runtime](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-35-runtime-stack-name.png)
 
 Đã đối chiếu image digest, CloudFront hostname và prefix list, tham chiếu secrets/GuardDuty, các feature flag và ID subnet/security group mới. `DesiredCount = 0`, `DBProvisionMode = Fresh`, `AiPdfUploadsEnabled = false`. Bốn tham số phục vụ one-off task đang trống theo giai đoạn tạo cơ bản.
 
-![Tham số image và Edge](/images/5-Workshop/deploy/deploy-35a-runtime-parameters-image-edge.png)
+![Tham số image và Edge](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-35a-runtime-parameters-image-edge.png)
 
-![Tham số DB và DesiredCount](/images/5-Workshop/deploy/deploy-35b-runtime-parameters-database.png)
+![Tham số DB và DesiredCount](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-35b-runtime-parameters-database.png)
 
-![Tham số Integrations và secrets](/images/5-Workshop/deploy/deploy-35c-runtime-parameters-integrations.png)
+![Tham số Integrations và secrets](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-35c-runtime-parameters-integrations.png)
 
-![Tham số subnet và VPC](/images/5-Workshop/deploy/deploy-35d-runtime-parameters-subnets.png)
+![Tham số subnet và VPC](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-35d-runtime-parameters-subnets.png)
 
 ## 5. Tạo stack và lấy Outputs
 
@@ -97,21 +97,21 @@ Chờ `tindy-runtime — CREATE_COMPLETE`, mở Outputs lấy `AlbDnsName`, `Vpc
 
 Đã thêm đủ tag và xác minh Express mode tắt, Roll back all resources, Use deletion policy cùng IAM capability đã được chọn.
 
-![Tag Runtime](/images/5-Workshop/deploy/deploy-36-runtime-tags.png)
+![Tag Runtime](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-36-runtime-tags.png)
 
-![Options Runtime](/images/5-Workshop/deploy/deploy-36a-runtime-options.png)
+![Options Runtime](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-36a-runtime-options.png)
 
-![Xác nhận IAM Runtime](/images/5-Workshop/deploy/deploy-36b-runtime-iam-capabilities.png)
+![Xác nhận IAM Runtime](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-36b-runtime-iam-capabilities.png)
 
 Trang Review hiển thị nút Submit để bắt đầu tạo stack.
 
-![Review Runtime trước Submit](/images/5-Workshop/deploy/deploy-36c-runtime-review-submit.png)
+![Review Runtime trước Submit](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-36c-runtime-review-submit.png)
 
 Runtime đã đạt **CREATE_COMPLETE**, có **Outputs (6)**. Ảnh Outputs ghi nhận trạng thái stack cùng các tham chiếu mới.
 
-![Runtime CREATE_COMPLETE](/images/5-Workshop/deploy/deploy-37-runtime-complete.png)
+![Runtime CREATE_COMPLETE](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-37-runtime-complete.png)
 
-![Sáu Outputs Runtime](/images/5-Workshop/deploy/deploy-38-runtime-outputs.png)
+![Sáu Outputs Runtime](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-38-runtime-outputs.png)
 
 | Output | Vai trò ở giai đoạn sau |
 | --- | --- |

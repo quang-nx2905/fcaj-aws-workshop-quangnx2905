@@ -21,23 +21,23 @@ Sau khi import, dùng lại `foundation.yaml` để bổ sung IAM role qua Chang
 
 **📸 Chụp menu bắt đầu import.**
 
-![Chọn import tài nguyên hiện có](/images/5-Workshop/deploy/deploy-01-foundation-import-start.png)
+![Chọn import tài nguyên hiện có](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-01-foundation-import-start.png)
 
 3. Đọc trang giới thiệu, bấm **Next** để đến Specify template.
 
-![Giới thiệu thao tác import](/images/5-Workshop/deploy/deploy-01a-foundation-import-introduction.png)
+![Giới thiệu thao tác import](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-01a-foundation-import-introduction.png)
 
 4. Chọn **Upload a template file**, tải `foundation-import.yaml` trong thư mục backup đã chuẩn bị.
 
 **📸 Chụp trang có tên file đã chọn.**
 
-![Upload foundation-import.yaml](/images/5-Workshop/deploy/deploy-02-foundation-import-template.png)
+![Upload foundation-import.yaml](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-02-foundation-import-template.png)
 
 5. Bấm **Next** đến **Identify resources**, đối chiếu **Resources to import (9)**.
 
-![Bảng identifier phần trên](/images/5-Workshop/deploy/deploy-03-foundation-identifiers-empty-top.png)
+![Bảng identifier phần trên](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-03-foundation-identifiers-empty-top.png)
 
-![Bảng identifier phần dưới](/images/5-Workshop/deploy/deploy-03a-foundation-identifiers-empty-bottom.png)
+![Bảng identifier phần dưới](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-03a-foundation-identifiers-empty-bottom.png)
 
 ## 3. Điền identifier theo mapping
 
@@ -59,9 +59,9 @@ Copy giá trị từ `console-import-identifiers.csv` đã xuất trước thao 
 
 Đã điền đủ chín identifier và đối chiếu với mapping lưu trước cleanup.
 
-![Identifier đã điền phần trên](/images/5-Workshop/deploy/deploy-04-foundation-identifiers-filled-top.png)
+![Identifier đã điền phần trên](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-04-foundation-identifiers-filled-top.png)
 
-![Identifier đã điền phần dưới](/images/5-Workshop/deploy/deploy-04a-foundation-identifiers-filled-bottom.png)
+![Identifier đã điền phần dưới](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-04a-foundation-identifiers-filled-bottom.png)
 
 ## 4. Tham số dùng cho giai đoạn import
 
@@ -71,9 +71,9 @@ Bấm **Next** đến Specify stack details, nhập tên stack `tindy-foundation
 
 Đã xác minh tên stack `tindy-foundation`, `GitHubOidcProviderMode = Create`, ba tùy chọn bật role là `false` và bốn trường tham chiếu Runtime/Frontend để trống.
 
-![Tên stack Foundation và tham số phần trên](/images/5-Workshop/deploy/deploy-05-foundation-import-stack-details.png)
+![Tên stack Foundation và tham số phần trên](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-05-foundation-import-stack-details.png)
 
-![Tham số import Foundation phần dưới](/images/5-Workshop/deploy/deploy-05a-foundation-import-parameters.png)
+![Tham số import Foundation phần dưới](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-05a-foundation-import-parameters.png)
 
 ## 5. Kiểm tra trước khi import
 
@@ -81,15 +81,15 @@ Bấm **Next** đến Review. Đối chiếu tên stack, các tham số và chí
 
 Đã mở trang Review và đối chiếu đủ chín tài nguyên cùng tham số đã chọn.
 
-![Review chín tài nguyên Foundation](/images/5-Workshop/deploy/deploy-06-foundation-import-review-resources.png)
+![Review chín tài nguyên Foundation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-06-foundation-import-review-resources.png)
 
-![Review tham số Foundation](/images/5-Workshop/deploy/deploy-06a-foundation-import-review-parameters.png)
+![Review tham số Foundation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-06a-foundation-import-review-parameters.png)
 
 ### Xử lý lỗi Outputs khi tạo import Change Set
 
 Lượt đầu file import còn Outputs và CloudFormation báo `As part of the import operation, you cannot modify or add [Outputs]`. Change Set chưa được tạo thành công, chưa có bằng chứng import hoàn tất.
 
-![CloudFormation từ chối Outputs trong import](/images/5-Workshop/deploy/deploy-06b-foundation-import-outputs-error.png)
+![CloudFormation từ chối Outputs trong import](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-06b-foundation-import-outputs-error.png)
 
 Đã sửa `foundation-import.yaml` bằng cách bỏ toàn bộ Outputs. Quay về **Specify template**, upload lại file đã sửa, đối chiếu lại đủ chín identifier và giữ các tham số import đã hướng dẫn. Sau khi import hoàn tất, thêm lại Outputs qua thao tác cập nhật với template chính `foundation.yaml`.
 
@@ -97,13 +97,13 @@ Lượt đầu file import còn Outputs và CloudFormation báo `As part of the 
 
 Upload lại file đã bỏ Outputs và giữ identifier cùng tham số trước đó. Change Set đã tạo thành công với **Changes (9)** và cả chín Action đều là `Import`.
 
-![Review tài nguyên sau sửa template](/images/5-Workshop/deploy/deploy-07-foundation-import-review-resources.png)
+![Review tài nguyên sau sửa template](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-07-foundation-import-review-resources.png)
 
-![Review tham số sau sửa template](/images/5-Workshop/deploy/deploy-07a-foundation-import-review-parameters.png)
+![Review tham số sau sửa template](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-07a-foundation-import-review-parameters.png)
 
 **📸 Chụp bảng chín Action Import trước khi thực thi.**
 
-![Chín tài nguyên có Action Import](/images/5-Workshop/deploy/deploy-07b-foundation-nine-import-actions.png)
+![Chín tài nguyên có Action Import](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-07b-foundation-nine-import-actions.png)
 
 ## 6. Thực thi import
 
@@ -113,7 +113,7 @@ Bấm **Import resources**, theo dõi tab **Events** của `tindy-foundation` đ
 
 Đã thực thi import thành công. Ảnh tab **Resources** cho thấy stack `tindy-foundation` đạt `IMPORT_COMPLETE`, danh sách có **Resources (9)** và các tài nguyên đang hiển thị có trạng thái `UPDATE_COMPLETE`.
 
-![Foundation IMPORT_COMPLETE và Resources](/images/5-Workshop/deploy/deploy-09-foundation-imported-resources.png)
+![Foundation IMPORT_COMPLETE và Resources](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-09-foundation-imported-resources.png)
 
 Bước tiếp theo là cập nhật stack bằng template chính `foundation.yaml` để khôi phục Outputs và cấu hình các IAM role theo giai đoạn triển khai.
 
@@ -134,19 +134,19 @@ Xác nhận IAM capability rồi tạo Change Set. Dự kiến Resource changes 
 
 Đã mở **Stack actions → Create a change set**, chọn **Standard change set → Replace existing template → Upload a template file** và tải đúng `foundation.yaml`.
 
-![Foundation sau import](/images/5-Workshop/deploy/deploy-09a-foundation-imported-resources.png)
+![Foundation sau import](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-09a-foundation-imported-resources.png)
 
-![Menu tạo Change Set Foundation](/images/5-Workshop/deploy/deploy-10a-foundation-create-changeset-menu.png)
+![Menu tạo Change Set Foundation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-10a-foundation-create-changeset-menu.png)
 
-![Chọn template chính foundation.yaml](/images/5-Workshop/deploy/deploy-10-foundation-main-template.png)
+![Chọn template chính foundation.yaml](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-10-foundation-main-template.png)
 
 Đã đặt tên Change Set `tindy-foundation-restore-template` và xác minh tham số `GitHubOidcProviderMode = Create`, `InfraPlannerEnabled = true`, `BackendDeployEnabled = false`, `LifecycleWorkflowsEnabled = false`. Bốn trường tham chiếu role Runtime và cấu hình Frontend đang để trống theo giai đoạn triển khai.
 
 **📸 Chụp tên Change Set và đủ tham số.**
 
-![Tham số template chính Foundation](/images/5-Workshop/deploy/deploy-11-foundation-main-parameters.png)
+![Tham số template chính Foundation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-11-foundation-main-parameters.png)
 
-![Tham số Foundation phần dưới](/images/5-Workshop/deploy/deploy-11a-foundation-main-parameters-bottom.png)
+![Tham số Foundation phần dưới](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-11a-foundation-main-parameters-bottom.png)
 
 Bấm Next, giữ Express mode tắt, rollback bật và xác nhận IAM capability theo Console. Tạo Change Set rồi kiểm tra Resource changes.
 
@@ -154,7 +154,7 @@ Change Set `tindy-foundation-restore-template` đã đạt `CREATE_COMPLETE`, ex
 
 **📸 Chụp Resource changes trước khi Execute.**
 
-![Change Set khôi phục template Foundation](/images/5-Workshop/deploy/deploy-12-foundation-main-changeset.png)
+![Change Set khôi phục template Foundation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-12-foundation-main-changeset.png)
 
 Bấm **Execute change set**, giữ **Use deletion policy** nếu Console hiển thị lựa chọn, rồi theo dõi Events đến `tindy-foundation — UPDATE_COMPLETE`. Sau đó kiểm tra Outputs có các tham chiếu bucket, ECR, secret, OIDC và `InfraPlannerRoleArn` phục vụ những bước tiếp theo.
 
@@ -162,15 +162,15 @@ Bấm **Execute change set**, giữ **Use deletion policy** nếu Console hiển
 
 Đã xác nhận thực thi Change Set với **Use deletion policy**.
 
-![Thực thi Change Set Foundation](/images/5-Workshop/deploy/deploy-12a-foundation-main-execute.png)
+![Thực thi Change Set Foundation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-12a-foundation-main-execute.png)
 
 Stack đã đạt **UPDATE_COMPLETE**. Ảnh tại tab Outputs ghi nhận trạng thái stack cùng **Outputs (14)**.
 
-![Foundation UPDATE_COMPLETE](/images/5-Workshop/deploy/deploy-13-foundation-main-update-complete.png)
+![Foundation UPDATE_COMPLETE](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-13-foundation-main-update-complete.png)
 
-![Outputs Foundation phần trên](/images/5-Workshop/deploy/deploy-14-foundation-main-outputs-top.png)
+![Outputs Foundation phần trên](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-14-foundation-main-outputs-top.png)
 
-![Outputs Foundation phần dưới](/images/5-Workshop/deploy/deploy-14a-foundation-main-outputs-bottom.png)
+![Outputs Foundation phần dưới](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-14a-foundation-main-outputs-bottom.png)
 
 Đã khôi phục các tham chiếu frontend/media bucket, ECR, application secret, OIDC, Data Protection path và `InfraPlannerRoleArn`. Backend deploy, frontend deploy và lifecycle role sẽ được cấu hình theo đầu vào Runtime và Edge mới ở giai đoạn sau. Các ARN role trong GitHub repository variables cần đối chiếu theo Outputs mới trước khi sử dụng workflow tương ứng.
 

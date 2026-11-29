@@ -51,7 +51,7 @@ Complete Basic information, Technical skills, Preferred role, Availability, Inte
 
 Profile data introduces the member's background and supplies matching inputs. The Discovery scores demonstrated later are **Rule-based match** results.
 
-![Selecting onboarding skills](/images/5-Workshop/demo/frame-50.jpg)
+![Selecting onboarding skills](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-50.jpg)
 
 ## 3. Create a project and recruitment position
 
@@ -61,7 +61,7 @@ The wizard covers **The big picture → People & skills → Commitment & review*
 
 After saving, the project appears as recruiting in Leader Workspace, ready to receive applications and support teammate discovery.
 
-![Created project in Leader Workspace](/images/5-Workshop/demo/frame-180.jpg)
+![Created project in Leader Workspace](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-180.jpg)
 
 ## 4. Discover projects and review applications
 
@@ -71,7 +71,7 @@ The video submits an application to `Learning Roadmap Board [Demo]` for Backend 
 
 The score in the recording is an example, not a fixed expected value for every user. Results depend on profiles, positions, availability and current data.
 
-![Leader reviewing an application](/images/5-Workshop/demo/frame-230.jpg)
+![Leader reviewing an application](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-230.jpg)
 
 ## 5. Exchange project messages
 
@@ -79,7 +79,7 @@ Open **Messages → Project chats** and select a project shared by both accounts
 
 The recording shows two-way messaging in `Learning Roadmap Board [Demo]`. After teammate acceptance, `Campus Study Hub [Demo]` also shows member events and project messages. This is UI behavior evidence; the recording does not separately show a DevTools WebSocket 101 response.
 
-![Two sessions exchanging project messages](/images/5-Workshop/demo/frame-250.jpg)
+![Two sessions exchanging project messages](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-250.jpg)
 
 ## 6. Find teammates and send invitations
 
@@ -87,9 +87,9 @@ Switch to **Find Teammates**, select a project you lead and its open position. T
 
 Follow the shortlist/invitation flow for a suitable candidate. The recipient opens **My Projects → Invited** to review and respond. The recording shows an **Accepted** invitation, member join events and the team's project chat.
 
-![Frontend Developer candidate matching](/images/5-Workshop/demo/frame-310.jpg)
+![Frontend Developer candidate matching](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-310.jpg)
 
-![Accepted invitation and project chat](/images/5-Workshop/demo/frame-350.jpg)
+![Accepted invitation and project chat](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-350.jpg)
 
 ## 7. Additional practice: certificates and attachments
 
@@ -105,9 +105,9 @@ In the video, `CV_Backend.pdf` reaches **Scan complete. Ready to extract.**. Rev
 
 Review extracted information before saving it. Discovery Rule-based match scores and AI Studio extraction are separate features.
 
-![Scanned CV and extracted suggestions](/images/5-Workshop/demo/frame-410.jpg)
+![Scanned CV and extracted suggestions](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-410.jpg)
 
-![Profile at the end of the recording](/images/5-Workshop/demo/frame-435.jpg)
+![Profile at the end of the recording](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/demo/frame-435.jpg)
 
 ## Results and verification scope
 

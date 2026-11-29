@@ -12,9 +12,9 @@ Runtime is UPDATE_COMPLETE with API Desired 1 / Running 1 / Pending 0 and ALB 1 
 
 Open CloudFormation → tindy-runtime → Outputs and copy `AlbDnsName` and `VpcOriginId`. `AlbDnsName` identifies the internal ALB hostname. `VpcOriginId` identifies the CloudFront VPC Origin created by Runtime. Use the Console copy control, preserve letter case and avoid pasted whitespace. AlbDnsName must contain only the hostname, without a protocol or path.
 
-![Runtime ALB DNS output](/images/5-Workshop/deploy/deploy-59a-runtime-alb-output.png)
+![Runtime ALB DNS output](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-59a-runtime-alb-output.png)
 
-![Runtime VPC Origin ID output](/images/5-Workshop/deploy/deploy-59b-runtime-vpc-origin-output.png)
+![Runtime VPC Origin ID output](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-59b-runtime-vpc-origin-output.png)
 
 ## 2. Create the Edge live change set
 
@@ -35,15 +35,15 @@ After successful execution in the next stage, verify readiness through HTTPS on 
 
 **Standard change set** and **Use existing template** were selected for `tindy-edge`. The banner mentioning `tindy-runtime-start-api` refers to the earlier Runtime execution.
 
-![Edge live uses existing template](/images/5-Workshop/deploy/deploy-60a-edge-live-existing-template.png)
+![Edge live uses existing template](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-60a-edge-live-existing-template.png)
 
 The change set name is `tindy-edge-go-live`. The description retains the existing Edge template description.
 
-![Edge live change set name](/images/5-Workshop/deploy/deploy-60b-edge-live-changeset-name.png)
+![Edge live change set name](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-60b-edge-live-changeset-name.png)
 
 The Parameters screenshot records `EdgeMode = live`, populated `AlbDnsName` and `VpcOriginId`, and the retained `FrontendBucketName` value `tindy-foundation-frontendbucket-dxzgxfyg75gu`. The ALB hostname has no protocol prefix. Copy both origin inputs verbatim from Runtime Outputs to avoid character transcription errors.
 
-![Edge live parameters](/images/5-Workshop/deploy/deploy-60c-edge-live-parameters.png)
+![Edge live parameters](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-60c-edge-live-parameters.png)
 
 Continue with Next, retain current options, review, then create the change set. **📸 Capture Resource changes at CREATE_COMPLETE and execution status AVAILABLE.** Change-set completion and live Edge activation remain unverified at this milestone.
 
@@ -57,7 +57,7 @@ Change set `tindy-edge-go-live` reached **CREATE_COMPLETE**, Execution status **
 
 Exactly one resource changes in place, matching the origin and routing configuration update for live mode. Execution and readiness through CloudFront remain unverified at this milestone.
 
-![Edge live change set review](/images/5-Workshop/deploy/deploy-61-edge-live-changeset.png)
+![Edge live change set review](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-61-edge-live-changeset.png)
 
 ## 5. Execute and verify readiness
 
@@ -75,7 +75,7 @@ Expect HTTP 200. **📸 Capture the full HTTP status and response body.** If an 
 
 Stack `tindy-edge` reached **UPDATE_COMPLETE**. Outputs confirm `EdgeMode = live`, distribution ID `E39MIF3N8DR3D6`, and hostname `d1vcn4g2ifl3k8.cloudfront.net`.
 
-![Edge live update complete](/images/5-Workshop/deploy/deploy-62-edge-live-update-complete.png)
+![Edge live update complete](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-62-edge-live-update-complete.png)
 
 The HTTPS request to `/api/health/ready` returned **HTTP/1.1 200 OK** with body:
 
@@ -85,7 +85,7 @@ The HTTPS request to `/api/health/ready` returned **HTTP/1.1 200 OK** with body:
 
 The response records Server Kestrel, Via CloudFront, X-Cache Miss from cloudfront, and Cache-Control no-store, no-cache. This establishes API readiness through the CloudFront hostname after live activation. Login, media, AI PDF and frontend flows remain unverified by this check.
 
-![CloudFront API readiness HTTP 200](/images/5-Workshop/deploy/deploy-63-cloudfront-readiness-200.png)
+![CloudFront API readiness HTTP 200](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-63-cloudfront-readiness-200.png)
 
 Next, inspect the frontend on the same hostname and reconcile OAuth callbacks and frontend release configuration with the new URL. Integrations alarm dimensions and AI PDF remain separate follow-up stages.
 
@@ -93,7 +93,7 @@ Next, inspect the frontend on the same hostname and reconcile OAuth callbacks an
 
 The browser screenshot records the Tindy login page with its logo, introduction, Email or Username/Password fields, Sign in button, and Google/GitHub buttons. This establishes login page rendering. Password login and OAuth success remain unverified.
 
-![Tindy frontend login page](/images/5-Workshop/deploy/deploy-64-frontend-login-page.png)
+![Tindy frontend login page](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-64-frontend-login-page.png)
 
 ### Verify demo account login
 
@@ -107,7 +107,7 @@ Following demo account login, the frontend displays Discover Projects and the `N
 
 Your overview shows **Loaded 20**. This records the number loaded in the interface at capture time and does not establish the database project total. The screenshot confirms a signed-in page and displayed Discovery data. Apply/Save actions, session persistence after reload, Find Teammates and OAuth remain unverified.
 
-![Demo login and Discover Projects](/images/5-Workshop/deploy/deploy-65-demo-login-discover-projects.png)
+![Demo login and Discover Projects](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-65-demo-login-discover-projects.png)
 
 Next, reload to check session persistence, open **Full specs** on the project card to inspect project details, then switch to **Find Teammates** to inspect member data. **📸 Capture project details and Find Teammates after data loads.**
 
@@ -115,10 +115,10 @@ Next, reload to check session persistence, open **Full specs** on the project ca
 
 Project Details loads `Student Marketplace [Demo]`, recruiting status, leader `Trần Thu Hà (Demo)`, 1/7 members, description, goals and technology stack. Apply to Position, Save and Message leader controls are visible. The screenshot establishes details rendering. These write actions have not been verified.
 
-![Project details loaded](/images/5-Workshop/deploy/deploy-66-project-details.png)
+![Project details loaded](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-66-project-details.png)
 
 Find Teammates displays `Campus Room Booking [Demo]`, a Backend Developer position with two open slots, candidate `Phan Nhật Minh (Demo)` and **55% Position Match**. The match inspector shows required skills 0%, preferred role 100%, availability 100% and optional skills 50%. Your overview records Loaded 19 at capture time.
 
-![Find Teammates and position match](/images/5-Workshop/deploy/deploy-67-find-teammates.png)
+![Find Teammates and position match](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/deploy/deploy-67-find-teammates.png)
 
 Both pages rendered data in the signed-in interface. These screenshots do not independently establish an F5 reload or retrieval of all 50 projects. Apply, Save, Shortlist, Invite, OAuth and media/AI require separate checks within the demonstration scope.

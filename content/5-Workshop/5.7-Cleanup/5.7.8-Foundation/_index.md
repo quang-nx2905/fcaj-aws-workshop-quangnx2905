@@ -16,35 +16,35 @@ Foundation has 13 resources and termination protection enabled. Its deployed tem
 
 **📸 Capture both parts of Resources.**
 
-![Foundation resources before deletion](/images/5-Workshop/cleanup/cleanup-28-foundation-resources-before.png)
+![Foundation resources before deletion](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-28-foundation-resources-before.png)
 
-![Foundation resources lower section](/images/5-Workshop/cleanup/cleanup-28a-foundation-resources-bottom.png)
+![Foundation resources lower section](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-28a-foundation-resources-bottom.png)
 
 2. Open **Outputs** and record the 17 outputs covering ECR, S3, secret, OIDC and IAM role references plus the Data Protection path. `DataProtectionParameterPath` identifies the SSM path used by the API. Keys created by the API at runtime require management separately from stack resources.
 
 **📸 Capture both parts of Outputs.**
 
-![Foundation outputs before deletion](/images/5-Workshop/cleanup/cleanup-29-foundation-outputs-before.png)
+![Foundation outputs before deletion](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-29-foundation-outputs-before.png)
 
-![Foundation outputs lower section](/images/5-Workshop/cleanup/cleanup-29a-foundation-outputs-bottom.png)
+![Foundation outputs lower section](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-29a-foundation-outputs-bottom.png)
 
 3. Select **Stack actions → Edit termination protection**, confirm `tindy-foundation`, choose **Deactivated** and save.
 
 **📸 Capture Deactivated before saving.**
 
-![Disable Foundation termination protection](/images/5-Workshop/cleanup/cleanup-30-foundation-disable-termination-protection.png)
+![Disable Foundation termination protection](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-30-foundation-disable-termination-protection.png)
 
 4. Select **Delete stack**, enter `tindy-foundation` and leave Express mode unchecked.
 
 **📸 Capture the deletion confirmation.**
 
-![Foundation deletion confirmation](/images/5-Workshop/cleanup/cleanup-31-foundation-delete-confirm.png)
+![Foundation deletion confirmation](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-31-foundation-delete-confirm.png)
 
 5. Confirm deletion and monitor Events. If the stack disappears from Active, select **Deleted** and locate Foundation.
 6. Verify `tindy-foundation — DELETE_COMPLETE`. `DELETE_SKIPPED` indicates resources retained under the template policy. The screenshot shows the OIDC provider, ECR repository and frontend bucket retained, while the displayed roles were deleted.
 
 **📸 Capture completed stack deletion and DELETE_SKIPPED resources.**
 
-![Foundation deleted with retained resources](/images/5-Workshop/cleanup/cleanup-32-foundation-deleted.png)
+![Foundation deleted with retained resources](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-32-foundation-deleted.png)
 
 All six stacks in this session have been deleted successfully. Use the saved mapping to import retained Foundation resources into the new stack. Verify their existence and configuration before import.

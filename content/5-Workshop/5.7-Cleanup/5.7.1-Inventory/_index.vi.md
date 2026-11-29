@@ -23,8 +23,8 @@ pre: " <b> 5.7.1. </b> "
 
 **📸 Chụp danh sách sáu stack cùng cột Status trước cleanup.**
 
-![Sáu stack Tindy trước cleanup](/images/5-Workshop/cleanup/cleanup-01-stacks-before.png)
+![Sáu stack Tindy trước cleanup](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-01-stacks-before.png)
 
 4. Mở **tindy-edge → Outputs**, ghi lại `DistributionId`, `DistributionDomainName` và `EdgeMode`. Edge ban đầu ở chế độ `live`. Giữ hostname để gọi kiểm tra maintenance.
 
-![Outputs của Edge trước maintenance](/images/5-Workshop/cleanup/cleanup-02-edge-before.png)
+![Outputs của Edge trước maintenance](/fcaj-aws-workshop-quangnx2905/images/5-Workshop/cleanup/cleanup-02-edge-before.png)
