@@ -15,7 +15,7 @@ pre: " <b> 3.2. </b> "
 
 This architecture connects an orchestrator, specialist agents, and Code Interpreter to a retrieval tool behind AgentCore Gateway. Cedar evaluates who can invoke the tool. Metadata filters limit the documents that can be returned to the tenant and permissions of the user who initiated the request.
 
-![Cover illustration for the multi-agent architecture with multi-tenant RAG, AgentCore, and Cedar](/images/3-BlogsPosted/3.2-Blog2/multi-agent-rag-cover.png)
+{{< site-image src="images/3-BlogsPosted/3.2-Blog2/multi-agent-rag-cover.png" alt="Cover illustration for the multi-agent architecture with multi-tenant RAG, AgentCore, and Cedar" >}}
 
 ## 1. The Multi-Tenant RAG Problem
 
@@ -25,7 +25,7 @@ Multi-agent orchestration creates additional points where document content moves
 
 ## 2. One Orchestrator Owns the Request
 
-![Next.js sends a request to the orchestrator, which retrieves context and delegates to specialist agents](/images/3-BlogsPosted/3.2-Blog2/multi-agent-orchestration.png)
+{{< site-image src="images/3-BlogsPosted/3.2-Blog2/multi-agent-orchestration.png" alt="Next.js sends a request to the orchestrator, which retrieves context and delegates to specialist agents" >}}
 
 | Component | Responsibility |
 | --- | --- |
@@ -48,7 +48,7 @@ The interpreter agent decides what calculation or transformation to perform. Cod
 
 ## 3. The Tool Invocation and Retrieval Boundaries
 
-![AgentCore Gateway uses Cedar to decide whether to invoke the knowledge-base tool or deny the request](/images/3-BlogsPosted/3.2-Blog2/knowledge-base-tool-boundary.png)
+{{< site-image src="images/3-BlogsPosted/3.2-Blog2/knowledge-base-tool-boundary.png" alt="AgentCore Gateway uses Cedar to decide whether to invoke the knowledge-base tool or deny the request" >}}
 
 **Retrieval path** Orchestrator → AgentCore Gateway → Cedar → knowledge-base tool → Bedrock Knowledge Bases.
 
@@ -61,7 +61,7 @@ Permission to invoke the tool allows the request to proceed to the document acce
 
 ## 4. Identity Follows the Request
 
-![Cognito, Next.js, IAM, JWT, and the trusted scope used to build the retrieval filter](/images/3-BlogsPosted/3.2-Blog2/identity-across-agents.png)
+{{< site-image src="images/3-BlogsPosted/3.2-Blog2/identity-across-agents.png" alt="Cognito, Next.js, IAM, JWT, and the trusted scope used to build the retrieval filter" >}}
 
 1. **Cognito authenticates the user.** The Next.js backend validates the token used by its session, including signature, issuer, expiry, and applicable token type and client checks. It resolves tenant membership, user ID, and groups from a trusted source.
 2. **Service identity authorizes runtime calls.** IAM can authorize the backend to invoke the runtime and grant each workload the AWS permissions it needs. Runtime permissions and the user's document access are evaluated at their respective boundaries.
@@ -93,7 +93,7 @@ This condition binds one tool call to the caller's tenant. Trusted application l
 
 ## 6. Filter Metadata Before Context Reaches Agents
 
-![The knowledge-base tool combines query text with trusted permissions and sends a tenant-scoped filter to Bedrock](/images/3-BlogsPosted/3.2-Blog2/tenant-scoped-retrieval.png)
+{{< site-image src="images/3-BlogsPosted/3.2-Blog2/tenant-scoped-retrieval.png" alt="The knowledge-base tool combines query text with trusted permissions and sends a tenant-scoped filter to Bedrock" >}}
 
 On ingestion, the application assigns `tenantId` and `ownerId` from trusted identity. `allowedGroups` lists the groups permitted to read the document in that tenant. `visibility` can represent sharing allowed by the application's policy. Metadata and document permissions need to stay in sync when access changes.
 

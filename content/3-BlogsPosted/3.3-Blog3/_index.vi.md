@@ -13,13 +13,13 @@ pre: " <b> 3.3. </b> "
 - **Ngày đăng** 12/11/2026
 - **Cập nhật lần cuối** 13/11/2026
 
-![Ảnh bìa bài viết đánh giá AWS Emulator qua ứng dụng serverless](/images/3-BlogsPosted/3.3-Blog3/aws-emulator-cover.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/aws-emulator-cover.png" alt="Ảnh bìa bài viết đánh giá AWS Emulator qua ứng dụng serverless" >}}
 
 Tác giả thử chuyển integration test của **AWS Lambda Handler Cookbook** từ tài nguyên AWS đã triển khai sang AWS Emulator. Trong lần chạy được báo cáo, **34 integration test đều qua trong khoảng 7 giây**. Phần logic Lambda và nội dung từng test được giữ lại. Thay đổi chủ yếu nằm ở cách khởi động môi trường test, chọn endpoint cho AWS SDK và xử lý những hành vi mà bản emulator đang dùng chưa mô phỏng được. [Bài gốc và kết quả thử nghiệm](https://ranthebuilder.cloud/blog/aws-emulator-first-impressions-from-a-real-serverless-app/)
 
 ## 1. Quy trình kiểm thử trước khi có emulator
 
-![Tháp kiểm thử ban đầu cho thấy integration và E2E phụ thuộc vào tài nguyên đã triển khai trên AWS](/images/3-BlogsPosted/3.3-Blog3/testing-pyramid-before.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/testing-pyramid-before.png" alt="Tháp kiểm thử ban đầu cho thấy integration và E2E phụ thuộc vào tài nguyên đã triển khai trên AWS" >}}
 
 Ở quy trình cũ, mỗi nhánh có thể dùng một *ephemeral stack*, tức một bản triển khai tạm thời của dịch vụ trên tài khoản AWS thử nghiệm. Unit test và kiểm tra định nghĩa hạ tầng chạy trên máy phát triển. Integration test có thể khởi chạy từ IDE nhưng vẫn gọi tài nguyên AWS của stack đó. E2E đi qua dịch vụ đã triển khai để kiểm tra hành vi mà người dùng hoặc client thực sự nhìn thấy.
 
@@ -31,7 +31,7 @@ Mock vẫn hữu ích trong mô hình cũ, chẳng hạn khi cần tạo một l
 
 AWS Emulator cung cấp một endpoint mô phỏng các API AWS ở máy local hoặc CI runner. Theo tài liệu AWS, có thể chạy native trên Linux hoặc dùng Docker trên Windows, macOS và các môi trường phù hợp. Với cách thiết lập trong bài, handler vẫn chạy trong tiến trình pytest. Các lệnh AWS SDK được cấu hình đi đến emulator qua `AWS_ENDPOINT_URL`. Emulator giữ trạng thái cho các tài nguyên đã tạo trong phiên chạy. [AWS Emulator User Guide](https://docs.aws.amazon.com/emulator/latest/userguide/what-is-service.html)
 
-![Sơ đồ pytest gọi handler trực tiếp, mock trả kết quả trong tiến trình và SDK gửi các lệnh còn lại đến AWS Emulator](/images/3-BlogsPosted/3.3-Blog3/emulator-request-flow.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/emulator-request-flow.png" alt="Sơ đồ pytest gọi handler trực tiếp, mock trả kết quả trong tiến trình và SDK gửi các lệnh còn lại đến AWS Emulator" >}}
 
 1. **Test tạo event mẫu và gọi handler trực tiếp.** Handler vẫn dùng logic nghiệp vụ và lớp truy cập dữ liệu của ứng dụng.
 2. **Lời gọi được mock trả kết quả trong tiến trình test.** Ví dụ, AppConfig có thể trả giá trị feature flag đã được fixture chuẩn bị.
@@ -42,7 +42,7 @@ Job local dùng credential của emulator khi cần ký request và chứng ch�
 
 ## 3. Chuyển integration test xuống trước bước deploy
 
-![Tháp kiểm thử sau thay đổi, với integration test chạy trên AWS Emulator và E2E vẫn chạy trên AWS](/images/3-BlogsPosted/3.3-Blog3/testing-pyramid-after.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/testing-pyramid-after.png" alt="Tháp kiểm thử sau thay đổi, với integration test chạy trên AWS Emulator và E2E vẫn chạy trên AWS" >}}
 
 | Lớp kiểm thử | Nơi chạy trong mô hình mới | Điều có thể kiểm tra |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ Job local dùng credential của emulator khi cần ký request và chứng ch�
 | Integration | Local hoặc CI runner với emulator và mock có chọn lọc | Handler, SDK và tài nguyên giả lập hoạt động cùng nhau trong phạm vi ca kiểm thử. |
 | End-to-end | Stack thử nghiệm trên AWS | API Gateway gọi Lambda, hệ thống nhận danh tính thật và các IAM role, policy cùng cấu hình deploy hoạt động theo dự kiến. |
 
-![Pipeline gồm vòng kiểm thử local và pipeline CI/CD chỉ cấp quyền AWS thật từ bước deploy](/images/3-BlogsPosted/3.3-Blog3/testing-pipeline.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/testing-pipeline.png" alt="Pipeline gồm vòng kiểm thử local và pipeline CI/CD chỉ cấp quyền AWS thật từ bước deploy" >}}
 
 Developer hoặc AI agent có thể sửa mã, chạy unit test và integration test, rồi mở pull request từ môi trường không có quyền truy cập AWS thật. CI chạy lại lint, type check, unit test và integration test trong job riêng. Sau bước phê duyệt, pipeline có quyền giới hạn mới deploy stack thử nghiệm, chạy E2E và dọn stack của lượt kiểm thử.
 
@@ -59,7 +59,7 @@ Ranh giới này phụ thuộc vào cách cấp quyền của hệ thống CI/CD
 
 ## 4. Kết quả trên AWS Lambda Handler Cookbook
 
-![Kiến trúc dịch vụ đơn hàng gồm API Gateway, Lambda, Cognito, AppConfig, CDK và hai bảng DynamoDB](/images/3-BlogsPosted/3.3-Blog3/orders-service-architecture.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/orders-service-architecture.png" alt="Kiến trúc dịch vụ đơn hàng gồm API Gateway, Lambda, Cognito, AppConfig, CDK và hai bảng DynamoDB" >}}
 
 Ứng dụng mẫu là dịch vụ quản lý đơn viết bằng Python. Client đăng nhập rồi gọi API Gateway để tạo, xem, liệt kê hoặc xóa đơn. Lambda kiểm tra đầu vào và thực hiện nghiệp vụ. Một bảng DynamoDB lưu đơn, bảng còn lại hỗ trợ tính idempotent bằng Powertools. Cognito phát hành token cho người dùng, AppConfig cung cấp feature flag và AWS CDK mô tả stack triển khai. [AWS Lambda Handler Cookbook](https://github.com/ran-isenberg/aws-lambda-handler-cookbook)
 
