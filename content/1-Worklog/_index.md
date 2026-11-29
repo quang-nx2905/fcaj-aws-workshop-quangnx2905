@@ -36,6 +36,6 @@ Below is a weekly summary of my learning activities and tasks:
 
 **Week 11:** [AWS Cost Optimization and Knowledge Consolidation](1.11-week11/)
 
-**Week 12:** [Knowledge Consolidation and Internship Report Finalization](1.12-week12/)
+**Week 12:** [Knowledge Consolidation, Tindy System Review, and Internship Report Finalization](1.12-week12/)
 
 These study materials were primarily drawn from [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/) alongside official AWS documentation.

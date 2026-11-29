@@ -6,11 +6,12 @@ chapter: false
 pre: "<b>1.12. </b>"
 ---
 
-# Hệ thống hóa kiến thức và hoàn thiện báo cáo thực tập
+# Hệ thống hóa kiến thức, kiểm tra hệ thống Tindy và hoàn thiện báo cáo thực tập
 
 ### Mục tiêu trong tuần
 
 - Hệ thống lại toàn bộ kiến thức AWS đã tích lũy trong suốt kỳ thực tập.
+- Thực hiện kiểm tra end-to-end ứng dụng Tindy và toàn bộ các thành phần AWS liên quan.
 - Rà soát, biên tập lại nội dung Worklog cùng các tài liệu tham khảo.
 - Làm quen với quy trình xây dựng website báo cáo bằng Hugo và xuất bản qua GitHub Pages.
 - Kiểm tra toàn diện và chuẩn bị hoàn chỉnh các mục của báo cáo thực tập.
@@ -23,6 +24,7 @@ pre: "<b>1.12. </b>"
 |---|---|---|---|---|
 | 2 | - Hệ thống lại các mảng kiến thức AWS đã tiếp thu:<br>&emsp; + IAM và EC2.<br>&emsp; + VPC, S3 và RDS.<br>&emsp; + CloudWatch và AWS Budgets. | 30/11/2026 | 30/11/2026 | [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/)<br>[Explore AWS Services](https://cloudjourney.awsfcaj.com/1-explore/) |
 | 3 | - Ôn tập lại nhóm kiến thức về AWS Backup, AWS WAF, Lambda, ECS và CloudFormation. | 01/12/2026 | 01/12/2026 | [Optimizing the System on AWS](https://cloudjourney.awsfcaj.com/3-optimize/)<br>[Container Services on AWS](https://cloudjourney.awsfcaj.com/5-container/) |
+| 4 | - Kiểm tra kiến trúc end-to-end và luồng hoạt động của ứng dụng Tindy.<br>- Xác minh frontend được phân phối qua CloudFront và S3, API chạy trên ECS/Fargate phía sau ALB, cùng dữ liệu PostgreSQL trên Amazon RDS.<br>- Rà soát sự phụ thuộc giữa các CloudFormation Stack, quyền IAM, Security Group, health check, log, các tích hợp và khả năng khôi phục hoặc dọn dẹp hệ thống.<br>- Kiểm tra các luồng chính gồm đăng nhập, onboarding, quản lý hồ sơ, tìm dự án, tuyển thành viên và nhắn tin. | 02/12/2026 | 02/12/2026 | [Tổng quan Workshop Tindy](../../5-Workshop/5.1-Overview/)<br>[AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) |
 | 5 | - Tìm hiểu cách dùng Hugo để dựng website tĩnh từ các tệp Markdown.<br>- Rà soát lại bố cục thư mục và hệ thống liên kết điều hướng giữa các trang.<br>- Học cách triển khai website báo cáo lên GitHub Pages. | 03/12/2026 | 03/12/2026 | [Hugo Documentation](https://gohugo.io/documentation/)<br>[GitHub Pages Documentation](https://docs.github.com/en/pages) |
 | 6 | - Rà soát chi tiết nội dung và hình thức trình bày của website báo cáo.<br>- Tổng hợp kết quả học tập để sẵn sàng nộp báo cáo thực tập. | 04/12/2026 | 04/12/2026 | [Hugo Documentation](https://gohugo.io/documentation/)<br>[GitHub Pages Documentation](https://docs.github.com/en/pages) |
 
@@ -31,4 +33,5 @@ pre: "<b>1.12. </b>"
 ### Kết quả đạt được
 
 - Hệ thống hóa đầy đủ những kiến thức và nội dung trọng tâm đã học xuyên suốt kỳ thực tập.
+- Xây dựng checklist kiểm tra toàn bộ hệ thống Tindy, bao gồm luồng ứng dụng, hạ tầng AWS, bảo mật, giám sát, tích hợp và khả năng khôi phục.
 - Sắp xếp gọn gàng tài liệu, cập nhật hoàn chỉnh Worklog và chuẩn bị sẵn sàng cho việc hoàn thiện báo cáo thực tập.

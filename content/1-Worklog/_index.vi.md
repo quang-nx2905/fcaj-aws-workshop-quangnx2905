@@ -36,6 +36,6 @@ Tóm tắt nội dung học tập và công việc qua từng tuần:
 
 **Tuần 11:** [Tối ưu chi phí AWS và hệ thống hóa kiến thức](1.11-week11/)
 
-**Tuần 12:** [Hệ thống hóa kiến thức và hoàn thiện báo cáo thực tập](1.12-week12/)
+**Tuần 12:** [Hệ thống hóa kiến thức, kiểm tra hệ thống Tindy và hoàn thiện báo cáo thực tập](1.12-week12/)
 
 Các tài liệu học tập trong quá trình này chủ yếu được tham khảo từ [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/) kết hợp với tài liệu chính thức của AWS.
