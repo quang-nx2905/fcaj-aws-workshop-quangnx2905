@@ -6,10 +6,6 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
 During my internship at **Amazon Web Services Vietnam** in the **Workforce Bootcamp - First Cloud AI Journey** program from **September 14, 2026** to **December 14, 2026**, I had the opportunity to apply my academic knowledge in a real-world working environment.  
 I participated in the development and documentation of **Tindy**, a web application that connects users with suitable career and recruitment opportunities. Through this project, I improved my skills in React, TypeScript, API integration, databases, AWS Cloud services, cloud architecture, testing, technical documentation, reporting, and teamwork.  
 

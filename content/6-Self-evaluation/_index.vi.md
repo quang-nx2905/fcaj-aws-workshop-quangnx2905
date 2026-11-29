@@ -6,10 +6,6 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 Trong thời gian thực tập tại **Công ty TNHH Amazon Web Services Việt Nam** thuộc chương trình **Workforce Bootcamp - First Cloud AI Journey** từ ngày **14/09/2026** đến ngày **14/12/2026**, em có cơ hội áp dụng kiến thức đã học vào môi trường làm việc thực tế.  
 Em tham gia phát triển và hoàn thiện tài liệu cho **Tindy**, một ứng dụng web kết nối người dùng với các cơ hội nghề nghiệp và tuyển dụng phù hợp. Thông qua dự án, em cải thiện các kỹ năng về React, TypeScript, tích hợp API, cơ sở dữ liệu, AWS Cloud, kiến trúc cloud, kiểm thử, viết tài liệu kỹ thuật, báo cáo và làm việc nhóm.  
 
