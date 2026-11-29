@@ -14,8 +14,6 @@ pre: " <b> 4.3. </b> "
 - **Diễn giả** · Các anh chị đại diện từ 4 liên minh AWS Student Builder Groups
 - **Tư cách tham dự** · Người tham dự
 
-{{< site-image src="images/4-EventParticipated/event-3/aws-student-community-day.jpg" alt="Người tham dự AWS Student Community Day Vietnam 2026 tại Bitexco Financial Tower" >}}
-
 ### Giới thiệu sự kiện
 
 AWS Student Community Day Vietnam 2026 là sự kiện cộng đồng do các AWS Student Builder Groups phối hợp tổ chức dành cho sinh viên, người học và những người mới bắt đầu xây dựng sự nghiệp trong lĩnh vực Cloud và AI. Sự kiện tập trung vào việc chia sẻ kiến thức thực tế, mở rộng kết nối và khuyến khích cộng đồng cùng học hỏi.
