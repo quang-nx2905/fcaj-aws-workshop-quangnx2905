@@ -1,57 +1,43 @@
 ---
-title: "Week 3 Worklog"
-date: 2024-01-01
-weight: 1
+title: "Worklog Week 3"
+date: 2026-09-28
+weight: 3
 chapter: false
-pre: " <b> 1.3. </b> "
+pre: "<b>1.3. </b>"
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+# Exploring Virtual Servers with Amazon EC2
 
-### Week 3 Objectives:
+### Weekly Objectives
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Gain an overview of Amazon EC2 and how virtual servers operate on AWS.
+- Become familiar with core EC2 components, including Instances, AMIs, Key Pairs, and Security Groups.
+- Practice the workflow for launching, connecting to, and managing EC2 Instances.
+- Explore block-level data storage using Amazon Elastic Block Store (EBS).
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Weekly Activities
 
-### Week 3 Achievements:
+| Day | Activities | Start Date | Completion Date | References |
+|---|---|---|---|---|
+| 2 | - Study the concept and purpose of Amazon EC2.<br>- Explore EC2 Instance Types and criteria for choosing appropriate configurations.<br>- Become familiar with Amazon Machine Images (AMIs) and Key Pairs. | 28/09/2026 | 28/09/2026 | [Amazon EC2 Workshop](https://000004.awsfcaj.com/) |
+| 3 | - Learn the procedure for launching an EC2 Instance via the AWS Management Console.<br>- Practice selecting an AMI, Instance Type, and Key Pair.<br>- Examine how Security Groups regulate network access to EC2 Instances. | 29/09/2026 | 29/09/2026 | [Amazon EC2 Documentation](https://docs.aws.amazon.com/ec2/)<br>[Amazon EC2 Workshop](https://000004.awsfcaj.com/) |
+| 4 | - Walk through tutorials for connecting to EC2 Instances over SSH.<br>- Distinguish between Public IP and Private IP addresses and understand Key Pair authentication.<br>- Practice essential Linux commands when operating EC2 Instances. | 30/09/2026 | 30/09/2026 | [Connect to EC2 using SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-to-linux-instance.html) |
+| 5 | - Study EC2 Instance lifecycle operations:<br>&emsp;+ Start.<br>&emsp;+ Stop.<br>&emsp;+ Reboot.<br>&emsp;+ Terminate.<br>- Clarify the difference between stopping and terminating an EC2 Instance.<br>- Learn how to monitor EC2 Instance states. | 01/10/2026 | 01/10/2026 | [EC2 Instance Lifecycle](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-lifecycle.html) |
+| 6 | - Explore Amazon EBS for providing storage to EC2 Instances.<br>- Follow tutorials on creating and attaching EBS Volumes to EC2 Instances.<br>- Study EBS Snapshots and how they support data backup.<br>- Consolidate all EC2 topics covered throughout the week. | 02/10/2026 | 02/10/2026 | [Amazon EBS Documentation](https://docs.aws.amazon.com/ebs/)<br>[Amazon EC2 Workshop](https://000004.awsfcaj.com/) |
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Successfully created and configured an AWS Free Tier account.
+### Learning Outcomes
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Understood that Amazon EC2 is an AWS service for provisioning and managing scalable virtual servers in the cloud.
+- Became well-acquainted with the primary EC2 building blocks:
+  - **Instance:** A virtual server running on AWS infrastructure.
+  - **AMI:** A preconfigured image template used to launch EC2 Instances.
+  - **Key Pair:** A cryptographic key pair used to authenticate connections to EC2 Instances.
+  - **Security Group:** A virtual firewall regulating inbound and outbound traffic for EC2.
+- Learned how to launch an EC2 Instance and select suitable specifications through AWS tutorials.
+- Understood how to establish SSH connections to Linux EC2 Instances and use foundational Linux commands.
+- Distinguished clearly between Start, Stop, Reboot, and Terminate instance actions.
+- Understood that Amazon EBS supplies persistent block storage for EC2 Instances and that EBS Snapshots enable data backups.

@@ -1,56 +1,43 @@
 ---
-title: "Worklog Tuần 1"
-date: 2026-09-20
+title: "Tuần 1"
+date: 2026-09-14
 weight: 1
 chapter: false
-pre: " <b> 1.1. </b> "
+pre: "<b>1.1. </b>"
 ---
 
+# Khởi đầu với AWS và nền tảng điện toán đám mây
 
-### Mục tiêu tuần 1:
+### Mục tiêu trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm bắt quy trình tham gia chương trình thực tập First Cloud AI Journey (FCAJ) cùng hệ thống tài liệu học tập.
+- Xây dựng nền tảng về điện toán đám mây và các nhóm dịch vụ cốt lõi của AWS.
+- Làm quen với tài khoản AWS, giao diện AWS Management Console và hạ tầng toàn cầu AWS Global Infrastructure.
+- Tiếp cận phương thức quản lý chi phí AWS cũng như quy chuẩn trình bày báo cáo thực tập trên GitHub.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 14/09/2026   | 14/09/2026      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 15/09/2026   | 15/09/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 16/09/2026   | 16/09/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 17/09/2026   | 17/09/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 18/09/2026   | 18/09/2026      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Công việc thực hiện trong tuần
 
-### Kết quả đạt được tuần 1:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| 2 | - Tiếp cận thông tin tổng quan về chương trình thực tập FCAJ.<br>- Nghiên cứu nội quy và các tài liệu hướng dẫn dành cho thực tập sinh.<br>- Làm quen với các thao tác sử dụng trên FCAJ Portal. | 14/09/2026 | 14/09/2026 | [FCAJ Regulations](https://hcm-rules.awsfcaj.com/project/)<br>[FCAJ Portal](https://hcm-portal.awsfcaj.com/) |
+| 3 | - Tìm hiểu khái niệm AWS và những lợi ích thiết thực của điện toán đám mây.<br>- Khảo sát các nhóm dịch vụ nền tảng trên AWS:<br>&emsp;+ Compute.<br>&emsp;+ Storage.<br>&emsp;+ Networking.<br>&emsp;+ Database.<br>- Đọc các chuyên đề nhập môn trên AWS Cloud Journey. | 15/09/2026 | 15/09/2026 | [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/)<br>[Explore AWS Services](https://cloudjourney.awsfcaj.com/1-explore/) |
+| 4 | - Nắm quy trình đăng ký và thiết lập tài khoản AWS.<br>- Khám phá bố cục và cách điều hướng trên AWS Management Console.<br>- Nghiên cứu về Region, Availability Zone và Data Center.<br>- Học cách tăng cường bảo mật tài khoản AWS bằng MFA. | 16/09/2026 | 16/09/2026 | [AWS Account Workshop](https://000001.awsfcaj.com/)<br>[AWS Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/) |
+| 5 | - Theo dõi chuỗi video hướng dẫn từ AWS Study Group.<br>- Hệ thống lại những kiến thức AWS căn bản.<br>- Tìm hiểu cơ chế AWS Credits và cách theo dõi chi phí thông qua AWS Budgets. | 17/09/2026 | 17/09/2026 | [AWS Study Group YouTube](https://www.youtube.com/watch?v=Gz56QzLQ_Yo&list=PLahN4TLWtox3TSYFbN1DNX7NZgTVXNj3x)<br>[AWS Budgets Workshop](https://000007.awsfcaj.com/) |
+| 6 | - Làm quen với GitHub và thao tác khởi tạo repository.<br>- Nghiên cứu cấu trúc mẫu báo cáo thực tập FCAJ:<br>&emsp;+ Repository.<br>&emsp;+ Folder Structure.<br>&emsp;+ Worklog.<br>- Thực hành viết và định dạng tài liệu bằng cú pháp Markdown.<br>- Tổng hợp và ghi chú toàn bộ nội dung đã tiếp thu trong tuần. | 18/09/2026 | 18/09/2026 | [FCAJ Workshop Template](https://github.com/thienluhoan/fcj-workshop-template/tree/main)<br>[GitHub Markdown Guide](https://docs.github.com/en/get-started/writing-on-github) |
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+### Kết quả đạt được
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Nắm rõ quy định, lộ trình của chương trình thực tập FCAJ và nguồn tài liệu từ AWS Study Group.
+- Hiểu được kiến thức nhập môn về điện toán đám mây cùng chức năng của các nhóm dịch vụ AWS chủ chốt:
+  - **Compute:** Cung cấp năng lực tính toán và hệ thống máy chủ ảo.
+  - **Storage:** Lưu trữ tệp tin và dữ liệu đa dạng.
+  - **Networking:** Điều phối và quản lý kết nối mạng.
+  - **Database:** Lưu trữ và vận hành dữ liệu có cấu trúc.
+- Thành thạo việc tìm kiếm và truy cập các dịch vụ trên AWS Management Console.
+- Hiểu rõ cách AWS phân bổ hạ tầng qua Region, Availability Zone và các trung tâm dữ liệu.
+- Nâng cao nhận thức về bảo vệ tài khoản AWS bằng xác thực đa yếu tố (MFA).
+- Có cái nhìn sơ bộ về mô hình tính phí AWS, AWS Credits và công cụ giám sát chi phí AWS Budgets.

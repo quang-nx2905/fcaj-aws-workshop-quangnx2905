@@ -1,57 +1,40 @@
 ---
-title: "Week 10 Worklog"
-date: 2024-01-01
-weight: 2
+title: "Worklog Week 10"
+date: 2026-11-16
+weight: 10
 chapter: false
-pre: " <b> 1.10. </b> "
+pre: "<b>1.10. </b>"
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+# Exploring Data Analytics and AI Services on AWS
 
-### Week 10 Objectives:
+### Weekly Objectives
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Understand how AWS enables scalable data storage and analytics.
+- Gain familiarity with the Data Lake architecture and Amazon Athena.
+- Learn foundational concepts of Artificial Intelligence (AI), Machine Learning (ML), and their AWS applications.
+- Explore Amazon SageMaker and how AWS streamlines AI model development.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Weekly Activities
 
-### Week 10 Achievements:
+| Day | Activities | Start Date | Completion Date | References |
+|---|---|---|---|---|
+| 2 | - Study the fundamentals of Data Analytics and its practical value.<br>- Survey key data analytics services offered on AWS.<br>- Examine the end-to-end pipeline of data collection, storage, and processing. | 16/11/2026 | 16/11/2026 | [AWS Data Analytics](https://cloudjourney.awsfcaj.com/6-dataandanalytic/)<br>[Data Analytics Services Overview](https://000072.awsfcaj.com/) |
+| 3 | - Explore the Data Lake concept and data storage patterns on AWS.<br>- Study the central role of Amazon S3 in supporting data storage.<br>- Contrast Data Lakes with traditional relational databases. | 17/11/2026 | 17/11/2026 | [AWS Data Lake Workshop](https://000035.awsfcaj.com/)<br>[Amazon S3 Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) |
+| 4 | - Examine Amazon Athena and its ability to query data using SQL.<br>- Familiarize myself with analyzing datasets stored in Amazon S3.<br>- Walk through Amazon Athena tutorials covering:<br>&emsp;+ Selecting a data source.<br>&emsp;+ Defining tables.<br>&emsp;+ Executing SQL queries.<br>&emsp;+ Inspecting query outputs. | 18/11/2026 | 18/11/2026 | [Amazon Athena Workshop](https://000106.awsfcaj.com/)<br>[Amazon Athena Documentation](https://docs.aws.amazon.com/athena/latest/ug/what-is.html) |
+| 5 | - Study foundational concepts in Artificial Intelligence (AI) and Machine Learning (ML).<br>- Understand how AI models learn from data to detect patterns and generate predictions.<br>- Survey AWS AI/ML services and examine common introductory use cases. | 19/11/2026 | 19/11/2026 | [AWS AI/ML Services](https://cloudjourney.awsfcaj.com/7-aimlservice/)<br>[AWS Machine Learning](https://aws.amazon.com/machine-learning/) |
+| 6 | - Explore Amazon SageMaker and its role across the Machine Learning workflow.<br>- Familiarize myself with core stages including data preparation, model training, and inference usage. | 20/11/2026 | 20/11/2026 | [Amazon SageMaker Workshop](https://000200.awsfcaj.com/)<br>[Amazon SageMaker Documentation](https://docs.aws.amazon.com/sagemaker/) |
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Successfully created and configured an AWS Free Tier account.
+### Learning Outcomes
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Understood how Data Analytics transforms and analyzes raw data to surface actionable insights.
+- Learned that Data Lakes accommodate diverse data formats and that Amazon S3 serves as a reliable storage foundation for them.
+- Became familiar with Amazon Athena and running SQL queries directly against data in Amazon S3.
+- Grasped core concepts of Artificial Intelligence (AI) and Machine Learning (ML).
+- Explored practical AI applications such as computer vision, natural language processing, and predictive analytics.
+- Gained familiarity with Amazon SageMaker and the foundational stages of building Machine Learning models.
+- Recognized how AWS storage, analytics, and AI services integrate seamlessly with one another.

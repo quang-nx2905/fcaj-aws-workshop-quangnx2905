@@ -1,57 +1,44 @@
 ---
-title: "Week 6 Worklog"
-date: 2024-01-01
-weight: 1
+title: "Worklog Week 6"
+date: 2026-10-19
+weight: 6
 chapter: false
-pre: " <b> 1.6. </b> "
+pre: "<b>1.6. </b>"
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+# Resource Monitoring and Cost Control with Amazon CloudWatch and AWS Budgets
 
-### Week 6 Objectives:
+### Weekly Objectives
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Understand the role of Amazon CloudWatch in tracking AWS resource health and activity.
+- Gain familiarity with CloudWatch Metrics, Logs, and Alarms.
+- Learn how AWS Budgets operates to help manage AWS cloud spending.
+- Explore workflows for monitoring system performance and receiving timely alerts.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Weekly Activities
 
-### Week 6 Achievements:
+| Day | Activities | Start Date | Completion Date | References |
+|---|---|---|---|---|
+| 2 | - Study an overview of Amazon CloudWatch and its core monitoring capabilities.<br>- Explore how CloudWatch Metrics collect and track resource data.<br>- Examine EC2 performance indicators such as CPU Utilization and Network Traffic. | 19/10/2026 | 19/10/2026 | [Amazon CloudWatch Workshop](https://000008.awsfcaj.com/)<br>[CloudWatch Documentation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html) |
+| 3 | - Learn how CloudWatch Logs store and display application activity records.<br>- Get hands-on familiarity with CloudWatch Dashboards to visualize metrics in charts.<br>- Walk through tutorials on monitoring EC2 resources via CloudWatch. | 20/10/2026 | 20/10/2026 | [Amazon CloudWatch Workshop](https://000008.awsfcaj.com/)<br>[CloudWatch Documentation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html) |
+| 4 | - Study how CloudWatch Alarms work and how alerts are configured.<br>- Follow tutorials to trigger an alarm when CPU utilization surpasses a chosen threshold.<br>- Examine how CloudWatch delivers notifications once an alarm state is triggered. | 21/10/2026 | 21/10/2026 | [Amazon CloudWatch Workshop](https://000008.awsfcaj.com/)<br>[CloudWatch Alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html) |
+| 5 | - Explore AWS Budgets for tracking AWS usage expenses.<br>- Distinguish between budget categories such as Cost Budgets and Usage Budgets.<br>- Learn how to define spending limits and configure email notifications. | 22/10/2026 | 22/10/2026 | [AWS Budgets Workshop](https://000007.awsfcaj.com/)<br>[AWS Budgets Documentation](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) |
+| 6 | - Walk through the steps to create a budget in AWS Budgets:<br>&emsp;+ Choosing an appropriate budget type.<br>&emsp;+ Specifying a target budget amount.<br>&emsp;+ Defining alert thresholds.<br>&emsp;+ Adding recipient email addresses for notifications. | 23/10/2026 | 23/10/2026 | [AWS Budgets Workshop](https://000007.awsfcaj.com/)<br>[Creating a Budget](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-create.html) |
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Successfully created and configured an AWS Free Tier account.
+### Learning Outcomes
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Understood how Amazon CloudWatch monitors the operational health of AWS resources and applications.
+- Became familiar with the four core CloudWatch features:
+  - **Metrics:** Track performance measurements such as CPU utilization and network traffic.
+  - **Logs:** Aggregate and inspect system and application log records.
+  - **Alarms:** Evaluate metrics and send alerts when configured thresholds are breached.
+  - **Dashboards:** Present monitoring metrics visually through graphs and charts.
+- Learned how to inspect EC2 performance metrics by following CloudWatch tutorials.
+- Recognized how CloudWatch Alarms assist in detecting anomalies requiring attention.
+- Understood the purpose of AWS Budgets in monitoring cloud spending and resource consumption.
+- Became comfortable with creating budgets, setting alert thresholds, and configuring email notifications.
+- Clarified that AWS Budgets provides spending alerts rather than automatically blocking charges once a budget is exceeded.

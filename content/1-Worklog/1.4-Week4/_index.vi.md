@@ -1,59 +1,43 @@
 ---
-title: "Worklog Tuần 4"
-date: 2024-01-01
-weight: 1
+title: "Tuần 4"
+date: 2026-10-05
+weight: 4
 chapter: false
-pre: " <b> 1.4. </b> "
+pre: "<b>1.4. </b>"
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+# Thiết lập mạng đám mây với Amazon VPC
 
-### Mục tiêu tuần 4:
+### Mục tiêu trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Hiểu rõ vai trò của Amazon VPC trong việc thiết lập và quản lý hạ tầng mạng trên AWS.
+- Làm quen với các thành phần mạng cốt lõi như Subnet, Route Table và Internet Gateway.
+- Nắm cách vận dụng Security Group và Network ACL để kiểm soát an ninh mạng cho tài nguyên.
+- Thực hành quy trình dựng VPC và kết nối máy chủ EC2 trong mạng nội bộ AWS.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Công việc thực hiện trong tuần
 
-### Kết quả đạt được tuần 4:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| 2 | - Nghiên cứu tổng quan về Amazon VPC và mục đích ứng dụng.<br>- Tìm hiểu ký hiệu CIDR và phương pháp quy hoạch dải IP trong VPC.<br>- Phân biệt đặc điểm giữa Public Subnet và Private Subnet. | 05/10/2026 | 05/10/2026 | [Amazon VPC Workshop](https://000003.awsfcaj.com/)<br>[Amazon VPC Documentation](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html) |
+| 3 | - Tìm hiểu cơ chế định tuyến lưu lượng thông qua Route Table.<br>- Khảo sát chức năng của Internet Gateway và NAT Gateway.<br>- Nắm cách các tài nguyên bên trong VPC giao tiếp ra mạng Internet. | 06/10/2026 | 06/10/2026 | [Amazon VPC Workshop](https://000003.awsfcaj.com/) |
+| 4 | - Nghiên cứu hai lớp bảo vệ mạng gồm Security Group và Network ACL.<br>- Học cách thiết lập các quy tắc Inbound Rules và Outbound Rules.<br>- Đối chiếu cơ chế kiểm soát lưu lượng giữa Security Group và Network ACL. | 07/10/2026 | 07/10/2026 | [AWS VPC Security Groups](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)<br>[Amazon VPC Workshop](https://000003.awsfcaj.com/) |
+| 5 | - Thực hành theo bài hướng dẫn cấu hình AWS VPC:<br>&emsp; + Khởi tạo VPC.<br>&emsp; + Thiết lập Public Subnet và Private Subnet.<br>&emsp; + Tạo và gắn Internet Gateway.<br>&emsp; + Cập nhật bảng định tuyến Route Table.<br>&emsp; + Cấu hình Security Group. | 08/10/2026 | 08/10/2026 | [Amazon VPC Workshop](https://000003.awsfcaj.com/) |
+| 6 | - Tìm hiểu cách triển khai EC2 Instance bên trong VPC vừa tạo.<br>- Tham khảo bước kiểm tra khả năng kết nối tới EC2.<br>- Thực hành dọn dẹp và xóa tài nguyên sau bài lab để tránh phát sinh chi phí.<br>- Hệ thống hóa toàn bộ kiến thức VPC đã học trong tuần. | 09/10/2026 | 09/10/2026 | [Amazon VPC Workshop](https://000003.awsfcaj.com/) |
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+### Kết quả đạt được
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hiểu rõ Amazon VPC dùng để kiến tạo và vận hành mạng riêng biệt trên hạ tầng AWS.
+- Nắm vững các thành phần cấu trúc cơ bản của VPC:
+  - **Subnet:** Phân chia không gian mạng VPC thành các phân đoạn nhỏ hơn.
+  - **Route Table:** Quy định lộ trình điều hướng của các gói tin mạng.
+  - **Internet Gateway:** Cầu nối cho phép tài nguyên trong VPC trao đổi lưu lượng với Internet khi được cấu hình đúng.
+  - **NAT Gateway:** Cho phép tài nguyên thuộc Private Subnet chủ động kết nối ra Internet mà vẫn chặn các kết nối trực tiếp từ bên ngoài vào.
+- Phân biệt rõ ràng mục đích sử dụng giữa Public Subnet và Private Subnet.
+- Hiểu cách Security Group và Network ACL phối hợp kiểm soát lưu lượng mạng.
+- Thành thạo các bước khởi tạo VPC, Subnet, Internet Gateway và Route Table theo tài liệu hướng dẫn.
+- Nắm được cơ chế giao tiếp giữa EC2 và các thành phần khác trong cùng VPC.

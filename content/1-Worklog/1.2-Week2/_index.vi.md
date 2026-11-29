@@ -1,55 +1,43 @@
 ---
-title: "Worklog Tuần 2"
-date: 2026-09-27
-weight: 1
+title: "Tuần 2"
+date: 2026-09-21
+weight: 2
 chapter: false
-pre: " <b> 1.2. </b> "
+pre: "<b>1.2. </b>"
 ---
 
-### Mục tiêu tuần 2:
+# Quản lý định danh và phân quyền truy cập với AWS IAM
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Mục tiêu trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+- Hiểu rõ vai trò của AWS IAM trong việc quản trị danh tính và kiểm soát quyền truy cập trên AWS.
+- Làm quen với các khái niệm IAM Users, Groups, Policies và Roles.
+- Thực hành quy trình quản lý người dùng và phân quyền theo hướng dẫn chuẩn.
+- Nâng cao hiểu biết về bảo vệ tài khoản và các nguyên tắc vận hành AWS an toàn.
 
+---
 
-### Kết quả đạt được tuần 2:
+### Công việc thực hiện trong tuần
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| 2 | - Nghiên cứu tổng quan về AWS IAM và mục đích sử dụng.<br>- Tìm hiểu cấu trúc của IAM Users và IAM Groups.<br>- Phân biệt sự khác nhau giữa tài khoản Root User và IAM User. | 21/09/2026 | 21/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/)<br>[IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html) |
+| 3 | - Tìm hiểu cơ chế phân quyền thông qua IAM Policies.<br>- Khảo sát các bộ quyền mẫu như ReadOnlyAccess và AdministratorAccess.<br>- Học cách kiểm tra và đánh giá phạm vi quyền của người dùng. | 22/09/2026 | 22/09/2026 | [IAM Policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html)<br>[AWS IAM Workshop](https://000002.awsfcaj.com/) |
+| 4 | - Thực hành theo bài hướng dẫn trên AWS IAM:<br>&emsp; + Khởi tạo IAM User.<br>&emsp; + Khởi tạo IAM Group.<br>&emsp; + Gán User vào Group tương ứng.<br>&emsp; + Cấp phát quyền cho Group.<br>- Làm quen với thao tác đăng nhập hệ thống bằng tài khoản IAM. | 23/09/2026 | 23/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/)<br>[IAM Documentation](https://docs.aws.amazon.com/iam/) |
+| 5 | - Nghiên cứu khái niệm IAM Roles và tình huống sử dụng trên AWS.<br>- Theo dõi hướng dẫn tạo IAM Role và thao tác chuyển đổi vai trò (Switch Role).<br>- Giải thích lý do EC2 hay các dịch vụ AWS khác cần IAM Role để truy xuất tài nguyên. | 24/09/2026 | 24/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/)<br>[IAM Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html) |
+| 6 | - Hệ thống hóa quy trình quản trị User, Group, Policy và Role.<br>- Tìm hiểu nguyên tắc cấp quyền tối thiểu (Least Privilege).<br>- Ôn lại cách thiết lập MFA để tăng cường an toàn tài khoản.<br>- Tổng hợp và ghi chép kiến thức trọng tâm trong tuần. | 25/09/2026 | 25/09/2026 | [IAM Security Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)<br>[AWS IAM Workshop](https://000002.awsfcaj.com/) |
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+---
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+### Kết quả đạt được
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hiểu rõ AWS IAM là dịch vụ trung tâm để quản lý người dùng và kiểm soát quyền truy cập vào hệ sinh thái AWS.
+- Phân biệt rành mạch vai trò và giới hạn giữa Root User và IAM User.
+- Nắm vững bốn thành phần nền tảng của IAM:
+  - **IAM User:** Tài khoản định danh cấp cho cá nhân hoặc ứng dụng.
+  - **IAM Group:** Nhóm tập hợp nhiều người dùng để quản lý quyền đồng bộ.
+  - **IAM Policy:** Tài liệu quy định chi tiết những hành động được phép hoặc bị từ chối.
+  - **IAM Role:** Cơ chế cấp quyền tạm thời cho người dùng hoặc dịch vụ khi cần thiết.
+- Nắm chắc quy trình tạo User, Group và gán quyền dựa theo tài liệu hướng dẫn của AWS.
+- Hiểu cách IAM Role ủy quyền an toàn cho các dịch vụ như EC2 tương tác với tài nguyên khác.
+- Nhận thức đầy đủ hơn về việc kết hợp MFA và phân quyền hợp lý để bảo vệ tài khoản AWS.

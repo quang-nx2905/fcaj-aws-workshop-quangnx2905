@@ -1,59 +1,41 @@
 ---
-title: "Worklog Tuần 11"
-date: 2024-01-01
-weight: 2
+title: "Tuần 11"
+date: 2026-11-23
+weight: 11
 chapter: false
-pre: " <b> 1.11. </b> "
+pre: "<b>1.11. </b>"
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+# Tối ưu chi phí AWS và hệ thống hóa kiến thức
 
-### Mục tiêu tuần 11:
+### Mục tiêu trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm bắt cách sử dụng AWS Cost Explorer để phân tích chi phí tiêu thụ trên AWS.
+- Làm quen với các phương pháp tiết kiệm chi phí và quản lý tài nguyên hiệu quả.
+- Biết cách lựa chọn cấu hình EC2 tương thích với nhu cầu thực tế nhằm tránh lãng phí.
+- Ôn tập và hệ thống hóa lại toàn bộ kiến thức AWS đã tiếp thu trong các tuần trước.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Công việc thực hiện trong tuần
 
-### Kết quả đạt được tuần 11:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| 2 | - Nghiên cứu tổng quan về AWS Cost Explorer và công dụng trong quản trị chi phí.<br>- Tìm hiểu cách tra cứu chi phí AWS phân tách theo từng dịch vụ và mốc thời gian.<br>- Làm quen với các dạng biểu đồ và báo cáo chi phí trực quan. | 23/11/2026 | 23/11/2026 | [AWS Cost Visualization Workshop](https://000034.awsfcaj.com/)<br>[AWS Cost Explorer Documentation](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) |
+| 3 | - Tham khảo hướng dẫn khai thác tính năng của AWS Cost Explorer:<br>&emsp; + Theo dõi chi phí theo ngày và theo tháng.<br>&emsp; + Lọc dữ liệu chi phí theo từng dịch vụ.<br>&emsp; + Sử dụng Group by để gom nhóm các khoản chi.<br>- Tìm hiểu cách phân biệt chi phí thực tế (Actual) và chi phí dự báo (Forecast). | 24/11/2026 | 24/11/2026 | [AWS Cost Explorer Documentation](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) |
+| 4 | - Khảo sát các giải pháp tối ưu chi phí khi vận hành Amazon EC2.<br>- Học phương pháp lựa chọn Instance Type phù hợp với khối lượng công việc.<br>- Tìm hiểu quy trình rà soát và tắt các tài nguyên nhàn rỗi không còn sử dụng. | 25/11/2026 | 25/11/2026 | [EC2 Resource Optimization Workshop](https://000032.awsfcaj.com/)<br>[AWS Cost Optimization](https://aws.amazon.com/aws-cost-management/cost-optimization/) |
+| 5 | - Nghiên cứu các phương pháp quản lý chi phí tổng thể trên AWS.<br>- Tìm hiểu cách giám sát mức độ tiêu thụ tài nguyên để hạn chế chi phí phát sinh ngoài ý muốn. | 26/11/2026 | 26/11/2026 | [AWS Cost and Usage Management](https://000064.awsfcaj.com/)<br>[AWS Budgets Workshop](https://000007.awsfcaj.com/) |
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+### Kết quả đạt được
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hiểu rõ AWS Cost Explorer hỗ trợ trực quan hóa và phân tích chi tiết chi phí sử dụng các dịch vụ AWS.
+- Thành thạo các tùy chọn lọc và xem dữ liệu cơ bản của Cost Explorer:
+  - **Granularity:** Hiển thị số liệu chi phí theo chu kỳ ngày hoặc tháng.
+  - **Filter:** Lọc thông tin chi tiêu theo dịch vụ hoặc các tiêu chí tùy chọn.
+  - **Group by:** Phân nhóm dữ liệu chi phí giúp quan sát thuận tiện hơn.
+- Biết cách theo dõi cả chi phí thực tế đã phát sinh lẫn mức chi phí dự báo trên AWS.
+- Nhận thức được việc chọn cấu hình EC2 Instance vừa vặn với nhu cầu giúp tránh dư thừa tài nguyên.
+- Nắm thêm các biện pháp tiết kiệm chi phí thực tế như tắt tài nguyên không dùng đến và thường xuyên kiểm tra các khoản phí phát sinh.
+- Hiểu rõ hơn sự bổ trợ giữa AWS Budgets và Cost Explorer trong quy trình kiểm soát chi phí cloud.

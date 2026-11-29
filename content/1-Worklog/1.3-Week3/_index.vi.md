@@ -1,59 +1,43 @@
 ---
-title: "Worklog Tuần 3"
-date: 2024-01-01
-weight: 1
+title: "Tuần 3"
+date: 2026-09-28
+weight: 3
 chapter: false
-pre: " <b> 1.3. </b> "
+pre: "<b>1.3. </b>"
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+# Khám phá máy chủ ảo với Amazon EC2
 
-### Mục tiêu tuần 3:
+### Mục tiêu trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm bắt tổng quan về Amazon EC2 và cách vận hành máy chủ ảo trên nền tảng AWS.
+- Làm quen với các thành phần cốt lõi của EC2 gồm Instance, AMI, Key Pair và Security Group.
+- Thực hành quy trình khởi tạo, kết nối và quản trị EC2 Instance.
+- Tìm hiểu giải pháp lưu trữ dữ liệu khối với Amazon Elastic Block Store (EBS).
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Công việc thực hiện trong tuần
 
-### Kết quả đạt được tuần 3:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| 2 | - Nghiên cứu khái niệm và mục đích sử dụng của Amazon EC2.<br>- Tìm hiểu các dòng EC2 Instance và tiêu chí lựa chọn cấu hình phù hợp.<br>- Làm quen với Amazon Machine Image (AMI) và Key Pair. | 28/09/2026 | 28/09/2026 | [Amazon EC2 Workshop](https://000004.awsfcaj.com/) |
+| 3 | - Nắm quy trình khởi tạo EC2 Instance trên AWS Management Console.<br>- Thực hành lựa chọn AMI, Instance Type và Key Pair.<br>- Tìm hiểu vai trò của Security Group trong việc kiểm soát truy cập mạng tới EC2. | 29/09/2026 | 29/09/2026 | [Amazon EC2 Documentation](https://docs.aws.amazon.com/ec2/)<br>[Amazon EC2 Workshop](https://000004.awsfcaj.com/) |
+| 4 | - Tham khảo hướng dẫn truy cập EC2 thông qua giao thức SSH.<br>- Phân biệt Public IP, Private IP và cách dùng Key Pair để xác thực kết nối.<br>- Ôn tập một số câu lệnh Linux cơ bản phục vụ thao tác trên EC2. | 30/09/2026 | 30/09/2026 | [Connect to EC2 using SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-to-linux-instance.html) |
+| 5 | - Nghiên cứu các thao tác quản lý vòng đời EC2 Instance:<br>&emsp;+ Start.<br>&emsp;+ Stop.<br>&emsp;+ Reboot.<br>&emsp;+ Terminate.<br>- Phân biệt sự khác nhau giữa trạng thái Stop và Terminate.<br>- Học cách theo dõi tình trạng hoạt động của EC2 Instance. | 01/10/2026 | 01/10/2026 | [EC2 Instance Lifecycle](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-lifecycle.html) |
+| 6 | - Khám phá dịch vụ Amazon EBS dùng cho lưu trữ dữ liệu trên EC2.<br>- Theo dõi hướng dẫn tạo mới và gắn EBS Volume vào EC2 Instance.<br>- Tìm hiểu EBS Snapshot và ứng dụng trong sao lưu dữ liệu.<br>- Hệ thống lại toàn bộ kiến thức EC2 đã tiếp thu trong tuần. | 02/10/2026 | 02/10/2026 | [Amazon EBS Documentation](https://docs.aws.amazon.com/ebs/)<br>[Amazon EC2 Workshop](https://000004.awsfcaj.com/) |
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+### Kết quả đạt được
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hiểu rõ Amazon EC2 là dịch vụ cung cấp và quản lý máy chủ ảo linh hoạt trên AWS.
+- Nắm vững các thành phần cấu thành EC2:
+  - **Instance:** Máy chủ ảo vận hành trên hạ tầng AWS.
+  - **AMI:** Ảnh mẫu hệ điều hành dùng để khởi tạo EC2 Instance.
+  - **Key Pair:** Cặp khóa mã hóa dùng cho việc xác thực khi đăng nhập vào EC2.
+  - **Security Group:** Tường lửa ảo giúp kiểm soát lưu lượng mạng vào/ra khỏi EC2.
+- Biết quy trình khởi tạo EC2 Instance và lựa chọn cấu hình phù hợp theo tài liệu hướng dẫn.
+- Nắm được cách kết nối tới EC2 chạy Linux qua SSH cùng các câu lệnh Linux thông dụng.
+- Phân biệt rành mạch tác dụng của các lệnh Start, Stop, Reboot và Terminate.
+- Hiểu rõ vai trò của Amazon EBS trong lưu trữ dữ liệu dạng khối và cách dùng EBS Snapshot để sao lưu.

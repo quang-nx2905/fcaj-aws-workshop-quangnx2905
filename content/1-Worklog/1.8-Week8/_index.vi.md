@@ -1,59 +1,43 @@
 ---
-title: "Worklog Tuần 8"
-date: 2024-01-01
-weight: 1
+title: "Tuần 8"
+date: 2026-11-02
+weight: 8
 chapter: false
-pre: " <b> 1.8. </b> "
+pre: "<b>1.8. </b>"
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+# Điện toán phi máy chủ với AWS Lambda và công nghệ Container
 
-### Mục tiêu tuần 8:
+### Mục tiêu trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm bắt mô hình AWS Lambda và cách thực thi mã nguồn mà không cần tự quản trị máy chủ.
+- Làm quen với Docker cùng nền tảng công nghệ Container.
+- Nghiên cứu Amazon ECS và quy trình triển khai ứng dụng dựa trên Container.
+- Phân biệt rõ đặc điểm và phạm vi áp dụng giữa EC2, Lambda và ECS.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Công việc thực hiện trong tuần
 
-### Kết quả đạt được tuần 8:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| 2 | - Nghiên cứu khái niệm AWS Lambda và vai trò trong kiến trúc cloud.<br>- Tìm hiểu mô hình Serverless Computing và cơ chế kích hoạt hàm theo sự kiện.<br>- Làm quen với Lambda Function và Trigger. | 02/11/2026 | 02/11/2026 | [AWS Lambda Workshop](https://000022.awsfcaj.com/)<br>[AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) |
+| 3 | - Tham khảo bài hướng dẫn thực hành với AWS Lambda:<br>&emsp; + Khởi tạo Lambda Function.<br>&emsp; + Lựa chọn môi trường ngôn ngữ lập trình.<br>&emsp; + Tìm hiểu ví dụ thực hành.<br>&emsp; + Kiểm thử hàm và kiểm tra kết quả thực thi.<br>- Học cách tra cứu nhật ký chạy của Lambda trên CloudWatch. | 03/11/2026 | 03/11/2026 | [AWS Lambda Workshop](https://000022.awsfcaj.com/)<br>[AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) |
+| 4 | - Khám phá Docker và nguyên lý của công nghệ Container.<br>- Phân biệt khái niệm Docker Image và Docker Container.<br>- So sánh sự khác nhau giữa Container và máy ảo (VM).<br>- Thực hành làm quen với các câu lệnh Docker căn bản qua hướng dẫn. | 04/11/2026 | 04/11/2026 | [Docker Workshop](https://000015.awsfcaj.com/)<br>[Docker Documentation](https://docs.docker.com/get-started/) |
+| 5 | - Nghiên cứu Amazon ECS và cách điều phối Container trên AWS.<br>- Làm quen với các khái niệm trọng tâm trong ECS:<br>&emsp; + Cluster.<br>&emsp; + Task Definition.<br>&emsp; + Service.<br>- Tìm hiểu AWS Fargate giúp vận hành Container mà không cần quản lý hạ tầng máy chủ. | 05/11/2026 | 05/11/2026 | [Amazon ECS Workshop](https://000016.awsfcaj.com/)<br>[Amazon ECS Documentation](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html) |
+| 6 | - Theo dõi hướng dẫn triển khai ứng dụng trên Amazon ECS.<br>- Nắm cách kết hợp Container Image và Task Definition.<br>- Đối chiếu giữa EC2, Lambda và ECS để xác định tình huống sử dụng phù hợp cho từng dịch vụ. | 06/11/2026 | 06/11/2026 | [Amazon ECS Workshop](https://000016.awsfcaj.com/)<br>[AWS Compute Services](https://aws.amazon.com/products/compute/) |
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+### Kết quả đạt được
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hiểu rõ AWS Lambda hỗ trợ chạy mã nguồn theo sự kiện mà không phải tự vận hành máy chủ.
+- Thành thạo các khái niệm Lambda Function, Trigger và quy trình kiểm tra kết quả thực thi.
+- Biết cách Docker đóng gói ứng dụng cùng toàn bộ thư viện phụ thuộc vào trong Container.
+- Phân biệt rành mạch vai trò của Docker Image và Docker Container.
+- Nắm vững các thành phần cấu trúc chính của Amazon ECS:
+  - **Cluster:** Cụm tài nguyên quản lý tập trung các Task và Service.
+  - **Task Definition:** Bản mô tả cấu hình cần thiết để khởi chạy Container.
+  - **Service:** Cơ chế duy trì ổn định số lượng Task đang hoạt động.
+- Hiểu cách AWS Fargate loại bỏ nhu cầu tự quản trị máy chủ EC2 khi chạy Container.
+- Phân biệt được sự khác nhau cốt lõi giữa EC2, Lambda và ECS cũng như mục đích ứng dụng của mỗi dịch vụ.

@@ -1,59 +1,43 @@
 ---
-title: "Worklog Tuần 5"
-date: 2024-01-01
-weight: 1
+title: "Tuần 5"
+date: 2026-10-12
+weight: 5
 chapter: false
-pre: " <b> 1.5. </b> "
+pre: "<b>1.5. </b>"
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+# Lưu trữ dữ liệu với Amazon S3 và Amazon RDS
 
-### Mục tiêu tuần 5:
+### Mục tiêu trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm bắt cách thức lưu trữ tệp tin trên AWS bằng Amazon S3.
+- Làm quen với các khái niệm cốt lõi của S3 gồm Bucket, Object và Storage Class.
+- Tìm hiểu Amazon RDS cùng giải pháp quản trị cơ sở dữ liệu quan hệ trên AWS.
+- Thực hành quy trình khởi tạo, vận hành và sao lưu dữ liệu theo tài liệu hướng dẫn.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Công việc thực hiện trong tuần
 
-### Kết quả đạt được tuần 5:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| 2 | - Nghiên cứu tổng quan về Amazon S3 và mục đích ứng dụng.<br>- Tìm hiểu cấu trúc S3 Bucket, Object và cơ chế lưu trữ tệp.<br>- Khảo sát các gói S3 Storage Class thông dụng. | 12/10/2026 | 12/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/)<br>[Amazon S3 Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) |
+| 3 | - Thực hành theo hướng dẫn thao tác trên Amazon S3:<br>&emsp; + Khởi tạo S3 Bucket.<br>&emsp; + Tải lên (Upload) và tải xuống (Download) tệp.<br>&emsp; + Quản lý các Object bên trong Bucket.<br>- Tìm hiểu cơ chế phân quyền truy cập và bảo vệ dữ liệu trên S3. | 13/10/2026 | 13/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/)<br>[Amazon S3 Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) |
+| 4 | - Nghiên cứu tổng quan về Amazon RDS và vai trò của dịch vụ.<br>- Làm quen với các hệ quản trị cơ sở dữ liệu phổ biến như MySQL và PostgreSQL.<br>- Tìm hiểu DB Instance và cách lựa chọn cấu hình cơ sở dữ liệu phù hợp. | 14/10/2026 | 14/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/)<br>[Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) |
+| 5 | - Theo dõi hướng dẫn khởi tạo cơ sở dữ liệu trên Amazon RDS.<br>- Tìm hiểu quy trình kết nối RDS với máy chủ EC2.<br>- Nghiên cứu cách dùng Security Group để kiểm soát quyền truy cập vào cơ sở dữ liệu. | 15/10/2026 | 15/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/)<br>[Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) |
+| 6 | - Học phương pháp sao lưu và phục hồi dữ liệu trên RDS.<br>- Phân biệt tính năng Automated Backup và DB Snapshot.<br>- Đối chiếu đặc điểm lưu trữ giữa Amazon S3 và Amazon RDS.<br>- Ghi chú và tổng kết kiến thức đã tiếp thu trong tuần. | 16/10/2026 | 16/10/2026 | [Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html)<br>[AWS Cloud Journey](https://cloudjourney.awsfcaj.com/1-explore/) |
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+### Kết quả đạt được
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hiểu rõ Amazon S3 là dịch vụ lưu trữ tệp, hình ảnh và dữ liệu phi cấu trúc trên AWS.
+- Nắm vững các thành phần cơ bản của Amazon S3:
+  - **Bucket:** Không gian lưu trữ dùng để chứa dữ liệu.
+  - **Object:** Tệp tin hoặc đơn vị dữ liệu được lưu trong Bucket.
+  - **Storage Class:** Các phân tầng lưu trữ tối ưu theo tần suất truy cập và chi phí.
+- Thành thạo quy trình tạo Bucket, tải tệp lên và quản lý dữ liệu dựa theo tài liệu hướng dẫn.
+- Nắm bắt công dụng của Amazon RDS trong vận hành các hệ cơ sở dữ liệu như MySQL và PostgreSQL.
+- Biết cách khởi tạo DB Instance và thiết lập kết nối với EC2 theo hướng dẫn.
+- Hiểu rõ hơn về các giải pháp bảo vệ, sao lưu và khôi phục dữ liệu trên RDS.
+- Phân biệt rành mạch: Amazon S3 chuyên về lưu trữ tệp, trong khi Amazon RDS phục vụ lưu trữ và quản lý dữ liệu dạng bảng.

@@ -1,57 +1,43 @@
 ---
-title: "Week 4 Worklog"
-date: 2024-01-01
-weight: 1
+title: "Worklog Week 4"
+date: 2026-10-05
+weight: 4
 chapter: false
-pre: " <b> 1.4. </b> "
+pre: "<b>1.4. </b>"
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+# Building Cloud Networks with Amazon VPC
 
-### Week 4 Objectives:
+### Weekly Objectives
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Understand how Amazon VPC enables isolated virtual networking management on AWS.
+- Become familiar with core networking building blocks including Subnets, Route Tables, and Internet Gateways.
+- Learn how Security Groups and Network ACLs work together to safeguard AWS resources.
+- Practice building a VPC and connecting EC2 Instances within an AWS network environment.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Weekly Activities
 
-### Week 4 Achievements:
+| Day | Activities | Start Date | Completion Date | References |
+|---|---|---|---|---|
+| 2 | - Study an overview of Amazon VPC and its primary purpose.<br>- Learn CIDR notation and how IP address ranges are segmented inside a VPC.<br>- Clarify the differences between Public Subnets and Private Subnets. | 05/10/2026 | 05/10/2026 | [Amazon VPC Workshop](https://000003.awsfcaj.com/)<br>[Amazon VPC Documentation](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html) |
+| 3 | - Examine Route Tables and how traffic paths are determined.<br>- Study the functions of Internet Gateways and NAT Gateways.<br>- Understand how VPC-hosted resources reach the Internet. | 06/10/2026 | 06/10/2026 | [Amazon VPC Workshop](https://000003.awsfcaj.com/) |
+| 4 | - Explore Security Groups and Network Access Control Lists (Network ACLs).<br>- Practice configuring Inbound Rules and Outbound Rules.<br>- Compare how Security Groups and Network ACLs filter network traffic. | 07/10/2026 | 07/10/2026 | [AWS VPC Security Groups](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)<br>[Amazon VPC Workshop](https://000003.awsfcaj.com/) |
+| 5 | - Walk through AWS VPC hands-on guides covering:<br>&emsp;+ Creating a VPC.<br>&emsp;+ Provisioning Public and Private Subnets.<br>&emsp;+ Attaching an Internet Gateway.<br>&emsp;+ Updating Route Tables.<br>&emsp;+ Configuring a Security Group. | 08/10/2026 | 08/10/2026 | [Amazon VPC Workshop](https://000003.awsfcaj.com/) |
+| 6 | - Learn how to deploy an EC2 Instance inside a custom VPC.<br>- Follow tutorials on verifying network connectivity to an EC2 Instance.<br>- Practice cleaning up lab resources afterward to prevent unwanted charges.<br>- Consolidate all VPC concepts covered during the week. | 09/10/2026 | 09/10/2026 | [Amazon VPC Workshop](https://000003.awsfcaj.com/) |
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Successfully created and configured an AWS Free Tier account.
+### Learning Outcomes
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Understood that Amazon VPC is used to provision and govern isolated virtual networks in the AWS Cloud.
+- Became familiar with the essential VPC components:
+  - **Subnet:** Segments a VPC IP range into smaller, manageable sub-networks.
+  - **Route Table:** Contains routing rules directing where network traffic flows.
+  - **Internet Gateway:** Enables bidirectional communication between VPC resources and the Internet when properly configured.
+  - **NAT Gateway:** Permits Private Subnet resources to initiate outbound Internet traffic without exposing them to unsolicited inbound connections.
+- Distinguished clearly between Public Subnets and Private Subnets.
+- Understood how Security Groups and Network ACLs work to enforce network access controls.
+- Learned the workflow for setting up a VPC, Subnets, Internet Gateways, and Route Tables via AWS guides.
+- Understood how EC2 Instances communicate with surrounding resources inside a VPC.

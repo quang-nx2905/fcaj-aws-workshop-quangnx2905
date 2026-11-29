@@ -1,59 +1,45 @@
 ---
-title: "Worklog Tuần 9"
-date: 2024-01-01
-weight: 1
+title: "Tuần 9"
+date: 2026-11-09
+weight: 9
 chapter: false
-pre: " <b> 1.9. </b> "
+pre: "<b>1.9. </b>"
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+# Triển khai và tự động hóa hạ tầng với AWS CloudFormation
 
-### Mục tiêu tuần 9:
+### Mục tiêu trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm bắt công dụng của AWS CloudFormation trong việc khởi tạo và quản trị tài nguyên AWS.
+- Tiếp cận tư duy Hạ tầng dưới dạng mã (Infrastructure as Code - IaC).
+- Làm quen với cấu trúc CloudFormation Template và Stack.
+- Thực hành quy trình tạo mới, cập nhật và gỡ bỏ tài nguyên thông qua CloudFormation.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Công việc thực hiện trong tuần
 
-### Kết quả đạt được tuần 9:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| 2 | - Nghiên cứu tổng quan về AWS CloudFormation và mục đích sử dụng.<br>- Tìm hiểu khái niệm Infrastructure as Code (IaC).<br>- Đánh giá lợi ích của việc định nghĩa và quản lý nhiều tài nguyên AWS qua một tệp Template duy nhất. | 09/11/2026 | 09/11/2026 | [AWS CloudFormation Workshop](https://000037.awsfcaj.com/)<br>[AWS CloudFormation Documentation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
+| 3 | - Tìm hiểu mối quan hệ giữa CloudFormation Template và Stack.<br>- Làm quen với cú pháp viết Template bằng định dạng YAML hoặc JSON.<br>- Khảo sát các phân mục cơ bản trong Template:<br>&emsp; + Parameters.<br>&emsp; + Resources.<br>&emsp; + Outputs. | 10/11/2026 | 10/11/2026 | [CloudFormation Template Reference](https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/template-anatomy.html)<br>[AWS CloudFormation Workshop](https://000037.awsfcaj.com/) |
+| 4 | - Theo dõi bài hướng dẫn triển khai với AWS CloudFormation:<br>&emsp; + Chuẩn bị tệp Template.<br>&emsp; + Khởi tạo Stack.<br>&emsp; + Theo dõi trạng thái triển khai Stack.<br>&emsp; + Kiểm tra các tài nguyên đã được tạo.<br>- Hiểu cách CloudFormation diễn giải Template để cấp phát tài nguyên AWS. | 11/11/2026 | 11/11/2026 | [AWS CloudFormation Workshop](https://000037.awsfcaj.com/)<br>[CloudFormation User Guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
+| 5 | - Học quy trình cập nhật CloudFormation Stack khi chỉnh sửa Template.<br>- Làm quen với Change Sets để xem trước các thay đổi trước khi áp dụng.<br>- Nắm cách theo dõi trạng thái trong quá trình cập nhật Stack. | 12/11/2026 | 12/11/2026 | [AWS CloudFormation Documentation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
+| 6 | - Tìm hiểu thao tác xóa CloudFormation Stack khi hết nhu cầu sử dụng.<br>- Quan sát cách CloudFormation quản lý việc thu hồi và xóa bỏ tài nguyên thuộc Stack. | 13/11/2026 | 13/11/2026 | [AWS CloudFormation Workshop](https://000037.awsfcaj.com/)<br>[AWS CloudFormation Documentation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+### Kết quả đạt được
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hiểu rõ AWS CloudFormation hỗ trợ khởi tạo và điều phối tài nguyên AWS thông qua các tệp cấu hình.
+- Nắm bắt bản chất của Infrastructure as Code (IaC): quản lý hạ tầng bằng mã cấu hình thay cho thao tác tạo thủ công từng tài nguyên.
+- Làm quen với các khái niệm cốt lõi của CloudFormation:
+  - **Template:** Tệp cấu hình khai báo các tài nguyên AWS cần triển khai.
+  - **Stack:** Tập hợp các tài nguyên được CloudFormation khởi tạo và quản lý như một khối thống nhất.
+  - **Parameters:** Các tham số đầu vào có thể tùy biến khi chạy Stack.
+  - **Resources:** Phần khai báo chi tiết từng tài nguyên AWS.
+  - **Outputs:** Các giá trị đầu ra trả về sau khi triển khai thành công.
+- Nắm được các bước chuẩn bị Template, khởi tạo Stack và kiểm tra trạng thái theo hướng dẫn.
+- Hiểu cách cập nhật Stack khi sửa đổi Template cũng như vai trò kiểm tra trước của Change Sets.
+- Biết quy trình xóa Stack và kiểm tra tài nguyên nhằm tránh sót tài nguyên không dùng đến.
+- Nhận thấy CloudFormation giúp quá trình triển khai và bảo trì hạ tầng AWS trở nên đồng bộ, nhất quán hơn.

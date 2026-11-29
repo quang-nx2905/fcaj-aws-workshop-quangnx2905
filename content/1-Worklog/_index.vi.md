@@ -1,36 +1,41 @@
 ---
 title: "Nhật ký công việc"
-date: 2026-09-12
+date: 2026-11-22
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
 
-**Trong trang này** bạn sẽ cần giới thiệu worklog của bạn **như thế nào**? Bạn hoàn thành chương trình trong vòng **bao nhiêu tuần**? Bạn **đã làm gì** trong các tuần đó?
+Xuyên suốt kỳ thực tập tại chương trình **First Cloud AI Journey (FCAJ)**, em đã có dịp tiếp cận điện toán đám mây một cách bài bản thông qua hệ thống tài liệu chuyên môn và các bài thực hành trên nền tảng **Amazon Web Services (AWS)**.
 
+Lộ trình học tập được triển khai trong **12 tuần, bắt đầu từ ngày 14/09/2026**, nối tiếp bằng giai đoạn rà soát kiến thức và hoàn thiện báo cáo thực tập. Trong khoảng thời gian này, em tập trung xây dựng nền tảng về AWS, thực hành với các dịch vụ cốt lõi, quản trị tài nguyên, đảm bảo an toàn hệ thống và kiểm soát chi phí trên môi trường cloud.
 
-Thông thường và cũng là tiêu chuẩn, một worklog được thực hiện trong khoảng 3 tháng (trong suốt thời gian thực tập) với nội dung các tuần như sau:
+Song song với việc nắm vững lý thuyết, em cũng chủ động theo dõi các bài lab hướng dẫn, ghi chú lại kiến thức trọng tâm và hệ thống hóa nội dung phục vụ cho báo cáo thực tập. Trọng tâm học tập trải dài từ những khái niệm cơ bản đến các công cụ hỗ trợ triển khai, vận hành và bảo mật hạ tầng AWS.
 
-**Tuần 1:** [Làm quen với AWS và các dịch vụ cơ bản trong AWS](1.1-week1/)
+Tóm tắt nội dung học tập và công việc qua từng tuần:
 
-**Tuần 2:** [Làm công việc A...](1.2-week2/)
+**Tuần 1:** [Khởi đầu với AWS và nền tảng điện toán đám mây](1.1-week1/)
 
-**Tuần 3:** [Làm công việc B...](1.3-week3/)
+**Tuần 2:** [Quản lý định danh và phân quyền truy cập với AWS IAM](1.2-week2/)
 
-**Tuần 4:** [Làm công việc C...](1.4-week4/)
+**Tuần 3:** [Khám phá máy chủ ảo với Amazon EC2](1.3-week3/)
 
-**Tuần 5:** [Làm công việc D...](1.5-week5/)
+**Tuần 4:** [Thiết lập mạng đám mây với Amazon VPC](1.4-week4/)
 
-**Tuần 6:** [Làm công việc E...](1.6-week6/)
+**Tuần 5:** [Lưu trữ dữ liệu với Amazon S3 và Amazon RDS](1.5-week5/)
 
-**Tuần 7:** [Làm công việc G...](1.7-week7/)
+**Tuần 6:** [Giám sát tài nguyên và kiểm soát chi phí bằng Amazon CloudWatch và AWS Budgets](1.6-week6/)
 
-**Tuần 8:** [Làm công việc H...](1.8-week8/)
+**Tuần 7:** [Sao lưu dữ liệu và bảo vệ ứng dụng web trên AWS](1.7-week7/)
 
-**Tuần 9:** [Làm công việc I...](1.9-week9/)
+**Tuần 8:** [Điện toán phi máy chủ với AWS Lambda và công nghệ Container](1.8-week8/)
 
-**Tuần 10:** [Làm công việc L...](1.10-week10/)
+**Tuần 9:** [Triển khai và tự động hóa hạ tầng với AWS CloudFormation](1.9-week9/)
 
-**Tuần 11:** [Làm công việc M...](1.11-week11/)
+**Tuần 10:** [Tiếp cận các dịch vụ phân tích dữ liệu và AI trên AWS](1.10-week10/)
 
-**Tuần 12:** [Làm công việc N...](1.12-week12/)
+**Tuần 11:** [Tối ưu chi phí AWS và hệ thống hóa kiến thức](1.11-week11/)
+
+**Tuần 12:** [Hệ thống hóa kiến thức và hoàn thiện báo cáo thực tập](1.12-week12/)
+
+Các tài liệu học tập trong quá trình này chủ yếu được tham khảo từ [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/) kết hợp với tài liệu chính thức của AWS.

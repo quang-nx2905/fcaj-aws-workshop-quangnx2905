@@ -1,53 +1,43 @@
 ---
-title: "Week 2 Worklog"
-date: 2026-09-27
-weight: 1
+title: "Worklog Week 2"
+date: 2026-09-21
+weight: 2
 chapter: false
-pre: " <b> 1.2. </b> "
+pre: "<b>1.2. </b>"
 ---
 
-### Week 2 Objectives:
+# Identity Management and Access Control with AWS IAM
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Weekly Objectives
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+- Understand the role of AWS Identity and Access Management (IAM) in managing identities and governing access permissions on AWS.
+- Learn the core concepts of IAM Users, Groups, Policies, and Roles.
+- Practice standard workflows for managing users and assigning permissions.
+- Strengthen understanding of AWS account protection and security best practices.
 
+---
 
-### Week 2 Achievements:
+### Weekly Activities
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+| Day | Activities | Start Date | Completion Date | References |
+|---|---|---|---|---|
+| 2 | - Study an overview of AWS IAM and its core purpose.<br>- Examine how IAM Users and IAM Groups are structured.<br>- Distinguish between the Root User and IAM Users. | 21/09/2026 | 21/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/)<br>[IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html) |
+| 3 | - Study how IAM Policies define and grant access permissions.<br>- Examine common managed policies including ReadOnlyAccess and AdministratorAccess.<br>- Learn how to inspect and verify user permissions. | 22/09/2026 | 22/09/2026 | [IAM Policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html)<br>[AWS IAM Workshop](https://000002.awsfcaj.com/) |
+| 4 | - Follow hands-on AWS IAM tutorials covering:<br>&emsp;+ Creating an IAM User.<br>&emsp;+ Creating an IAM Group.<br>&emsp;+ Adding a User to a Group.<br>&emsp;+ Attaching permission policies to a Group.<br>- Practice signing in with an IAM User account. | 23/09/2026 | 23/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/)<br>[IAM Documentation](https://docs.aws.amazon.com/iam/) |
+| 5 | - Explore IAM Roles and common scenarios where they are applied on AWS.<br>- Follow tutorials on creating IAM Roles and performing a Switch Role.<br>- Understand why Amazon EC2 and other AWS services rely on IAM Roles to access AWS resources securely. | 24/09/2026 | 24/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/)<br>[IAM Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html) |
+| 6 | - Consolidate practices for managing IAM Users, Groups, Policies, and Roles.<br>- Study the Principle of Least Privilege.<br>- Review how Multi-Factor Authentication (MFA) safeguards AWS accounts.<br>- Document and summarize the week's key takeaways. | 25/09/2026 | 25/09/2026 | [IAM Security Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)<br>[AWS IAM Workshop](https://000002.awsfcaj.com/) |
 
-* Successfully created and configured an AWS Free Tier account.
+---
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+### Learning Outcomes
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Understood how AWS IAM serves as the central service for managing identities and controlling access to AWS resources.
+- Clarified the operational differences between the Root User and IAM Users.
+- Mastered the four foundational IAM elements:
+  - **IAM User:** An identity representing an individual or application interacting with AWS.
+  - **IAM Group:** A collection of IAM Users managed with shared permission policies.
+  - **IAM Policy:** A JSON document specifying allowed or denied actions on AWS resources.
+  - **IAM Role:** A mechanism that grants temporary permissions to trusted users or AWS services.
+- Learned how to provision IAM Users, organize Groups, and attach permissions through AWS tutorials.
+- Understood how IAM Roles enable services such as Amazon EC2 to access other AWS resources without hardcoded credentials.
+- Reinforced understanding of MFA and disciplined permission management to bolster AWS account security.

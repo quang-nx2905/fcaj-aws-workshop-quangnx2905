@@ -1,57 +1,43 @@
 ---
-title: "Week 7 Worklog"
-date: 2024-01-01
-weight: 1
+title: "Worklog Week 7"
+date: 2026-10-26
+weight: 7
 chapter: false
-pre: " <b> 1.7. </b> "
+pre: "<b>1.7. </b>"
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+# Data Backup and Web Application Security on AWS
 
-### Week 7 Objectives:
+### Weekly Objectives
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Understand how AWS Backup centralizes and automates data backups on AWS.
+- Become familiar with Backup Vaults, Backup Plans, and data restoration workflows.
+- Learn about AWS WAF and how it defends web applications against unwanted traffic.
+- Practice managing backup policies and controlling incoming web application requests.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Weekly Activities
 
-### Week 7 Achievements:
+| Day | Activities | Start Date | Completion Date | References |
+|---|---|---|---|---|
+| 2 | - Study the purpose and capabilities of AWS Backup.<br>- Learn the concepts of Backup Vaults, Backup Plans, and Recovery Points.<br>- Survey supported AWS resources such as EC2, EBS, and RDS. | 26/10/2026 | 26/10/2026 | [AWS Backup Workshop](https://000013.awsfcaj.com/)<br>[AWS Backup Documentation](https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html) |
+| 3 | - Follow AWS Backup tutorials covering:<br>&emsp;+ Creating a Backup Vault.<br>&emsp;+ Defining a Backup Plan.<br>&emsp;+ Assigning target resources for backup.<br>&emsp;+ Scheduling automated backups.<br>- Learn how to monitor backup job execution status. | 27/10/2026 | 27/10/2026 | [AWS Backup Workshop](https://000013.awsfcaj.com/) |
+| 4 | - Study the workflow for restoring data from existing backups.<br>- Gain familiarity with Recovery Points and Restore Jobs.<br>- Learn how to verify backups and configure retention lifecycles. | 28/10/2026 | 28/10/2026 | [AWS Backup Documentation](https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html)<br>[AWS Backup Workshop](https://000013.awsfcaj.com/) |
+| 5 | - Explore AWS WAF and its role in application-layer security.<br>- Study Web ACLs and rule sets designed to protect web applications.<br>- Understand how AWS WAF inspects incoming HTTP and HTTPS traffic. | 29/10/2026 | 29/10/2026 | [AWS WAF Workshop](https://000026.awsfcaj.com/)<br>[AWS WAF Documentation](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html) |
+| 6 | - Walk through creating Web ACLs and applying security rules.<br>- Examine AWS WAF rule actions:<br>&emsp;+ Allow.<br>&emsp;+ Block.<br>&emsp;+ Count.<br>- Learn how to monitor blocked web requests.<br>- Document and summarize the week's key learnings. | 30/10/2026 | 30/10/2026 | [AWS WAF Workshop](https://000026.awsfcaj.com/)<br>[AWS WAF Documentation](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html) |
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Successfully created and configured an AWS Free Tier account.
+### Learning Outcomes
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Understood that AWS Backup provides centralized management for backing up and restoring data on AWS.
+- Became familiar with the core components of AWS Backup:
+  - **Backup Vault:** A dedicated container that stores and organizes backups.
+  - **Backup Plan:** A policy specifying backup schedules, rules, and retention periods.
+  - **Recovery Point:** A point-in-time snapshot capturing a resource's saved state.
+- Learned how to build Backup Plans, target specific resources, and track backup jobs via tutorials.
+- Understood the procedure for restoring data from backups when recovery is required.
+- Recognized how AWS WAF safeguards web applications by inspecting and filtering HTTP/HTTPS requests.
+- Became comfortable with Web ACLs and rule actions including Allow, Block, and Count.
+- Strengthened understanding of how regular backups and request filtering work together to protect AWS workloads.

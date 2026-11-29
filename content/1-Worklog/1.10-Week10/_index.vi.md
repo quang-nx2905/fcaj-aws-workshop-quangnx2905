@@ -1,59 +1,40 @@
 ---
-title: "Worklog Tuần 10"
-date: 2024-01-01
-weight: 2
+title: "Tuần 10"
+date: 2026-11-16
+weight: 10
 chapter: false
-pre: " <b> 1.10. </b> "
+pre: "<b>1.10. </b>"
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+# Tiếp cận các dịch vụ phân tích dữ liệu và AI trên AWS
 
-### Mục tiêu tuần 10:
+### Mục tiêu trong tuần
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm bắt cách AWS hỗ trợ lưu trữ và khai thác dữ liệu phục vụ phân tích.
+- Làm quen với mô hình Data Lake và công cụ truy vấn Amazon Athena.
+- Tiếp cận các khái niệm về Trí tuệ nhân tạo (AI), Học máy (Machine Learning) và ứng dụng trên AWS.
+- Khám phá Amazon SageMaker cùng quy trình AWS hỗ trợ phát triển mô hình AI.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Công việc thực hiện trong tuần
 
-### Kết quả đạt được tuần 10:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| 2 | - Nghiên cứu tổng quan về Data Analytics và giá trị mang lại.<br>- Khảo sát danh mục các dịch vụ phân tích dữ liệu trên AWS.<br>- Tìm hiểu chu trình thu thập, lưu trữ và xử lý dữ liệu. | 16/11/2026 | 16/11/2026 | [AWS Data Analytics](https://cloudjourney.awsfcaj.com/6-dataandanalytic/)<br>[Data Analytics Services Overview](https://000072.awsfcaj.com/) |
+| 3 | - Khám phá khái niệm Data Lake và phương thức lưu trữ dữ liệu trên AWS.<br>- Nghiên cứu vai trò cốt lõi của Amazon S3 trong lưu trữ dữ liệu.<br>- So sánh điểm khác biệt giữa Data Lake và cơ sở dữ liệu truyền thống. | 17/11/2026 | 17/11/2026 | [AWS Data Lake Workshop](https://000035.awsfcaj.com/)<br>[Amazon S3 Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) |
+| 4 | - Nghiên cứu Amazon Athena và khả năng truy vấn dữ liệu bằng ngôn ngữ SQL.<br>- Thực hành làm quen với việc phân tích dữ liệu đặt trên Amazon S3.<br>- Theo dõi hướng dẫn thao tác trên Athena:<br>&emsp; + Chỉ định nguồn dữ liệu.<br>&emsp; + Định nghĩa bảng.<br>&emsp; + Thực thi câu truy vấn SQL.<br>&emsp; + Kiểm tra kết quả trả về. | 18/11/2026 | 18/11/2026 | [Amazon Athena Workshop](https://000106.awsfcaj.com/)<br>[Amazon Athena Documentation](https://docs.aws.amazon.com/athena/latest/ug/what-is.html) |
+| 5 | - Tiếp cận nền tảng lý thuyết về AI và Machine Learning.<br>- Hiểu cách hệ thống AI học từ dữ liệu để nhận dạng và đưa ra dự đoán.<br>- Khám phá các dịch vụ AI/ML trên AWS cùng một số bài toán ứng dụng cơ bản. | 19/11/2026 | 19/11/2026 | [AWS AI/ML Services](https://cloudjourney.awsfcaj.com/7-aimlservice/)<br>[AWS Machine Learning](https://aws.amazon.com/machine-learning/) |
+| 6 | - Tìm hiểu Amazon SageMaker và vị trí của dịch vụ này trong quy trình Machine Learning.<br>- Nắm bắt các bước cơ bản: chuẩn bị dữ liệu, huấn luyện mô hình và triển khai sử dụng. | 20/11/2026 | 20/11/2026 | [Amazon SageMaker Workshop](https://000200.awsfcaj.com/)<br>[Amazon SageMaker Documentation](https://docs.aws.amazon.com/sagemaker/) |
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+### Kết quả đạt được
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hiểu được vai trò của Data Analytics trong việc xử lý và khai thác dữ liệu nhằm rút ra thông tin giá trị.
+- Nhận biết Data Lake cho phép lưu trữ đa dạng định dạng dữ liệu và Amazon S3 đóng vai trò nền tảng lưu trữ hiệu quả cho Data Lake.
+- Làm quen với Amazon Athena và cách viết truy vấn SQL trực tiếp trên dữ liệu tại S3.
+- Nắm vững những khái niệm nhập môn về AI và Machine Learning.
+- Mở rộng hiểu biết về các ứng dụng thực tế của AI như nhận diện hình ảnh, xử lý ngôn ngữ tự nhiên và dự báo dữ liệu.
+- Hình dung được quy trình cơ bản trên Amazon SageMaker để xây dựng mô hình Machine Learning.
+- Nhận thấy cách các dịch vụ lưu trữ, phân tích dữ liệu và AI phối hợp chặt chẽ trong hệ sinh thái AWS.

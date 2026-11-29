@@ -1,57 +1,43 @@
 ---
-title: "Week 8 Worklog"
-date: 2024-01-01
-weight: 1
+title: "Worklog Week 8"
+date: 2026-11-02
+weight: 8
 chapter: false
-pre: " <b> 1.8. </b> "
+pre: "<b>1.8. </b>"
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+# Serverless Computing with AWS Lambda and Container Technologies
 
-### Week 8 Objectives:
+### Weekly Objectives
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Understand AWS Lambda and how to execute code without managing underlying servers.
+- Become familiar with Docker and containerization concepts.
+- Explore Amazon ECS and workflows for deploying containerized applications.
+- Contrast the characteristics and appropriate use cases of Amazon EC2, AWS Lambda, and Amazon ECS.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+---
 
+### Weekly Activities
 
-### Week 8 Achievements:
+| Day | Activities | Start Date | Completion Date | References |
+|---|---|---|---|---|
+| 2 | - Study what AWS Lambda is and its role in modern cloud architectures.<br>- Explore Serverless Computing and event-driven code execution.<br>- Familiarize myself with Lambda Functions and Triggers. | 02/11/2026 | 02/11/2026 | [AWS Lambda Workshop](https://000022.awsfcaj.com/)<br>[AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) |
+| 3 | - Walk through AWS Lambda tutorials covering:<br>&emsp;+ Creating a Lambda Function.<br>&emsp;+ Selecting a runtime programming language.<br>&emsp;+ Reviewing guided hands-on examples.<br>&emsp;+ Testing functions and inspecting execution outputs.<br>- Learn how to inspect Lambda execution logs in Amazon CloudWatch. | 03/11/2026 | 03/11/2026 | [AWS Lambda Workshop](https://000022.awsfcaj.com/)<br>[AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) |
+| 4 | - Explore Docker and the core principles of container technology.<br>- Distinguish between Docker Images and Docker Containers.<br>- Contrast Containers with traditional Virtual Machines.<br>- Practice fundamental Docker CLI commands using official guides. | 04/11/2026 | 04/11/2026 | [Docker Workshop](https://000015.awsfcaj.com/)<br>[Docker Documentation](https://docs.docker.com/get-started/) |
+| 5 | - Study Amazon ECS and container orchestration on AWS.<br>- Familiarize myself with essential ECS components:<br>&emsp;+ Cluster.<br>&emsp;+ Task Definition.<br>&emsp;+ Service.<br>- Learn how AWS Fargate runs containers without provisioning EC2 servers. | 05/11/2026 | 05/11/2026 | [Amazon ECS Workshop](https://000016.awsfcaj.com/)<br>[Amazon ECS Documentation](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html) |
+| 6 | - Follow tutorials on deploying applications with Amazon ECS.<br>- Understand how Container Images pair with Task Definitions.<br>- Compare Amazon EC2, AWS Lambda, and Amazon ECS to clarify when to choose each compute option. | 06/11/2026 | 06/11/2026 | [Amazon ECS Workshop](https://000016.awsfcaj.com/)<br>[AWS Compute Services](https://aws.amazon.com/products/compute/) |
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+---
 
-* Successfully created and configured an AWS Free Tier account.
+### Learning Outcomes
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Understood that AWS Lambda provides serverless compute for executing code in response to events without server administration.
+- Became familiar with Lambda Functions, Triggers, and verifying execution results.
+- Learned how Docker packages applications alongside their runtime dependencies into portable containers.
+- Clarified the distinction between Docker Images and Docker Containers.
+- Gained familiarity with core Amazon ECS building blocks:
+  - **Cluster:** A logical pool organizing tasks and services.
+  - **Task Definition:** A blueprint specifying container configurations and resource settings.
+  - **Service:** Ensures the desired count of running tasks is maintained.
+- Understood that AWS Fargate enables serverless container execution without managing EC2 instances.
+- Distinguished the key differences and primary use cases across Amazon EC2, AWS Lambda, and Amazon ECS.
