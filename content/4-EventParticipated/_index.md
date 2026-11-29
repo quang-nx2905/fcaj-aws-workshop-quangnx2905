@@ -1,14 +1,12 @@
 ---
 title: "Events Participated"
-date: 2026-11-21
+date: 2026-11-29
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
 ---
 
-# Events Participated During the Internship
-
-During my internship, I took part in two events related to cloud computing, generative AI, software development, and career development. These activities helped me connect the AWS knowledge from the internship with real presentations, technical discussions, and practical AI examples.
+During my internship, I took part in three events related to cloud computing, generative AI, software development, and career development. These activities helped me connect the AWS knowledge from the internship with real presentations, technical discussions, and practical AI examples.
 
 ### [Event 1 — AWS Cloud and AI Day Hanoi 2026](4.1-Event1/)
 
