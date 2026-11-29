@@ -8,7 +8,7 @@ pre: " <b> 4.3. </b> "
 
 # AWS Student Community Day Vietnam 2026
 
-- **Thời gian** · 21-11-2026
+- **Thời gian** · Thứ Bảy, ngày 21 tháng 11 năm 2026
 - **Địa điểm** · Tầng 26, Bitexco Financial Tower, TP.HCM
 - **Đơn vị tổ chức** · Liên minh AWS Student Builder Groups tại HUFLIT, HCMUTE, PTIT và SGU
 - **Diễn giả** · Các anh chị đại diện từ 4 liên minh AWS Student Builder Groups

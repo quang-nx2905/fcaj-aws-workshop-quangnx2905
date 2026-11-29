@@ -8,7 +8,7 @@ pre: " <b> 4.3. </b> "
 
 # AWS Student Community Day Vietnam 2026
 
-- **Date** · 21-11-2026
+- **Date** · Saturday, November 21, 2026
 - **Venue** · 26th floor, Bitexco Financial Tower, Ho Chi Minh City
 - **Organizers** · AWS Student Builder Group alliance at HUFLIT, HCMUTE, PTIT, and SGU
 - **Speakers** · Representatives from the four AWS Student Builder Group alliances
