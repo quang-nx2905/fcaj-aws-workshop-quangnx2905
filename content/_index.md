@@ -13,7 +13,7 @@ chapter: false
 {{% /notice %}}
 
 ### Student Information:
-&emsp; **Full Name:** Nguyễn Xuân Quang
+&emsp; **Full Name:** Nguyen Xuan Quang
 
 &emsp; **Phone Number:** 0977925569
 
