@@ -32,6 +32,15 @@ pre: "<b>1.12. </b>"
 
 ### Learning Outcomes
 
-- Synthesized the technical knowledge and study materials covered across the internship program.
-- Prepared an end-to-end Tindy system review covering application flows, AWS infrastructure, security, monitoring, integrations, and recovery readiness.
+- Consolidated the AWS knowledge and study materials covered throughout the internship program.
+- Connected the main AWS services learned during the program to their roles in the Tindy system.
+- Traced the end-to-end Tindy architecture from CloudFront and the frontend S3 bucket to the ALB, ECS/Fargate API, and Amazon RDS PostgreSQL database.
+- Reviewed the supporting services used for media storage, PDF processing, integrations, logging, and operational notifications.
+- Verified the relationships and deployment order among the CloudFormation stacks and their Outputs.
+- Reviewed IAM roles, permission boundaries, Security Groups, and least-privilege considerations for the application and deployment workflows.
+- Checked application health checks, CloudWatch logs, monitoring signals, and the operational readiness of the deployed components.
+- Mapped the main Tindy workflows, including sign-in, onboarding, profile management, project discovery, recruitment, and messaging, to the relevant application and infrastructure components.
+- Prepared a checklist for identifying configuration gaps, incomplete integrations, cleanup requirements, and recovery considerations.
+- Strengthened the ability to review a cloud application as an integrated system instead of evaluating each AWS service separately.
+- Improved the organization of Markdown content, internal navigation, Hugo structure, and GitHub Pages deployment references.
 - Structured reference resources, updated the Worklog, and prepared the internship report for final review.

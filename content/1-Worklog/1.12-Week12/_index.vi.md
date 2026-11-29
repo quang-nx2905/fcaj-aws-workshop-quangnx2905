@@ -32,6 +32,15 @@ pre: "<b>1.12. </b>"
 
 ### Kết quả đạt được
 
-- Hệ thống hóa đầy đủ những kiến thức và nội dung trọng tâm đã học xuyên suốt kỳ thực tập.
-- Xây dựng checklist kiểm tra toàn bộ hệ thống Tindy, bao gồm luồng ứng dụng, hạ tầng AWS, bảo mật, giám sát, tích hợp và khả năng khôi phục.
-- Sắp xếp gọn gàng tài liệu, cập nhật hoàn chỉnh Worklog và chuẩn bị sẵn sàng cho việc hoàn thiện báo cáo thực tập.
+- Hệ thống hóa toàn bộ kiến thức AWS và tài liệu trọng tâm đã học trong suốt kỳ thực tập.
+- Liên kết các dịch vụ AWS đã học với vai trò cụ thể của từng dịch vụ trong hệ thống Tindy.
+- Theo dõi kiến trúc end-to-end của Tindy từ CloudFront và S3 frontend đến ALB, ECS/Fargate API và cơ sở dữ liệu PostgreSQL trên Amazon RDS.
+- Rà soát các dịch vụ hỗ trợ lưu trữ media, xử lý PDF, tích hợp hệ thống, ghi log và gửi thông báo vận hành.
+- Kiểm tra mối quan hệ, thứ tự triển khai và Outputs giữa các CloudFormation Stack.
+- Rà soát IAM Role, phạm vi quyền, Security Group và nguyên tắc cấp quyền tối thiểu trong ứng dụng cũng như quy trình deploy.
+- Kiểm tra health check, CloudWatch Logs, các tín hiệu giám sát và mức độ sẵn sàng vận hành của những thành phần đã triển khai.
+- Đối chiếu các luồng chính của Tindy gồm đăng nhập, onboarding, quản lý hồ sơ, tìm dự án, tuyển thành viên và nhắn tin với các thành phần ứng dụng, hạ tầng tương ứng.
+- Xây dựng checklist để phát hiện thiếu sót cấu hình, tích hợp chưa hoàn chỉnh, yêu cầu cleanup và các điểm cần lưu ý khi khôi phục hệ thống.
+- Nâng cao khả năng đánh giá một ứng dụng cloud như một hệ thống tích hợp thay vì xem xét từng dịch vụ AWS riêng lẻ.
+- Cải thiện kỹ năng sắp xếp nội dung Markdown, liên kết nội bộ, cấu trúc Hugo và tài liệu triển khai trên GitHub Pages.
+- Sắp xếp tài liệu tham khảo, cập nhật hoàn chỉnh Worklog và chuẩn bị báo cáo thực tập cho bước rà soát cuối cùng.
