@@ -13,13 +13,13 @@ pre: " <b> 3.3. </b> "
 - **Published** Nov 12, 2026
 - **Last modified** Nov 13, 2026
 
-![Cover illustration for the author's first impressions of AWS Emulator](/images/3-BlogsPosted/3.3-Blog3/aws-emulator-cover.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/aws-emulator-cover.png" alt="Cover illustration for the author's first impressions of AWS Emulator" >}}
 
 Ran Isenberg experimented with moving integration tests for the **AWS Lambda Handler Cookbook** from deployed AWS resources to AWS Emulator. The first full run reported **34 passing integration tests in about seven seconds**. The Lambda application code and individual test bodies stayed the same. The main changes involved starting the test environment, setting the SDK endpoint, and adapting the test setup around behavior the tested emulator build handled differently. [Original article and experiment results](https://ranthebuilder.cloud/blog/aws-emulator-first-impressions-from-a-real-serverless-app/)
 
 ## 1. The Serverless Testing Pyramid Before the Change
 
-![Original serverless testing pyramid showing integration and end-to-end tests running against deployed AWS resources](/images/3-BlogsPosted/3.3-Blog3/testing-pyramid-before.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/testing-pyramid-before.png" alt="Original serverless testing pyramid showing integration and end-to-end tests running against deployed AWS resources" >}}
 
 The previous workflow used an *ephemeral stack*, a temporary deployment in an AWS test account that could be created for a branch. Unit tests and infrastructure definition checks ran locally. Developers could launch integration tests from their IDE, but those tests still called services from the deployed stack. End-to-end tests exercised the deployed application along the path a client would use.
 
@@ -31,7 +31,7 @@ Mocks already had a place in the old workflow. They helped make a particular dep
 
 AWS Emulator exposes a local endpoint that implements AWS APIs for development and testing. AWS documents native Linux packages and a Docker path for Windows, macOS, and other supported setups. In this example, pytest still runs the handler in its own process. The SDK uses `AWS_ENDPOINT_URL` to route the relevant requests to the emulator, which maintains resource state for the run. [AWS Emulator User Guide](https://docs.aws.amazon.com/emulator/latest/userguide/what-is-service.html)
 
-![Pytest calls the Lambda handler directly, with mocks returning in-process and configured SDK calls reaching AWS Emulator](/images/3-BlogsPosted/3.3-Blog3/emulator-request-flow.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/emulator-request-flow.png" alt="Pytest calls the Lambda handler directly, with mocks returning in-process and configured SDK calls reaching AWS Emulator" >}}
 
 1. **Call the handler with a test event.** The handler executes the application logic and data-access layer used by the service.
 2. **Return mocked results inside the test process.** A fixture can supply an AppConfig feature flag or another deliberately fixed dependency response.
@@ -42,7 +42,7 @@ The local test job uses emulator credentials when request signing is required an
 
 ## 3. Moving Integration Tests Before Deployment
 
-![Revised serverless testing pyramid with AWS Emulator integration tests before deployment and end-to-end tests on AWS](/images/3-BlogsPosted/3.3-Blog3/testing-pyramid-after.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/testing-pyramid-after.png" alt="Revised serverless testing pyramid with AWS Emulator integration tests before deployment and end-to-end tests on AWS" >}}
 
 | Test layer | Where it runs in the revised setup | What it covers |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ The local test job uses emulator credentials when request signing is required an
 | Integration | Local or CI with the emulator and selective mocks | The handler, SDK, and emulated resources working together within the test's scope. |
 | End-to-end | A test stack on AWS | API Gateway reaching Lambda, real identity integration, IAM roles and policies, and deployed configuration. |
 
-![Local testing loop and CI/CD pipeline showing that real AWS access begins at the approved deployment stage](/images/3-BlogsPosted/3.3-Blog3/testing-pipeline.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/testing-pipeline.png" alt="Local testing loop and CI/CD pipeline showing that real AWS access begins at the approved deployment stage" >}}
 
 A developer or coding agent can update code, run unit and integration tests, and open a pull request from an environment without AWS account access. CI repeats linting, type checks, unit tests, and emulator integration tests. After approval, the deployment job uses scoped AWS permissions to create the test stack, run end-to-end checks, and remove temporary resources from that run.
 
@@ -59,7 +59,7 @@ The CI/CD permissions establish this separation. Pointing an SDK at loopback cha
 
 ## 4. What the AWS Lambda Handler Cookbook Experiment Covered
 
-![Orders service architecture with API Gateway, Lambda, Cognito, AppConfig, CDK, and two DynamoDB tables](/images/3-BlogsPosted/3.3-Blog3/orders-service-architecture.png)
+{{< site-image src="images/3-BlogsPosted/3.3-Blog3/orders-service-architecture.png" alt="Orders service architecture with API Gateway, Lambda, Cognito, AppConfig, CDK, and two DynamoDB tables" >}}
 
 The sample Python service lets a client sign in and call API Gateway to create, retrieve, list, or delete orders. Lambda validates requests and runs the business logic. One DynamoDB table stores orders. The other supports idempotency through Powertools. Cognito issues user tokens, AppConfig supplies runtime feature flags, and AWS CDK defines the deployed stack. [AWS Lambda Handler Cookbook](https://github.com/ran-isenberg/aws-lambda-handler-cookbook)
 

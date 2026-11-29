@@ -15,7 +15,7 @@ pre: " <b> 3.2. </b> "
 
 Kiến trúc này kết hợp một orchestrator, các agent chuyên trách và Code Interpreter với công cụ truy xuất tài liệu đi qua AgentCore Gateway. Cedar quyết định ai được gọi công cụ. Bộ lọc metadata giới hạn tài liệu có thể được trả về theo tenant và quyền của người dùng.
 
-![Ảnh bìa kiến trúc Multi-Agent, Multi-Tenant RAG, AgentCore và Cedar](/images/3-BlogsPosted/3.2-Blog2/multi-agent-rag-cover.png)
+{{< site-image src="images/3-BlogsPosted/3.2-Blog2/multi-agent-rag-cover.png" alt="Ảnh bìa kiến trúc Multi-Agent, Multi-Tenant RAG, AgentCore và Cedar" >}}
 
 ## 1. Bài toán của RAG đa tenant
 
@@ -25,7 +25,7 @@ Trong một ứng dụng RAG, hệ thống tìm các đoạn tài liệu liên q
 
 ## 2. Orchestrator điều phối toàn bộ yêu cầu
 
-![Sơ đồ Next.js chuyển yêu cầu đến orchestrator, sau đó truy xuất tài liệu và phân công cho các agent chuyên trách](/images/3-BlogsPosted/3.2-Blog2/multi-agent-orchestration.png)
+{{< site-image src="images/3-BlogsPosted/3.2-Blog2/multi-agent-orchestration.png" alt="Sơ đồ Next.js chuyển yêu cầu đến orchestrator, sau đó truy xuất tài liệu và phân công cho các agent chuyên trách" >}}
 
 | Thành phần | Trách nhiệm |
 | --- | --- |
@@ -48,7 +48,7 @@ Interpreter agent xác định phép tính hoặc cách biến đổi cần th�
 
 ## 3. Gateway kiểm soát quyền gọi, tool kiểm soát phạm vi truy xuất
 
-![Sơ đồ AgentCore Gateway dùng Cedar để quyết định gọi knowledge-base tool hay từ chối yêu cầu](/images/3-BlogsPosted/3.2-Blog2/knowledge-base-tool-boundary.png)
+{{< site-image src="images/3-BlogsPosted/3.2-Blog2/knowledge-base-tool-boundary.png" alt="Sơ đồ AgentCore Gateway dùng Cedar để quyết định gọi knowledge-base tool hay từ chối yêu cầu" >}}
 
 **Luồng truy xuất** Orchestrator → AgentCore Gateway → Cedar → knowledge-base tool → Bedrock Knowledge Bases.
 
@@ -61,7 +61,7 @@ Quyền gọi tool mở đường đến bước kiểm tra tài liệu. Tool v�
 
 ## 4. Danh tính đi cùng yêu cầu
 
-![Sơ đồ Cognito, Next.js, IAM, JWT và phạm vi tin cậy được dùng để tạo bộ lọc](/images/3-BlogsPosted/3.2-Blog2/identity-across-agents.png)
+{{< site-image src="images/3-BlogsPosted/3.2-Blog2/identity-across-agents.png" alt="Sơ đồ Cognito, Next.js, IAM, JWT và phạm vi tin cậy được dùng để tạo bộ lọc" >}}
 
 1. **Cognito xác thực người dùng.** Next.js backend xác minh token dùng cho phiên, gồm chữ ký, issuer, thời hạn và các ràng buộc về loại token và ứng dụng theo cấu hình. Backend tra tenant, user ID và nhóm từ nguồn đáng tin cậy.
 2. **Danh tính dịch vụ gọi runtime.** IAM có thể cấp quyền cho backend gọi runtime và cho các thành phần thực hiện thao tác AWS theo nhiệm vụ. Quyền của runtime và quyền đọc tài liệu của người dùng được kiểm tra ở các bước riêng.
@@ -93,7 +93,7 @@ when {
 
 ## 6. Lọc metadata trước khi tài liệu vào ngữ cảnh
 
-![Sơ đồ tool nhận truy vấn và phạm vi quyền, tạo bộ lọc tenant rồi gọi Bedrock Knowledge Base](/images/3-BlogsPosted/3.2-Blog2/tenant-scoped-retrieval.png)
+{{< site-image src="images/3-BlogsPosted/3.2-Blog2/tenant-scoped-retrieval.png" alt="Sơ đồ tool nhận truy vấn và phạm vi quyền, tạo bộ lọc tenant rồi gọi Bedrock Knowledge Base" >}}
 
 Ở bước đưa tài liệu vào kho, ứng dụng gắn `tenantId` và `ownerId` từ danh tính đã xác minh. `allowedGroups` chứa các nhóm được phép đọc trong tenant đó. `visibility` có thể thể hiện mức chia sẻ đã được chính sách của ứng dụng cho phép. Metadata này phải được đồng bộ với quyền tài liệu khi quyền thay đổi.
 
