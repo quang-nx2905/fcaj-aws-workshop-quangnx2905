@@ -1,44 +1,43 @@
 ---
 title: "Events Participated"
-date: 2024-01-01
+date: 2026-11-21
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** for your report, including this warning.
-{{% /notice %}}
+# Events Participated During the Internship
 
-> In this section, you should list and describe in detail the events you have participated in during your internship or work experience.  
-> 
-> Each event should be presented in the format Event 1, Event 2, Event 3…, along with the following details:
-> * Event name
-> * Date and time
-> * Location (if applicable)
-> * Your role in the event (attendee, event support, speaker, etc.)
-> * A brief description of the event’s content and main activities
-> * Outcomes or value gained (lessons learned, new skills, contribution to the team/project)
-> * This listing helps demonstrate your actual participation as well as the soft skills and experience you have gained from each event.
+During my internship, I took part in two events related to cloud computing, generative AI, software development, and career development. These activities helped me connect the AWS knowledge from the internship with real presentations, technical discussions, and practical AI examples.
 
-During my internship, I participated in two events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
+### [Event 1 — AWS Cloud and AI Day Hanoi 2026](4.1-Event1/)
 
-### [Event 1](4.1-Event1/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+- **Date:** Tuesday, September 29, 2026
+- **Main venue:** JW Marriott Hotel Hanoi, Hanoi
+- **How I participated:** Followed the Hanoi livestream at the FCAJ HCMC Watch Party in Ho Chi Minh City
+- **Role:** Watch party attendee
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+The event covered agentic AI, data and analytics, cloud migration, application modernization, security, and cost management. It helped me understand how AWS services are applied in larger technical and business scenarios. The sessions on AI agents, S3 storage, Amazon EKS, and Amazon Bedrock were especially relevant to the Tindy project.
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+### [Event 2 — Buildrathon Kickoff](4.2-Event2/)
 
-&emsp;**Role:** Attendee  
+- **Theme:** Code the Future with CMC Global
+- **Date:** Saturday, September 26, 2026
+- **Location:** 26th floor, Bitexco Financial Tower, Ho Chi Minh City
+- **Organizers:** AWS First Cloud AI Journey (FCAJ) and CMC Global
+- **Role:** Attendee
 
----
+The kickoff introduced the Buildrathon challenge, its objectives, judging criteria, and a short AI agent exercise. It also included career discussions and an overview of AWS Cloud, generative AI, and services used to build AI agents. The event gave me a clearer way to define an AI feature through its input, output, and acceptance criteria.
 
-### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+### [Event 3 — AWS Student Community Day Vietnam 2026](4.3-Event3/)
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+- **Date:** 21-11-2026
+- **Location:** 26th floor, Bitexco Financial Tower, Ho Chi Minh City
+- **Organizers:** AWS Student Builder Group alliance at HUFLIT, HCMUTE, PTIT, and SGU
+- **Role:** Attendee
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+AWS Student Community Day Vietnam 2026 was a community event for students interested in AWS Cloud and generative AI. It provided opportunities to learn from speakers with practical experience, connect with other learners and technology practitioners, and join interactive Q&A and minigame activities.
 
-&emsp;**Role:** Attendee  
+### Overall value
+
+These three events improved my understanding of how cloud and AI technologies are discussed and used in practice. They also strengthened my ability to follow technical sessions, identify ideas that can support Tindy, build community connections, and explain technical decisions in a clear way.

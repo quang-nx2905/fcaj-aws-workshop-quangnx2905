@@ -1,46 +1,43 @@
 ---
-title: "Các events đã tham gia"
-date: 2024-01-01
+title: "Các sự kiện đã tham gia"
+date: 2026-11-21
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Các sự kiện đã tham gia trong kỳ thực tập
 
-> Trong phần này, các bạn cần liệt kê và mô tả chi tiết các sự kiện (event) mà mình đã tham gia trong suốt quá trình thực tập hoặc làm việc. 
-> 
-> Mỗi sự kiện nên được trình bày theo định dạng Event 1, Event 2, Event 3…, kèm theo các thông tin:
-> * Tên sự kiện
-> * Thời gian tổ chức
-> * Địa điểm (nếu có)
-> * Vai trò của bạn trong sự kiện (người tham dự, hỗ trợ tổ chức, diễn giả, v.v.)
-> * Mô tả ngắn gọn nội dung và hoạt động chính trong sự kiện
-> * Kết quả hoặc giá trị đạt được (bài học, kỹ năng mới, đóng góp cho nhóm/dự án)
-> * Việc liệt kê này giúp thể hiện rõ sự tham gia thực tế của bạn, cũng như các kỹ năng mềm và kinh nghiệm bạn đã tích lũy qua từng sự kiện.
+Trong thời gian thực tập, em đã tham gia hai sự kiện liên quan đến cloud computing, Generative AI, phát triển phần mềm và định hướng nghề nghiệp. Những hoạt động này giúp em liên hệ kiến thức AWS đã học với các bài chia sẻ thực tế, thảo luận kỹ thuật và ví dụ ứng dụng AI.
 
+### [Event 1 — AWS Cloud and AI Day Hanoi 2026](4.1-Event1/)
 
-Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là một trải nghiệm đáng nhớ với những kiến thức mới, hay và bổ ích, cùng với đó là nhứng món quà và những khoảnh khắc rất tuyệt vời.
+- **Thời gian:** Thứ Ba, 29/09/2026
+- **Địa điểm chính:** JW Marriott Hotel Hanoi, Hà Nội
+- **Cách thức tham gia:** Theo dõi livestream từ Hà Nội tại HCMC Watch Party của FCAJ ở TP.HCM
+- **Vai trò:** Người tham dự Watch Party
 
-### [Event 1](4.1-Event1/)
-&emsp;**Tên sự kiện:** GenAI-powered App-DB Modernization workshop
+Sự kiện đề cập đến agentic AI, dữ liệu và phân tích, di chuyển hệ thống lên cloud, hiện đại hóa ứng dụng, bảo mật và quản lý chi phí. Qua các phiên chia sẻ, em hiểu rõ hơn cách AWS services được sử dụng trong những bài toán kỹ thuật và kinh doanh có quy mô lớn. Các nội dung về AI agent, S3 storage, Amazon EKS và Amazon Bedrock đặc biệt gần với dự án Tindy.
 
-&emsp;**Thời gian:** 09:00 ngày 13/08/2025
+### [Event 2 — Buildrathon Kickoff](4.2-Event2/)
 
-&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+- **Chủ đề:** Code the Future with CMC Global
+- **Thời gian:** Thứ Bảy, 26/09/2026
+- **Địa điểm:** Tầng 26, Bitexco Financial Tower, TP.HCM
+- **Đơn vị tổ chức:** AWS First Cloud AI Journey (FCAJ) và CMC Global
+- **Vai trò:** Người tham dự
 
-&emsp;**Vai trò trong sự kiện:** Người tham dự 
+Buổi kickoff giới thiệu thử thách Buildrathon, mục tiêu, tiêu chí đánh giá và một bài thực hành ngắn về AI agent. Chương trình cũng có phần định hướng nghề nghiệp và giới thiệu về AWS Cloud, Generative AI cùng các dịch vụ hỗ trợ xây dựng AI agent. Sự kiện giúp em có cách rõ ràng hơn để xác định đầu vào, đầu ra và tiêu chí kiểm tra cho một tính năng AI.
 
+### [Event 3 — AWS Student Community Day Vietnam 2026](4.3-Event3/)
 
+- **Thời gian:** 21-11-2026
+- **Địa điểm:** Tầng 26, Bitexco Financial Tower, TP.HCM
+- **Đơn vị tổ chức:** Liên minh AWS Student Builder Groups tại HUFLIT, HCMUTE, PTIT và SGU
+- **Vai trò:** Người tham dự
 
-### [Event 2](4.2-Event2/)
-&emsp;**Tên sự kiện:** GenAI-powered App-DB Modernization workshop
+AWS Student Community Day Vietnam 2026 là sự kiện cộng đồng dành cho sinh viên quan tâm đến AWS Cloud và Generative AI. Chương trình tạo cơ hội tiếp cận kiến thức thực tế từ các diễn giả, kết nối với những người học và làm công nghệ khác, đồng thời tham gia các hoạt động giao lưu, hỏi đáp và minigame.
 
-&emsp;**Thời gian:** 09:00 ngày 13/08/2025
+### Giá trị đạt được
 
-&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
-
-&emsp;**Vai trò trong sự kiện:** Người tham dự 
-
+Ba sự kiện giúp em hiểu rõ hơn cách cloud và AI được trình bày, triển khai trong thực tế. Đồng thời, em cải thiện khả năng theo dõi các phiên kỹ thuật, chọn lọc ý tưởng có thể áp dụng cho Tindy, mở rộng kết nối cộng đồng và giải thích các quyết định kỹ thuật một cách dễ hiểu.
