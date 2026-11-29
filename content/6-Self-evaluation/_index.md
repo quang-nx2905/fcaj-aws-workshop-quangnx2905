@@ -1,6 +1,6 @@
 ---
 title: "Self-Assessment"
-date: 2024-01-01
+date: 2026-12-14
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
@@ -10,10 +10,10 @@ pre: " <b> 6. </b> "
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
 {{% /notice %}}
 
-During my internship at **[Company/Organization Name]** from **[start date]** to **[end date]**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **[briefly describe the main project or task]**, through which I improved my skills in **[list skills: programming, analysis, reporting, communication, etc.]**.  
+During my internship at **Amazon Web Services Vietnam** in the **Workforce Bootcamp - First Cloud AI Journey** program from **September 14, 2026** to **December 14, 2026**, I had the opportunity to apply my academic knowledge in a real-world working environment.  
+I participated in the development and documentation of **Tindy**, a web application that connects users with suitable career and recruitment opportunities. Through this project, I improved my skills in React, TypeScript, API integration, databases, AWS Cloud services, cloud architecture, testing, technical documentation, reporting, and teamwork.  
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+In terms of work ethic, I tried to complete assigned tasks carefully, follow the program's working process, and communicate with mentors and teammates when I needed clarification. I also learned to investigate problems independently, document my progress, and use feedback to improve the quality of my work.
 
 To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
 
@@ -34,6 +34,7 @@ To objectively reflect on my internship period, I would like to evaluate myself 
 
 ### Needs Improvement
 
-* Strengthen discipline and strictly comply with the rules and regulations of the company or any organization  
-* Improve problem-solving thinking  
-* Enhance communication skills in both daily interactions and professional contexts, including handling situations effectively
+* Improve time management and maintain a more consistent working routine, especially when several documentation and technical tasks need to be completed at the same time.
+* Strengthen problem-solving by breaking complex issues into smaller, testable steps and validating assumptions earlier.
+* Continue improving technical communication, especially presenting progress, explaining trade-offs, and asking focused questions in meetings.
+* Build deeper hands-on experience with AWS architecture, deployment automation, observability, and production-oriented security practices.

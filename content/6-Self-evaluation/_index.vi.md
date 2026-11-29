@@ -1,6 +1,6 @@
 ---
 title: "Tự đánh giá"
-date: 2024-01-01
+date: 2026-12-14
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
@@ -10,10 +10,10 @@ pre: " <b> 6. </b> "
 ⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
 {{% /notice %}}
 
-Trong suốt thời gian thực tập tại **[Tên công ty/tổ chức]** từ **[ngày bắt đầu]** đến **[ngày kết thúc]**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.  
-Tôi đã tham gia **[mô tả ngắn gọn dự án hoặc công việc chính]**, qua đó cải thiện kỹ năng **[liệt kê kỹ năng: lập trình, phân tích, viết báo cáo, giao tiếp…]**.  
+Trong thời gian thực tập tại **Công ty TNHH Amazon Web Services Việt Nam** thuộc chương trình **Workforce Bootcamp - First Cloud AI Journey** từ ngày **14/09/2026** đến ngày **14/12/2026**, em có cơ hội áp dụng kiến thức đã học vào môi trường làm việc thực tế.  
+Em tham gia phát triển và hoàn thiện tài liệu cho **Tindy**, một ứng dụng web kết nối người dùng với các cơ hội nghề nghiệp và tuyển dụng phù hợp. Thông qua dự án, em cải thiện các kỹ năng về React, TypeScript, tích hợp API, cơ sở dữ liệu, AWS Cloud, kiến trúc cloud, kiểm thử, viết tài liệu kỹ thuật, báo cáo và làm việc nhóm.  
 
-Về tác phong, tôi luôn cố gắng hoàn thành tốt nhiệm vụ, tuân thủ nội quy, và tích cực trao đổi với đồng nghiệp để nâng cao hiệu quả công việc.
+Về tác phong, em luôn cố gắng hoàn thành nhiệm vụ một cách cẩn thận, tuân thủ quy trình làm việc của chương trình và trao đổi với mentor, đồng đội khi cần làm rõ vấn đề. Em cũng học được cách tự tìm hiểu nguyên nhân, ghi chép tiến độ và tiếp nhận feedback để cải thiện chất lượng công việc.
 
 Để phản ánh một cách khách quan quá trình thực tập, tôi xin tự đánh giá bản thân dựa trên các tiêu chí dưới đây:
 
@@ -35,6 +35,7 @@ Về tác phong, tôi luôn cố gắng hoàn thành tốt nhiệm vụ, tuân t
 
 ### Cần cải thiện
 
-* Nâng cao tính kỹ luật, chấp hành nghiêm chỉnh nội quy của công ty hoặc bất kỳ trong một tổ chức nào
-* Cải thiện trong cách tư duy giải quyết vấn đề
-* Học cách giao tiếp tốt hơn trong giao tiếp hằng ngày và trong công việc, xử lý tình huống
+* Cải thiện khả năng quản lý thời gian và duy trì thói quen làm việc ổn định hơn, đặc biệt khi phải hoàn thành nhiều công việc kỹ thuật và tài liệu cùng lúc.
+* Rèn luyện tư duy giải quyết vấn đề bằng cách chia các vấn đề phức tạp thành những bước nhỏ, có thể kiểm thử và kiểm chứng giả định sớm hơn.
+* Tiếp tục cải thiện giao tiếp kỹ thuật, đặc biệt là trình bày tiến độ, giải thích các quyết định và đặt câu hỏi tập trung trong các buổi trao đổi.
+* Tích lũy thêm kinh nghiệm thực hành về kiến trúc AWS, tự động hóa triển khai, khả năng quan sát hệ thống và bảo mật theo hướng production.
