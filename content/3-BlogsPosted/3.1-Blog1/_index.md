@@ -13,7 +13,7 @@ pre: " <b> 3.1. </b> "
 - **Published** Nov 17, 2026
 - **Last modified** Nov 17, 2026
 
-![Cover image for the Kiro Workflows article on moving from an issue to staging](/images/3-BlogsPosted/3.1-Blog1/kiro-workflows-cover.png)
+{{< site-image src="images/3-BlogsPosted/3.1-Blog1/kiro-workflows-cover.png" alt="Cover image for the Kiro Workflows article on moving from an issue to staging" >}}
 
 ## 1. The Task and the Result
 
@@ -54,7 +54,7 @@ steps:
 
 Each step runs in its own session. The `plan` step needs the issue brief from `intake`. Reviewers need the diff and the criteria they should check. The `verify` step needs review results and test commands. Explicit artifact names and locations make those handoffs inspectable.
 
-![Nine-step issue-to-deploy workflow with the build and review loop, CI check, and staging approval](/images/3-BlogsPosted/3.1-Blog1/issue-to-deploy-flow.png)
+{{< site-image src="images/3-BlogsPosted/3.1-Blog1/issue-to-deploy-flow.png" alt="Nine-step issue-to-deploy workflow with the build and review loop, CI check, and staging approval" >}}
 
 ### The Nine Steps from Issue to Staging
 
@@ -97,7 +97,7 @@ The gate file belongs to the active run. If a previous issue left an approval in
 
 ## 4. What the Sandbox Run Showed
 
-![Kiro Workflows panel during issue-to-deploy, with the two reviews running in parallel](/images/3-BlogsPosted/3.1-Blog1/kiro-workflow-run.png)
+{{< site-image src="images/3-BlogsPosted/3.1-Blog1/kiro-workflow-run.png" alt="Kiro Workflows panel during issue-to-deploy, with the two reviews running in parallel" >}}
 
 *The screenshot shows `intake`, `plan`, and `build` complete. Both reviews are in progress in the first loop, with `verify`, `ship`, and `deploy` queued behind them.*
 
