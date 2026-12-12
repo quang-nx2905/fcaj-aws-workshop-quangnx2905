@@ -24,17 +24,12 @@ pre: "<b>1.1. </b>"
 | 2 | - Get an introduction to the FCAJ internship program.<br>- Review the program regulations and guidelines for interns.<br>- Familiarize myself with navigating and using the FCAJ Portal. | 14/09/2026 | 14/09/2026 | [FCAJ Regulations](https://hcm-rules.awsfcaj.com/project/)<br>[FCAJ Portal](https://hcm-portal.awsfcaj.com/) |
 | 3 | - Study what AWS is and the practical benefits of cloud computing.<br>- Survey the core AWS service categories:<br>&emsp;+ Compute.<br>&emsp;+ Storage.<br>&emsp;+ Networking.<br>&emsp;+ Database.<br>- Read introductory lessons on AWS Cloud Journey. | 15/09/2026 | 15/09/2026 | [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/)<br>[Explore AWS Services](https://cloudjourney.awsfcaj.com/1-explore/) |
 | 4 | - Learn the AWS account registration workflow.<br>- Navigate and explore the AWS Management Console layout.<br>- Study AWS Regions, Availability Zones, and Data Centers.<br>- Learn how to strengthen AWS account security with Multi-Factor Authentication (MFA). | 16/09/2026 | 16/09/2026 | [AWS Account Workshop](https://000001.awsfcaj.com/)<br>[AWS Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/) |
+| 4 | - Study AWS CloudShell: Open CloudShell and run basic AWS CLI commands to list regions and inspect available services. | 16/09/2026 | 16/09/2026 | AWS CloudShell |
 | 5 | - Watch onboarding and tutorial videos from AWS Study Group.<br>- Consolidate foundational AWS concepts.<br>- Study AWS Credits and track cloud spending using AWS Budgets. | 17/09/2026 | 17/09/2026 | [AWS Study Group YouTube](https://www.youtube.com/watch?v=Gz56QzLQ_Yo&list=PLahN4TLWtox3TSYFbN1DNX7NZgTVXNj3x)<br>[AWS Budgets Workshop](https://000007.awsfcaj.com/) |
+| 5 | - Study AWS Pricing Calculator: Estimate the monthly cost of a simple EC2, S3, and RDS environment and compare the main cost items. | 17/09/2026 | 17/09/2026 | AWS Pricing Calculator |
 | 6 | - Get familiar with GitHub and creating repositories.<br>- Examine the FCAJ internship report template structure:<br>&emsp;+ Repository.<br>&emsp;+ Folder Structure.<br>&emsp;+ Worklog.<br>- Practice writing and formatting technical documentation in Markdown.<br>- Document and summarize the topics studied throughout the week. | 18/09/2026 | 18/09/2026 | [FCAJ Workshop Template](https://github.com/thienluhoan/fcj-workshop-template/tree/main)<br>[GitHub Markdown Guide](https://docs.github.com/en/get-started/writing-on-github) |
 
 ---
-
-### Additional AWS Services
-
-| Day | Service | Activity |
-|---|---|---|
-| 4 (16/09/2026) | AWS CloudShell | Open CloudShell and run basic AWS CLI commands to list regions and inspect available services. |
-| 5 (17/09/2026) | AWS Pricing Calculator | Estimate the monthly cost of a simple EC2, S3, and RDS environment and compare the main cost items. |
 
 ### Learning Outcomes
 

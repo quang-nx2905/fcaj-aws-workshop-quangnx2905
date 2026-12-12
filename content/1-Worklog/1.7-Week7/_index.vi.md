@@ -22,19 +22,14 @@ pre: "<b>1.7. </b>"
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 |---|---|---|---|---|
 | 2 | - Nghiên cứu tổng quan về AWS Backup và mục đích sử dụng.<br>- Tìm hiểu các khái niệm Backup Vault, Backup Plan và Recovery Point.<br>- Khảo sát danh sách tài nguyên hỗ trợ sao lưu như EC2, EBS và RDS. | 26/10/2026 | 26/10/2026 | [AWS Backup Workshop](https://000013.awsfcaj.com/)<br>[AWS Backup Documentation](https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html) |
+| 2 | - Học AWS Key Management Service (KMS): Tìm hiểu KMS key dùng để mã hóa dữ liệu backup và rà soát quyền cơ bản cần có để sử dụng key. | 26/10/2026 | 26/10/2026 | AWS Key Management Service (KMS) |
 | 3 | - Theo dõi hướng dẫn thao tác trên AWS Backup:<br>&emsp; + Khởi tạo Backup Vault.<br>&emsp; + Thiết lập Backup Plan.<br>&emsp; + Chỉ định tài nguyên cần sao lưu.<br>&emsp; + Lên lịch sao lưu định kỳ.<br>- Học cách theo dõi tiến trình và trạng thái sao lưu. | 27/10/2026 | 27/10/2026 | [AWS Backup Workshop](https://000013.awsfcaj.com/) |
 | 4 | - Tìm hiểu quy trình phục hồi dữ liệu từ các bản sao lưu.<br>- Làm quen với Recovery Point và Restore Job.<br>- Nắm cách kiểm tra tính toàn vẹn bản sao lưu và thiết lập thời gian lưu giữ. | 28/10/2026 | 28/10/2026 | [AWS Backup Documentation](https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html)<br>[AWS Backup Workshop](https://000013.awsfcaj.com/) |
 | 5 | - Khám phá AWS WAF và mục tiêu bảo mật ứng dụng.<br>- Nghiên cứu Web ACL cùng các quy tắc lọc truy cập cho ứng dụng web.<br>- Hiểu cách AWS WAF kiểm tra lưu lượng HTTP và HTTPS gửi đến. | 29/10/2026 | 29/10/2026 | [AWS WAF Workshop](https://000026.awsfcaj.com/)<br>[AWS WAF Documentation](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html) |
 | 6 | - Tham khảo hướng dẫn cấu hình Web ACL và áp dụng các quy tắc bảo mật.<br>- Phân biệt các hành động xử lý của AWS WAF:<br>&emsp; + Allow.<br>&emsp; + Block.<br>&emsp; + Count.<br>- Tìm hiểu cách giám sát các yêu cầu bị chặn.<br>- Tổng hợp và ghi chú kiến thức trọng tâm trong tuần. | 30/10/2026 | 30/10/2026 | [AWS WAF Workshop](https://000026.awsfcaj.com/)<br>[AWS WAF Documentation](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html) |
+| 6 | - Học Amazon GuardDuty: Bật detector cơ bản của GuardDuty và tìm hiểu ý nghĩa của security finding mà không đi vào điều tra nâng cao. | 30/10/2026 | 30/10/2026 | Amazon GuardDuty |
 
 ---
-
-### Dịch vụ AWS bổ sung
-
-| Ngày | Dịch vụ | Hoạt động |
-|---|---|---|
-| 2 (26/10/2026) | AWS Key Management Service (KMS) | Tìm hiểu KMS key dùng để mã hóa dữ liệu backup và rà soát quyền cơ bản cần có để sử dụng key. |
-| 6 (30/10/2026) | Amazon GuardDuty | Bật detector cơ bản của GuardDuty và tìm hiểu ý nghĩa của security finding mà không đi vào điều tra nâng cao. |
 
 ### Kết quả đạt được
 

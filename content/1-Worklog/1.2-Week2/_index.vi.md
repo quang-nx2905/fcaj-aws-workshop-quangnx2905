@@ -23,18 +23,13 @@ pre: "<b>1.2. </b>"
 |---|---|---|---|---|
 | 2 | - Nghiên cứu tổng quan về AWS IAM và mục đích sử dụng.<br>- Tìm hiểu cấu trúc của IAM Users và IAM Groups.<br>- Phân biệt sự khác nhau giữa tài khoản Root User và IAM User. | 21/09/2026 | 21/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/)<br>[IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html) |
 | 3 | - Tìm hiểu cơ chế phân quyền thông qua IAM Policies.<br>- Khảo sát các bộ quyền mẫu như ReadOnlyAccess và AdministratorAccess.<br>- Học cách kiểm tra và đánh giá phạm vi quyền của người dùng. | 22/09/2026 | 22/09/2026 | [IAM Policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html)<br>[AWS IAM Workshop](https://000002.awsfcaj.com/) |
+| 3 | - Học IAM Access Analyzer: Rà soát một policy và dùng Access Analyzer để phát hiện quyền hoặc quyền truy cập rộng hơn dự kiến. | 22/09/2026 | 22/09/2026 | IAM Access Analyzer |
 | 4 | - Thực hành theo bài hướng dẫn trên AWS IAM:<br>&emsp; + Khởi tạo IAM User.<br>&emsp; + Khởi tạo IAM Group.<br>&emsp; + Gán User vào Group tương ứng.<br>&emsp; + Cấp phát quyền cho Group.<br>- Làm quen với thao tác đăng nhập hệ thống bằng tài khoản IAM. | 23/09/2026 | 23/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/)<br>[IAM Documentation](https://docs.aws.amazon.com/iam/) |
 | 5 | - Nghiên cứu khái niệm IAM Roles và tình huống sử dụng trên AWS.<br>- Theo dõi hướng dẫn tạo IAM Role và thao tác chuyển đổi vai trò (Switch Role).<br>- Giải thích lý do EC2 hay các dịch vụ AWS khác cần IAM Role để truy xuất tài nguyên. | 24/09/2026 | 24/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/)<br>[IAM Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html) |
+| 5 | - Học AWS Security Token Service (STS): Tìm hiểu IAM Role cấp thông tin xác thực tạm thời và thực hành quy trình switch role đơn giản. | 24/09/2026 | 24/09/2026 | AWS Security Token Service (STS) |
 | 6 | - Hệ thống hóa quy trình quản trị User, Group, Policy và Role.<br>- Tìm hiểu nguyên tắc cấp quyền tối thiểu (Least Privilege).<br>- Ôn lại cách thiết lập MFA để tăng cường an toàn tài khoản.<br>- Tổng hợp và ghi chép kiến thức trọng tâm trong tuần. | 25/09/2026 | 25/09/2026 | [IAM Security Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)<br>[AWS IAM Workshop](https://000002.awsfcaj.com/) |
 
 ---
-
-### Dịch vụ AWS bổ sung
-
-| Ngày | Dịch vụ | Hoạt động |
-|---|---|---|
-| 3 (22/09/2026) | IAM Access Analyzer | Rà soát một policy và dùng Access Analyzer để phát hiện quyền hoặc quyền truy cập rộng hơn dự kiến. |
-| 5 (24/09/2026) | AWS Security Token Service (STS) | Tìm hiểu IAM Role cấp thông tin xác thực tạm thời và thực hành quy trình switch role đơn giản. |
 
 ### Kết quả đạt được
 

@@ -24,17 +24,12 @@ pre: "<b>1.11. </b>"
 | 2 | - Study an overview of AWS Cost Explorer and its role in financial visibility.<br>- Learn how to inspect AWS expenses broken down by service and timeframe.<br>- Familiarize myself with cost visualization charts and usage reports. | 23/11/2026 | 23/11/2026 | [AWS Cost Visualization Workshop](https://000034.awsfcaj.com/)<br>[AWS Cost Explorer Documentation](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) |
 | 3 | - Walk through AWS Cost Explorer guides covering:<br>&emsp;+ Inspecting daily and monthly cost breakdowns.<br>&emsp;+ Filtering spending by AWS service.<br>&emsp;+ Applying Group by options to organize cost categories.<br>- Learn how to view both actual spending and forecasted costs. | 24/11/2026 | 24/11/2026 | [AWS Cost Explorer Documentation](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) |
 | 4 | - Explore cost-optimization techniques for Amazon EC2 workloads.<br>- Study how to match Instance Types to real workload demands.<br>- Learn how to identify and stop idle resources when appropriate. | 25/11/2026 | 25/11/2026 | [EC2 Resource Optimization Workshop](https://000032.awsfcaj.com/)<br>[AWS Cost Optimization](https://aws.amazon.com/aws-cost-management/cost-optimization/) |
+| 4 | - Study AWS Compute Optimizer: Review a sample recommendation for an EC2 instance and understand how utilization affects right-sizing. | 25/11/2026 | 25/11/2026 | AWS Compute Optimizer |
 | 5 | - Study best practices for managing cloud costs on AWS.<br>- Revisit AWS Budgets and budget alert configurations.<br>- Explore how tracking resource utilization helps minimize avoidable expenses. | 26/11/2026 | 26/11/2026 | [AWS Cost and Usage Management](https://000064.awsfcaj.com/)<br>[AWS Budgets Workshop](https://000007.awsfcaj.com/) |
+| 5 | - Study AWS Cost Anomaly Detection: Create a simple monitor and learn how an unexpected increase in spending can generate an alert. | 26/11/2026 | 26/11/2026 | AWS Cost Anomaly Detection |
 | 6 | - Review core AWS services covered throughout the internship:<br>&emsp;+ IAM and EC2.<br>&emsp;+ VPC, S3, and RDS.<br>&emsp;+ CloudWatch and AWS Budgets.<br>&emsp;+ AWS Backup and AWS WAF.<br>- Summarize notes and flag areas needing additional review. | 27/11/2026 | 27/11/2026 | [FCAJ Cloud Journey](https://cloudjourney.awsfcaj.com/)<br>[Explore AWS Services](https://cloudjourney.awsfcaj.com/1-explore/) |
 
 ---
-
-### Additional AWS Services
-
-| Day | Service | Activity |
-|---|---|---|
-| 4 (25/11/2026) | AWS Compute Optimizer | Review a sample recommendation for an EC2 instance and understand how utilization affects right-sizing. |
-| 5 (26/11/2026) | AWS Cost Anomaly Detection | Create a simple monitor and learn how an unexpected increase in spending can generate an alert. |
 
 ### Learning Outcomes
 

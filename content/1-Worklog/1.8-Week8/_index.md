@@ -25,16 +25,11 @@ pre: "<b>1.8. </b>"
 | 3 | - Walk through AWS Lambda tutorials covering:<br>&emsp;+ Creating a Lambda Function.<br>&emsp;+ Selecting a runtime programming language.<br>&emsp;+ Reviewing guided hands-on examples.<br>&emsp;+ Testing functions and inspecting execution outputs.<br>- Learn how to inspect Lambda execution logs in Amazon CloudWatch. | 03/11/2026 | 03/11/2026 | [AWS Lambda Workshop](https://000022.awsfcaj.com/)<br>[AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) |
 | 4 | - Explore Docker and the core principles of container technology.<br>- Distinguish between Docker Images and Docker Containers.<br>- Contrast Containers with traditional Virtual Machines.<br>- Practice fundamental Docker CLI commands using official guides. | 04/11/2026 | 04/11/2026 | [Docker Workshop](https://000015.awsfcaj.com/)<br>[Docker Documentation](https://docs.docker.com/get-started/) |
 | 5 | - Study Amazon ECS and container orchestration on AWS.<br>- Familiarize myself with essential ECS components:<br>&emsp;+ Cluster.<br>&emsp;+ Task Definition.<br>&emsp;+ Service.<br>- Learn how AWS Fargate runs containers without provisioning EC2 servers. | 05/11/2026 | 05/11/2026 | [Amazon ECS Workshop](https://000016.awsfcaj.com/)<br>[Amazon ECS Documentation](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html) |
+| 5 | - Study Amazon Elastic Container Registry (ECR): Create a repository, push a sample Docker image, and connect the image URI to an ECS task definition. | 05/11/2026 | 05/11/2026 | Amazon Elastic Container Registry (ECR) |
 | 6 | - Follow tutorials on deploying applications with Amazon ECS.<br>- Understand how Container Images pair with Task Definitions.<br>- Compare Amazon EC2, AWS Lambda, and Amazon ECS to clarify when to choose each compute option. | 06/11/2026 | 06/11/2026 | [Amazon ECS Workshop](https://000016.awsfcaj.com/)<br>[AWS Compute Services](https://aws.amazon.com/products/compute/) |
+| 6 | - Study Amazon API Gateway: Create a simple HTTP API endpoint and understand how it can invoke a Lambda function. | 06/11/2026 | 06/11/2026 | Amazon API Gateway |
 
 ---
-
-### Additional AWS Services
-
-| Day | Service | Activity |
-|---|---|---|
-| 5 (05/11/2026) | Amazon Elastic Container Registry (ECR) | Create a repository, push a sample Docker image, and connect the image URI to an ECS task definition. |
-| 6 (06/11/2026) | Amazon API Gateway | Create a simple HTTP API endpoint and understand how it can invoke a Lambda function. |
 
 ### Learning Outcomes
 

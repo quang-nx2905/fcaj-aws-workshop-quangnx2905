@@ -23,18 +23,13 @@ pre: "<b>1.5. </b>"
 |---|---|---|---|---|
 | 2 | - Nghiên cứu tổng quan về Amazon S3 và mục đích ứng dụng.<br>- Tìm hiểu cấu trúc S3 Bucket, Object và cơ chế lưu trữ tệp.<br>- Khảo sát các gói S3 Storage Class thông dụng. | 12/10/2026 | 12/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/)<br>[Amazon S3 Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) |
 | 3 | - Thực hành theo hướng dẫn thao tác trên Amazon S3:<br>&emsp; + Khởi tạo S3 Bucket.<br>&emsp; + Tải lên (Upload) và tải xuống (Download) tệp.<br>&emsp; + Quản lý các Object bên trong Bucket.<br>- Tìm hiểu cơ chế phân quyền truy cập và bảo vệ dữ liệu trên S3. | 13/10/2026 | 13/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/)<br>[Amazon S3 Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) |
+| 3 | - Học Amazon CloudFront: Đặt CloudFront trước S3 và so sánh việc phân phối qua cache với truy cập trực tiếp. | 13/10/2026 | 13/10/2026 | Amazon CloudFront |
 | 4 | - Nghiên cứu tổng quan về Amazon RDS và vai trò của dịch vụ.<br>- Làm quen với các hệ quản trị cơ sở dữ liệu phổ biến như MySQL và PostgreSQL.<br>- Tìm hiểu DB Instance và cách lựa chọn cấu hình cơ sở dữ liệu phù hợp. | 14/10/2026 | 14/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/)<br>[Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) |
 | 5 | - Theo dõi hướng dẫn khởi tạo cơ sở dữ liệu trên Amazon RDS.<br>- Tìm hiểu quy trình kết nối RDS với máy chủ EC2.<br>- Nghiên cứu cách dùng Security Group để kiểm soát quyền truy cập vào cơ sở dữ liệu. | 15/10/2026 | 15/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/)<br>[Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) |
 | 6 | - Học phương pháp sao lưu và phục hồi dữ liệu trên RDS.<br>- Phân biệt tính năng Automated Backup và DB Snapshot.<br>- Đối chiếu đặc điểm lưu trữ giữa Amazon S3 và Amazon RDS.<br>- Ghi chú và tổng kết kiến thức đã tiếp thu trong tuần. | 16/10/2026 | 16/10/2026 | [Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html)<br>[AWS Cloud Journey](https://cloudjourney.awsfcaj.com/1-explore/) |
+| 6 | - Học Amazon DynamoDB: Tạo một bảng đơn giản, thêm vài item và so sánh lưu trữ key-value với mô hình quan hệ của RDS. | 16/10/2026 | 16/10/2026 | Amazon DynamoDB |
 
 ---
-
-### Dịch vụ AWS bổ sung
-
-| Ngày | Dịch vụ | Hoạt động |
-|---|---|---|
-| 3 (13/10/2026) | Amazon CloudFront | Đặt CloudFront trước S3 và so sánh việc phân phối qua cache với truy cập trực tiếp. |
-| 6 (16/10/2026) | Amazon DynamoDB | Tạo một bảng đơn giản, thêm vài item và so sánh lưu trữ key-value với mô hình quan hệ của RDS. |
 
 ### Kết quả đạt được
 

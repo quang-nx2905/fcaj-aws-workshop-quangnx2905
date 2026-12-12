@@ -24,17 +24,12 @@ pre: "<b>1.6. </b>"
 | 2 | - Nghiên cứu tổng quan về Amazon CloudWatch và mục đích sử dụng.<br>- Tìm hiểu cơ chế thu thập chỉ số qua CloudWatch Metrics.<br>- Khảo sát các thông số của EC2 như CPU Utilization và Network Traffic. | 19/10/2026 | 19/10/2026 | [Amazon CloudWatch Workshop](https://000008.awsfcaj.com/)<br>[CloudWatch Documentation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html) |
 | 3 | - Tìm hiểu CloudWatch Logs để tra cứu nhật ký hoạt động của ứng dụng.<br>- Làm quen với CloudWatch Dashboards nhằm trực quan hóa các chỉ số bằng biểu đồ.<br>- Tham khảo bài hướng dẫn giám sát tài nguyên EC2 thông qua CloudWatch. | 20/10/2026 | 20/10/2026 | [Amazon CloudWatch Workshop](https://000008.awsfcaj.com/)<br>[CloudWatch Documentation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html) |
 | 4 | - Nghiên cứu cơ chế hoạt động và cách cấu hình CloudWatch Alarms.<br>- Theo dõi hướng dẫn thiết lập cảnh báo khi mức sử dụng CPU vượt ngưỡng cho phép.<br>- Tìm hiểu cách CloudWatch phát thông báo tự động khi cảnh báo được kích hoạt. | 21/10/2026 | 21/10/2026 | [Amazon CloudWatch Workshop](https://000008.awsfcaj.com/)<br>[CloudWatch Alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html) |
+| 4 | - Học Amazon SNS: Tạo topic và subscription, sau đó gửi thông báo khi trạng thái CloudWatch alarm thay đổi. | 21/10/2026 | 21/10/2026 | Amazon SNS |
 | 5 | - Khám phá AWS Budgets để theo dõi chi tiêu trên nền tảng AWS.<br>- Phân biệt các loại ngân sách phổ biến như Cost Budget và Usage Budget.<br>- Tìm hiểu cách thiết lập hạn mức ngân sách và cấu hình nhận cảnh báo qua email. | 22/10/2026 | 22/10/2026 | [AWS Budgets Workshop](https://000007.awsfcaj.com/)<br>[AWS Budgets Documentation](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) |
 | 6 | - Thực hành theo quy trình khởi tạo ngân sách trên AWS Budgets:<br>&emsp; + Lựa chọn loại ngân sách phù hợp.<br>&emsp; + Khai báo mức chi phí dự kiến.<br>&emsp; + Cài đặt ngưỡng cảnh báo.<br>&emsp; + Thêm địa chỉ email nhận thông báo. | 23/10/2026 | 23/10/2026 | [AWS Budgets Workshop](https://000007.awsfcaj.com/)<br>[Creating a Budget](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-create.html) |
+| 6 | - Học AWS CloudTrail: Xem các hoạt động gần đây của account và xác định user hoặc service đã thực hiện API action. | 23/10/2026 | 23/10/2026 | AWS CloudTrail |
 
 ---
-
-### Dịch vụ AWS bổ sung
-
-| Ngày | Dịch vụ | Hoạt động |
-|---|---|---|
-| 4 (21/10/2026) | Amazon SNS | Tạo topic và subscription, sau đó gửi thông báo khi trạng thái CloudWatch alarm thay đổi. |
-| 6 (23/10/2026) | AWS CloudTrail | Xem các hoạt động gần đây của account và xác định user hoặc service đã thực hiện API action. |
 
 ### Kết quả đạt được
 

@@ -24,17 +24,12 @@ pre: "<b>1.3. </b>"
 | 2 | - Nghiên cứu khái niệm và mục đích sử dụng của Amazon EC2.<br>- Tìm hiểu các dòng EC2 Instance và tiêu chí lựa chọn cấu hình phù hợp.<br>- Làm quen với Amazon Machine Image (AMI) và Key Pair. | 28/09/2026 | 28/09/2026 | [Amazon EC2 Workshop](https://000004.awsfcaj.com/) |
 | 3 | - Nắm quy trình khởi tạo EC2 Instance trên AWS Management Console.<br>- Thực hành lựa chọn AMI, Instance Type và Key Pair.<br>- Tìm hiểu vai trò của Security Group trong việc kiểm soát truy cập mạng tới EC2. | 29/09/2026 | 29/09/2026 | [Amazon EC2 Documentation](https://docs.aws.amazon.com/ec2/)<br>[Amazon EC2 Workshop](https://000004.awsfcaj.com/) |
 | 4 | - Tham khảo hướng dẫn truy cập EC2 thông qua giao thức SSH.<br>- Phân biệt Public IP, Private IP và cách dùng Key Pair để xác thực kết nối.<br>- Ôn tập một số câu lệnh Linux cơ bản phục vụ thao tác trên EC2. | 30/09/2026 | 30/09/2026 | [Connect to EC2 using SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-to-linux-instance.html) |
+| 4 | - Học AWS Systems Manager Session Manager: Kết nối vào EC2 mà không cần mở SSH ra Internet công cộng và xem log phiên cơ bản. | 30/09/2026 | 30/09/2026 | AWS Systems Manager Session Manager |
 | 5 | - Nghiên cứu các thao tác quản lý vòng đời EC2 Instance:<br>&emsp;+ Start.<br>&emsp;+ Stop.<br>&emsp;+ Reboot.<br>&emsp;+ Terminate.<br>- Phân biệt sự khác nhau giữa trạng thái Stop và Terminate.<br>- Học cách theo dõi tình trạng hoạt động của EC2 Instance. | 01/10/2026 | 01/10/2026 | [EC2 Instance Lifecycle](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-lifecycle.html) |
+| 5 | - Học Amazon EC2 Auto Scaling: Tạo cấu hình Auto Scaling đơn giản và tìm hiểu capacity mong muốn, tối thiểu và tối đa. | 01/10/2026 | 01/10/2026 | Amazon EC2 Auto Scaling |
 | 6 | - Khám phá dịch vụ Amazon EBS dùng cho lưu trữ dữ liệu trên EC2.<br>- Theo dõi hướng dẫn tạo mới và gắn EBS Volume vào EC2 Instance.<br>- Tìm hiểu EBS Snapshot và ứng dụng trong sao lưu dữ liệu.<br>- Hệ thống lại toàn bộ kiến thức EC2 đã tiếp thu trong tuần. | 02/10/2026 | 02/10/2026 | [Amazon EBS Documentation](https://docs.aws.amazon.com/ebs/)<br>[Amazon EC2 Workshop](https://000004.awsfcaj.com/) |
 
 ---
-
-### Dịch vụ AWS bổ sung
-
-| Ngày | Dịch vụ | Hoạt động |
-|---|---|---|
-| 4 (30/09/2026) | AWS Systems Manager Session Manager | Kết nối vào EC2 mà không cần mở SSH ra Internet công cộng và xem log phiên cơ bản. |
-| 5 (01/10/2026) | Amazon EC2 Auto Scaling | Tạo cấu hình Auto Scaling đơn giản và tìm hiểu capacity mong muốn, tối thiểu và tối đa. |
 
 ### Kết quả đạt được
 

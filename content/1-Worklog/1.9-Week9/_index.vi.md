@@ -24,17 +24,12 @@ pre: "<b>1.9. </b>"
 | 2 | - Nghiên cứu tổng quan về AWS CloudFormation và mục đích sử dụng.<br>- Tìm hiểu khái niệm Infrastructure as Code (IaC).<br>- Đánh giá lợi ích của việc định nghĩa và quản lý nhiều tài nguyên AWS qua một tệp Template duy nhất. | 09/11/2026 | 09/11/2026 | [AWS CloudFormation Workshop](https://000037.awsfcaj.com/)<br>[AWS CloudFormation Documentation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
 | 3 | - Tìm hiểu mối quan hệ giữa CloudFormation Template và Stack.<br>- Làm quen với cú pháp viết Template bằng định dạng YAML hoặc JSON.<br>- Khảo sát các phân mục cơ bản trong Template:<br>&emsp; + Parameters.<br>&emsp; + Resources.<br>&emsp; + Outputs. | 10/11/2026 | 10/11/2026 | [CloudFormation Template Reference](https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/template-anatomy.html)<br>[AWS CloudFormation Workshop](https://000037.awsfcaj.com/) |
 | 4 | - Theo dõi bài hướng dẫn triển khai với AWS CloudFormation:<br>&emsp; + Chuẩn bị tệp Template.<br>&emsp; + Khởi tạo Stack.<br>&emsp; + Theo dõi trạng thái triển khai Stack.<br>&emsp; + Kiểm tra các tài nguyên đã được tạo.<br>- Hiểu cách CloudFormation diễn giải Template để cấp phát tài nguyên AWS. | 11/11/2026 | 11/11/2026 | [AWS CloudFormation Workshop](https://000037.awsfcaj.com/)<br>[CloudFormation User Guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
+| 4 | - Học AWS CodeBuild: Tạo build project đơn giản và xem cách mã nguồn được biên dịch, kiểm thử trong môi trường quản lý. | 11/11/2026 | 11/11/2026 | AWS CodeBuild |
 | 5 | - Học quy trình cập nhật CloudFormation Stack khi chỉnh sửa Template.<br>- Làm quen với Change Sets để xem trước các thay đổi trước khi áp dụng.<br>- Nắm cách theo dõi trạng thái trong quá trình cập nhật Stack. | 12/11/2026 | 12/11/2026 | [AWS CloudFormation Documentation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
+| 5 | - Học AWS CodePipeline: Tìm hiểu các stage source, build và deploy cơ bản của pipeline kết nối với thay đổi hạ tầng. | 12/11/2026 | 12/11/2026 | AWS CodePipeline |
 | 6 | - Tìm hiểu thao tác xóa CloudFormation Stack khi hết nhu cầu sử dụng.<br>- Quan sát cách CloudFormation quản lý việc thu hồi và xóa bỏ tài nguyên thuộc Stack. | 13/11/2026 | 13/11/2026 | [AWS CloudFormation Workshop](https://000037.awsfcaj.com/)<br>[AWS CloudFormation Documentation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
 
 ---
-
-### Dịch vụ AWS bổ sung
-
-| Ngày | Dịch vụ | Hoạt động |
-|---|---|---|
-| 4 (11/11/2026) | AWS CodeBuild | Tạo build project đơn giản và xem cách mã nguồn được biên dịch, kiểm thử trong môi trường quản lý. |
-| 5 (12/11/2026) | AWS CodePipeline | Tìm hiểu các stage source, build và deploy cơ bản của pipeline kết nối với thay đổi hạ tầng. |
 
 ### Kết quả đạt được
 

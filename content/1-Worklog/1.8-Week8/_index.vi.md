@@ -25,16 +25,11 @@ pre: "<b>1.8. </b>"
 | 3 | - Tham khảo bài hướng dẫn thực hành với AWS Lambda:<br>&emsp; + Khởi tạo Lambda Function.<br>&emsp; + Lựa chọn môi trường ngôn ngữ lập trình.<br>&emsp; + Tìm hiểu ví dụ thực hành.<br>&emsp; + Kiểm thử hàm và kiểm tra kết quả thực thi.<br>- Học cách tra cứu nhật ký chạy của Lambda trên CloudWatch. | 03/11/2026 | 03/11/2026 | [AWS Lambda Workshop](https://000022.awsfcaj.com/)<br>[AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) |
 | 4 | - Khám phá Docker và nguyên lý của công nghệ Container.<br>- Phân biệt khái niệm Docker Image và Docker Container.<br>- So sánh sự khác nhau giữa Container và máy ảo (VM).<br>- Thực hành làm quen với các câu lệnh Docker căn bản qua hướng dẫn. | 04/11/2026 | 04/11/2026 | [Docker Workshop](https://000015.awsfcaj.com/)<br>[Docker Documentation](https://docs.docker.com/get-started/) |
 | 5 | - Nghiên cứu Amazon ECS và cách điều phối Container trên AWS.<br>- Làm quen với các khái niệm trọng tâm trong ECS:<br>&emsp; + Cluster.<br>&emsp; + Task Definition.<br>&emsp; + Service.<br>- Tìm hiểu AWS Fargate giúp vận hành Container mà không cần quản lý hạ tầng máy chủ. | 05/11/2026 | 05/11/2026 | [Amazon ECS Workshop](https://000016.awsfcaj.com/)<br>[Amazon ECS Documentation](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html) |
+| 5 | - Học Amazon Elastic Container Registry (ECR): Tạo repository, push một Docker image mẫu và gắn image URI vào ECS task definition. | 05/11/2026 | 05/11/2026 | Amazon Elastic Container Registry (ECR) |
 | 6 | - Theo dõi hướng dẫn triển khai ứng dụng trên Amazon ECS.<br>- Nắm cách kết hợp Container Image và Task Definition.<br>- Đối chiếu giữa EC2, Lambda và ECS để xác định tình huống sử dụng phù hợp cho từng dịch vụ. | 06/11/2026 | 06/11/2026 | [Amazon ECS Workshop](https://000016.awsfcaj.com/)<br>[AWS Compute Services](https://aws.amazon.com/products/compute/) |
+| 6 | - Học Amazon API Gateway: Tạo một HTTP API endpoint đơn giản và tìm hiểu cách endpoint gọi Lambda function. | 06/11/2026 | 06/11/2026 | Amazon API Gateway |
 
 ---
-
-### Dịch vụ AWS bổ sung
-
-| Ngày | Dịch vụ | Hoạt động |
-|---|---|---|
-| 5 (05/11/2026) | Amazon Elastic Container Registry (ECR) | Tạo repository, push một Docker image mẫu và gắn image URI vào ECS task definition. |
-| 6 (06/11/2026) | Amazon API Gateway | Tạo một HTTP API endpoint đơn giản và tìm hiểu cách endpoint gọi Lambda function. |
 
 ### Kết quả đạt được
 

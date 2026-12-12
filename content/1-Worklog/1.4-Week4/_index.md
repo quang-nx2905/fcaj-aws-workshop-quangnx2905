@@ -25,16 +25,11 @@ pre: "<b>1.4. </b>"
 | 3 | - Examine Route Tables and how traffic paths are determined.<br>- Study the functions of Internet Gateways and NAT Gateways.<br>- Understand how VPC-hosted resources reach the Internet. | 06/10/2026 | 06/10/2026 | [Amazon VPC Workshop](https://000003.awsfcaj.com/) |
 | 4 | - Explore Security Groups and Network Access Control Lists (Network ACLs).<br>- Practice configuring Inbound Rules and Outbound Rules.<br>- Compare how Security Groups and Network ACLs filter network traffic. | 07/10/2026 | 07/10/2026 | [AWS VPC Security Groups](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)<br>[Amazon VPC Workshop](https://000003.awsfcaj.com/) |
 | 5 | - Walk through AWS VPC hands-on guides covering:<br>&emsp;+ Creating a VPC.<br>&emsp;+ Provisioning Public and Private Subnets.<br>&emsp;+ Attaching an Internet Gateway.<br>&emsp;+ Updating Route Tables.<br>&emsp;+ Configuring a Security Group. | 08/10/2026 | 08/10/2026 | [Amazon VPC Workshop](https://000003.awsfcaj.com/) |
+| 5 | - Study Elastic Load Balancing: Review how an Application Load Balancer distributes HTTP requests to healthy targets in a VPC. | 08/10/2026 | 08/10/2026 | Elastic Load Balancing |
 | 6 | - Learn how to deploy an EC2 Instance inside a custom VPC.<br>- Follow tutorials on verifying network connectivity to an EC2 Instance.<br>- Practice cleaning up lab resources afterward to prevent unwanted charges.<br>- Consolidate all VPC concepts covered during the week. | 09/10/2026 | 09/10/2026 | [Amazon VPC Workshop](https://000003.awsfcaj.com/) |
+| 6 | - Study VPC Flow Logs: Enable a basic flow log and inspect accepted or rejected network traffic for troubleshooting. | 09/10/2026 | 09/10/2026 | VPC Flow Logs |
 
 ---
-
-### Additional AWS Services
-
-| Day | Service | Activity |
-|---|---|---|
-| 5 (08/10/2026) | Elastic Load Balancing | Review how an Application Load Balancer distributes HTTP requests to healthy targets in a VPC. |
-| 6 (09/10/2026) | VPC Flow Logs | Enable a basic flow log and inspect accepted or rejected network traffic for troubleshooting. |
 
 ### Learning Outcomes
 

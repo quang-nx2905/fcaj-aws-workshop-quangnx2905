@@ -24,16 +24,11 @@ pre: "<b>1.11. </b>"
 | 2 | - Nghiên cứu tổng quan về AWS Cost Explorer và công dụng trong quản trị chi phí.<br>- Tìm hiểu cách tra cứu chi phí AWS phân tách theo từng dịch vụ và mốc thời gian.<br>- Làm quen với các dạng biểu đồ và báo cáo chi phí trực quan. | 23/11/2026 | 23/11/2026 | [AWS Cost Visualization Workshop](https://000034.awsfcaj.com/)<br>[AWS Cost Explorer Documentation](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) |
 | 3 | - Tham khảo hướng dẫn khai thác tính năng của AWS Cost Explorer:<br>&emsp; + Theo dõi chi phí theo ngày và theo tháng.<br>&emsp; + Lọc dữ liệu chi phí theo từng dịch vụ.<br>&emsp; + Sử dụng Group by để gom nhóm các khoản chi.<br>- Tìm hiểu cách phân biệt chi phí thực tế (Actual) và chi phí dự báo (Forecast). | 24/11/2026 | 24/11/2026 | [AWS Cost Explorer Documentation](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) |
 | 4 | - Khảo sát các giải pháp tối ưu chi phí khi vận hành Amazon EC2.<br>- Học phương pháp lựa chọn Instance Type phù hợp với khối lượng công việc.<br>- Tìm hiểu quy trình rà soát và tắt các tài nguyên nhàn rỗi không còn sử dụng. | 25/11/2026 | 25/11/2026 | [EC2 Resource Optimization Workshop](https://000032.awsfcaj.com/)<br>[AWS Cost Optimization](https://aws.amazon.com/aws-cost-management/cost-optimization/) |
+| 4 | - Học AWS Compute Optimizer: Xem một đề xuất mẫu cho EC2 và tìm hiểu mức sử dụng ảnh hưởng đến việc chọn cấu hình phù hợp. | 25/11/2026 | 25/11/2026 | AWS Compute Optimizer |
 | 5 | - Nghiên cứu các phương pháp quản lý chi phí tổng thể trên AWS.<br>- Tìm hiểu cách giám sát mức độ tiêu thụ tài nguyên để hạn chế chi phí phát sinh ngoài ý muốn. | 26/11/2026 | 26/11/2026 | [AWS Cost and Usage Management](https://000064.awsfcaj.com/)<br>[AWS Budgets Workshop](https://000007.awsfcaj.com/) |
+| 5 | - Học AWS Cost Anomaly Detection: Tạo monitor đơn giản và tìm hiểu mức tăng chi phí bất thường có thể tạo cảnh báo như thế nào. | 26/11/2026 | 26/11/2026 | AWS Cost Anomaly Detection |
 
 ---
-
-### Dịch vụ AWS bổ sung
-
-| Ngày | Dịch vụ | Hoạt động |
-|---|---|---|
-| 4 (25/11/2026) | AWS Compute Optimizer | Xem một đề xuất mẫu cho EC2 và tìm hiểu mức sử dụng ảnh hưởng đến việc chọn cấu hình phù hợp. |
-| 5 (26/11/2026) | AWS Cost Anomaly Detection | Tạo monitor đơn giản và tìm hiểu mức tăng chi phí bất thường có thể tạo cảnh báo như thế nào. |
 
 ### Kết quả đạt được
 
