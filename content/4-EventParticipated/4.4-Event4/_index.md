@@ -109,8 +109,4 @@ The following photos document the **Fireside Chat with Dr. Werner: Navigating th
 
 {{< site-image src="images/4-EventParticipated/event-4/wernervogels.jpg" alt="Group photo from the Fireside Chat with Dr. Werner Vogels" >}}
 
-{{< site-image src="images/4-EventParticipated/event-4/anhcanhan.jpg" alt="Personal photo from the Fireside Chat event" >}}
-
-{{< site-image src="images/4-EventParticipated/event-4/anhtapthe.jpg" alt="Group photo from the Fireside Chat event" >}}
-
 *Photos taken during the event in Ho Chi Minh City.*

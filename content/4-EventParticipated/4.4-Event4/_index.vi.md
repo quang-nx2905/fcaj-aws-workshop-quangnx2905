@@ -109,8 +109,4 @@ Các hình ảnh dưới đây ghi lại sự kiện **Fireside Chat with Dr. We
 
 {{< site-image src="images/4-EventParticipated/event-4/wernervogels.jpg" alt="Ảnh tập thể tại sự kiện trò chuyện cùng Tiến sĩ Werner Vogels" >}}
 
-{{< site-image src="images/4-EventParticipated/event-4/anhcanhan.jpg" alt="Ảnh cá nhân tại sự kiện trò chuyện cùng Tiến sĩ Werner Vogels" >}}
-
-{{< site-image src="images/4-EventParticipated/event-4/anhtapthe.jpg" alt="Ảnh tập thể tại sự kiện trò chuyện cùng Tiến sĩ Werner Vogels" >}}
-
 *Hình ảnh được chụp trong thời gian diễn ra sự kiện tại Thành phố Hồ Chí Minh.*
