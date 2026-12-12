@@ -1,9 +1,9 @@
 ---
-title: "Nhật ký Công việc Tuần 13"
-date: 2024-01-01
+title: "Tuần 13"
+date: 2026-12-07
 weight: 13
 chapter: false
-pre: " <b> 1.13. </b> "
+pre: "<b>1.13. </b>"
 ---
 
 **Module 13** — test kiểm thử tindy: kiểm thử chức năng, tích hợp, hiệu năng, bảo mật và triển khai
