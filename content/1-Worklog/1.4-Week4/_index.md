@@ -29,6 +29,13 @@ pre: "<b>1.4. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 5 (08/10/2026) | Elastic Load Balancing | Review how an Application Load Balancer distributes HTTP requests to healthy targets in a VPC. |
+| 6 (09/10/2026) | VPC Flow Logs | Enable a basic flow log and inspect accepted or rejected network traffic for troubleshooting. |
+
 ### Learning Outcomes
 
 - Understood that Amazon VPC is used to provision and govern isolated virtual networks in the AWS Cloud.

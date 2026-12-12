@@ -29,6 +29,13 @@ pre: "<b>1.1. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 4 (16/09/2026) | AWS CloudShell | Open CloudShell and run basic AWS CLI commands to list regions and inspect available services. |
+| 5 (17/09/2026) | AWS Pricing Calculator | Estimate the monthly cost of a simple EC2, S3, and RDS environment and compare the main cost items. |
+
 ### Learning Outcomes
 
 - Understood the FCAJ internship guidelines, schedule, and study resources provided by AWS Study Group.

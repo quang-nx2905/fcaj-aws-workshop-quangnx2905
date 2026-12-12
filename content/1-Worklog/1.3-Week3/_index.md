@@ -29,6 +29,13 @@ pre: "<b>1.3. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 4 (30/09/2026) | AWS Systems Manager Session Manager | Connect to an EC2 instance without opening SSH to the public Internet and review basic session logs. |
+| 5 (01/10/2026) | Amazon EC2 Auto Scaling | Create a simple Auto Scaling configuration and understand how desired, minimum, and maximum capacity work. |
+
 ### Learning Outcomes
 
 - Understood that Amazon EC2 is an AWS service for provisioning and managing scalable virtual servers in the cloud.

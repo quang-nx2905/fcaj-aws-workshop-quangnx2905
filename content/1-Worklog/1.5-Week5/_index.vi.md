@@ -29,6 +29,13 @@ pre: "<b>1.5. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 3 (13/10/2026) | Amazon CloudFront | Đặt CloudFront trước S3 và so sánh việc phân phối qua cache với truy cập trực tiếp. |
+| 6 (16/10/2026) | Amazon DynamoDB | Tạo một bảng đơn giản, thêm vài item và so sánh lưu trữ key-value với mô hình quan hệ của RDS. |
+
 ### Kết quả đạt được
 
 - Hiểu rõ Amazon S3 là dịch vụ lưu trữ tệp, hình ảnh và dữ liệu phi cấu trúc trên AWS.

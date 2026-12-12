@@ -29,6 +29,13 @@ pre: "<b>1.7. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 2 (26/10/2026) | AWS Key Management Service (KMS) | Learn how a KMS key can encrypt backup data and review the basic permissions needed to use the key. |
+| 6 (30/10/2026) | Amazon GuardDuty | Enable a basic GuardDuty detector and review the purpose of security findings without performing advanced investigation. |
+
 ### Learning Outcomes
 
 - Understood that AWS Backup provides centralized management for backing up and restoring data on AWS.

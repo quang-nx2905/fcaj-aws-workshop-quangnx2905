@@ -29,6 +29,13 @@ pre: "<b>1.7. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 2 (26/10/2026) | AWS Key Management Service (KMS) | Tìm hiểu KMS key dùng để mã hóa dữ liệu backup và rà soát quyền cơ bản cần có để sử dụng key. |
+| 6 (30/10/2026) | Amazon GuardDuty | Bật detector cơ bản của GuardDuty và tìm hiểu ý nghĩa của security finding mà không đi vào điều tra nâng cao. |
+
 ### Kết quả đạt được
 
 - Hiểu rõ AWS Backup giúp tự động hóa việc sao lưu và khôi phục dữ liệu trên AWS.

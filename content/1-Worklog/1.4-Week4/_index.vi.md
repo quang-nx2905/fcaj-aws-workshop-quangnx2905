@@ -29,6 +29,13 @@ pre: "<b>1.4. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 5 (08/10/2026) | Elastic Load Balancing | Tìm hiểu Application Load Balancer phân phối request HTTP đến các target khỏe trong VPC. |
+| 6 (09/10/2026) | VPC Flow Logs | Bật flow log cơ bản và xem traffic được chấp nhận hoặc từ chối để hỗ trợ xử lý sự cố. |
+
 ### Kết quả đạt được
 
 - Hiểu rõ Amazon VPC dùng để kiến tạo và vận hành mạng riêng biệt trên hạ tầng AWS.

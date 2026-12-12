@@ -29,6 +29,13 @@ pre: "<b>1.11. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 4 (25/11/2026) | AWS Compute Optimizer | Review a sample recommendation for an EC2 instance and understand how utilization affects right-sizing. |
+| 5 (26/11/2026) | AWS Cost Anomaly Detection | Create a simple monitor and learn how an unexpected increase in spending can generate an alert. |
+
 ### Learning Outcomes
 
 - Understood how AWS Cost Explorer visualizes and analyzes usage costs across AWS services.

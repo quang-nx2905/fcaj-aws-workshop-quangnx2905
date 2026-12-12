@@ -29,6 +29,13 @@ pre: "<b>1.6. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 4 (21/10/2026) | Amazon SNS | Create a topic and subscription, then send a simple notification when a CloudWatch alarm changes state. |
+| 6 (23/10/2026) | AWS CloudTrail | Review recent account activity and identify which user or service made a recorded API action. |
+
 ### Learning Outcomes
 
 - Understood how Amazon CloudWatch monitors the operational health of AWS resources and applications.

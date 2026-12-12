@@ -29,6 +29,13 @@ pre: "<b>1.8. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 5 (05/11/2026) | Amazon Elastic Container Registry (ECR) | Create a repository, push a sample Docker image, and connect the image URI to an ECS task definition. |
+| 6 (06/11/2026) | Amazon API Gateway | Create a simple HTTP API endpoint and understand how it can invoke a Lambda function. |
+
 ### Learning Outcomes
 
 - Understood that AWS Lambda provides serverless compute for executing code in response to events without server administration.

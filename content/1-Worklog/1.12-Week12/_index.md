@@ -30,6 +30,13 @@ pre: "<b>1.12. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 4 (02/12/2026) | Amazon Route 53 | Review how a hosted zone and DNS record can point a Tindy domain to the application entry point. |
+| 5 (03/12/2026) | AWS Secrets Manager | Store a sample database secret and understand how an application can retrieve it without hardcoding credentials. |
+
 ### Learning Outcomes
 
 - Consolidated the AWS knowledge and study materials covered throughout the internship program.

@@ -28,6 +28,13 @@ pre: "<b>1.11. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 4 (25/11/2026) | AWS Compute Optimizer | Xem một đề xuất mẫu cho EC2 và tìm hiểu mức sử dụng ảnh hưởng đến việc chọn cấu hình phù hợp. |
+| 5 (26/11/2026) | AWS Cost Anomaly Detection | Tạo monitor đơn giản và tìm hiểu mức tăng chi phí bất thường có thể tạo cảnh báo như thế nào. |
+
 ### Kết quả đạt được
 
 - Hiểu rõ AWS Cost Explorer hỗ trợ trực quan hóa và phân tích chi tiết chi phí sử dụng các dịch vụ AWS.

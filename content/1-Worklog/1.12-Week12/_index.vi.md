@@ -30,6 +30,13 @@ pre: "<b>1.12. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 4 (02/12/2026) | Amazon Route 53 | Tìm hiểu hosted zone và DNS record trỏ domain Tindy đến entry point của ứng dụng. |
+| 5 (03/12/2026) | AWS Secrets Manager | Lưu một database secret mẫu và tìm hiểu ứng dụng lấy secret mà không hardcode thông tin xác thực. |
+
 ### Kết quả đạt được
 
 - Hệ thống hóa toàn bộ kiến thức AWS và tài liệu trọng tâm đã học trong suốt kỳ thực tập.

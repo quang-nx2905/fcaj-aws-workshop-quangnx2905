@@ -29,6 +29,13 @@ pre: "<b>1.8. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 5 (05/11/2026) | Amazon Elastic Container Registry (ECR) | Tạo repository, push một Docker image mẫu và gắn image URI vào ECS task definition. |
+| 6 (06/11/2026) | Amazon API Gateway | Tạo một HTTP API endpoint đơn giản và tìm hiểu cách endpoint gọi Lambda function. |
+
 ### Kết quả đạt được
 
 - Hiểu rõ AWS Lambda hỗ trợ chạy mã nguồn theo sự kiện mà không phải tự vận hành máy chủ.

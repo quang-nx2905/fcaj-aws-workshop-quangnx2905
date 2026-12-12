@@ -29,6 +29,13 @@ pre: "<b>1.6. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 4 (21/10/2026) | Amazon SNS | Tạo topic và subscription, sau đó gửi thông báo khi trạng thái CloudWatch alarm thay đổi. |
+| 6 (23/10/2026) | AWS CloudTrail | Xem các hoạt động gần đây của account và xác định user hoặc service đã thực hiện API action. |
+
 ### Kết quả đạt được
 
 - Nắm được chức năng của Amazon CloudWatch trong việc theo dõi tình trạng vận hành của tài nguyên và ứng dụng AWS.

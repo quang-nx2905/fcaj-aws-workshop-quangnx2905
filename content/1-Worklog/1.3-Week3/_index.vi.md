@@ -29,6 +29,13 @@ pre: "<b>1.3. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 4 (30/09/2026) | AWS Systems Manager Session Manager | Kết nối vào EC2 mà không cần mở SSH ra Internet công cộng và xem log phiên cơ bản. |
+| 5 (01/10/2026) | Amazon EC2 Auto Scaling | Tạo cấu hình Auto Scaling đơn giản và tìm hiểu capacity mong muốn, tối thiểu và tối đa. |
+
 ### Kết quả đạt được
 
 - Hiểu rõ Amazon EC2 là dịch vụ cung cấp và quản lý máy chủ ảo linh hoạt trên AWS.

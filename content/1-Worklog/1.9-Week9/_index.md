@@ -29,6 +29,13 @@ pre: "<b>1.9. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 4 (11/11/2026) | AWS CodeBuild | Create a simple build project and review how source code is compiled and tested in a managed environment. |
+| 5 (12/11/2026) | AWS CodePipeline | Understand the basic source, build, and deploy stages of a pipeline connected to infrastructure changes. |
+
 ### Learning Outcomes
 
 - Understood that AWS CloudFormation enables automated creation and management of AWS resources via declarative configuration files.

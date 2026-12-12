@@ -29,6 +29,13 @@ pre: "<b>1.10. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 3 (17/11/2026) | AWS Glue | Tạo một mục Data Catalog đơn giản và tìm hiểu Glue hỗ trợ Athena phát hiện dữ liệu trong S3 như thế nào. |
+| 6 (20/11/2026) | Amazon QuickSight | Tạo biểu đồ cơ bản từ một tập dữ liệu nhỏ và xem dashboard trình bày kết quả truy vấn. |
+
 ### Kết quả đạt được
 
 - Hiểu được vai trò của Data Analytics trong việc xử lý và khai thác dữ liệu nhằm rút ra thông tin giá trị.

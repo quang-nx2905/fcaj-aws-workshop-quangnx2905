@@ -29,6 +29,13 @@ pre: "<b>1.2. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 3 (22/09/2026) | IAM Access Analyzer | Rà soát một policy và dùng Access Analyzer để phát hiện quyền hoặc quyền truy cập rộng hơn dự kiến. |
+| 5 (24/09/2026) | AWS Security Token Service (STS) | Tìm hiểu IAM Role cấp thông tin xác thực tạm thời và thực hành quy trình switch role đơn giản. |
+
 ### Kết quả đạt được
 
 - Hiểu rõ AWS IAM là dịch vụ trung tâm để quản lý người dùng và kiểm soát quyền truy cập vào hệ sinh thái AWS.

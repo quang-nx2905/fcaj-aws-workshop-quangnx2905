@@ -29,6 +29,13 @@ pre: "<b>1.10. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 3 (17/11/2026) | AWS Glue | Create a simple Data Catalog entry and understand how Glue helps Athena discover data in S3. |
+| 6 (20/11/2026) | Amazon QuickSight | Build a basic visualization from a small dataset and review how dashboards present query results. |
+
 ### Learning Outcomes
 
 - Understood how Data Analytics transforms and analyzes raw data to surface actionable insights.

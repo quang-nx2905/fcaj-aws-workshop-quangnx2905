@@ -29,6 +29,13 @@ pre: "<b>1.9. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 4 (11/11/2026) | AWS CodeBuild | Tạo build project đơn giản và xem cách mã nguồn được biên dịch, kiểm thử trong môi trường quản lý. |
+| 5 (12/11/2026) | AWS CodePipeline | Tìm hiểu các stage source, build và deploy cơ bản của pipeline kết nối với thay đổi hạ tầng. |
+
 ### Kết quả đạt được
 
 - Hiểu rõ AWS CloudFormation hỗ trợ khởi tạo và điều phối tài nguyên AWS thông qua các tệp cấu hình.

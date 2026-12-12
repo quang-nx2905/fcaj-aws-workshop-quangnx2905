@@ -29,6 +29,13 @@ pre: "<b>1.5. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 3 (13/10/2026) | Amazon CloudFront | Place CloudFront in front of an S3 bucket and compare cached delivery with direct access. |
+| 6 (16/10/2026) | Amazon DynamoDB | Create a simple table, add a few items, and compare key-value storage with the relational model in RDS. |
+
 ### Learning Outcomes
 
 - Understood that Amazon S3 provides object storage for files, images, and unstructured data on AWS.

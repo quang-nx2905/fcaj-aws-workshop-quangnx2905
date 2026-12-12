@@ -29,6 +29,13 @@ pre: "<b>1.2. </b>"
 
 ---
 
+### Additional AWS Services
+
+| Day | Service | Activity |
+|---|---|---|
+| 3 (22/09/2026) | IAM Access Analyzer | Review a policy and use Access Analyzer to identify permissions or resource access that may be broader than expected. |
+| 5 (24/09/2026) | AWS Security Token Service (STS) | Learn how IAM Roles provide temporary credentials and practice a simple role-switching workflow. |
+
 ### Learning Outcomes
 
 - Understood how AWS IAM serves as the central service for managing identities and controlling access to AWS resources.

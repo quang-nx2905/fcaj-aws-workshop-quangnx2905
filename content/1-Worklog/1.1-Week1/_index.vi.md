@@ -29,6 +29,13 @@ pre: "<b>1.1. </b>"
 
 ---
 
+### Dịch vụ AWS bổ sung
+
+| Ngày | Dịch vụ | Hoạt động |
+|---|---|---|
+| 4 (16/09/2026) | AWS CloudShell | Mở CloudShell và chạy các lệnh AWS CLI cơ bản để xem Region và danh sách dịch vụ. |
+| 5 (17/09/2026) | AWS Pricing Calculator | Ước tính chi phí tháng cho môi trường EC2, S3 và RDS đơn giản, sau đó so sánh các khoản chính. |
+
 ### Kết quả đạt được
 
 - Nắm rõ quy định, lộ trình của chương trình thực tập FCAJ và nguồn tài liệu từ AWS Study Group.
