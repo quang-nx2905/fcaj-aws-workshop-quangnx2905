@@ -6,14 +6,14 @@ chapter: false
 pre: "<b>1.5. </b>"
 ---
 
-# Lưu trữ dữ liệu với Amazon S3 và Amazon RDS
+# Quản lý dữ liệu bằng Amazon S3 và Amazon RDS
 
 ### Mục tiêu trong tuần
 
-- Nắm bắt cách thức lưu trữ tệp tin trên AWS bằng Amazon S3.
-- Làm quen với các khái niệm cốt lõi của S3 gồm Bucket, Object và Storage Class.
-- Tìm hiểu Amazon RDS cùng giải pháp quản trị cơ sở dữ liệu quan hệ trên AWS.
-- Thực hành quy trình khởi tạo, vận hành và sao lưu dữ liệu theo tài liệu hướng dẫn.
+- Hiểu cách Amazon S3 cung cấp khả năng lưu trữ tệp và object trên AWS.
+- Nắm các khái niệm nền tảng của S3 gồm Bucket, Object và Storage Class.
+- Khám phá Amazon RDS và phương thức vận hành cơ sở dữ liệu quan hệ được quản lý trên AWS.
+- Thực hiện các bài hướng dẫn về tạo, quản lý và sao lưu dữ liệu trong các dịch vụ lưu trữ AWS.
 
 ---
 
@@ -21,23 +21,23 @@ pre: "<b>1.5. </b>"
 
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 |---|---|---|---|---|
-| 2 | - Nghiên cứu tổng quan về Amazon S3 và mục đích ứng dụng.<br>- Tìm hiểu cấu trúc S3 Bucket, Object và cơ chế lưu trữ tệp.<br>- Khảo sát các gói S3 Storage Class thông dụng. | 12/10/2026 | 12/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/)<br>[Amazon S3 Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) |
-| 3 | - Thực hành theo hướng dẫn thao tác trên Amazon S3:<br>&emsp; + Khởi tạo S3 Bucket.<br>&emsp; + Tải lên (Upload) và tải xuống (Download) tệp.<br>&emsp; + Quản lý các Object bên trong Bucket.<br>- Tìm hiểu cơ chế phân quyền truy cập và bảo vệ dữ liệu trên S3.<br>- Học Amazon CloudFront: Đặt CloudFront trước S3 và so sánh việc phân phối qua cache với truy cập trực tiếp. | 13/10/2026 | 13/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/)<br>[Amazon S3 Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)<br>[Amazon CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html) |
-| 4 | - Nghiên cứu tổng quan về Amazon RDS và vai trò của dịch vụ.<br>- Làm quen với các hệ quản trị cơ sở dữ liệu phổ biến như MySQL và PostgreSQL.<br>- Tìm hiểu DB Instance và cách lựa chọn cấu hình cơ sở dữ liệu phù hợp. | 14/10/2026 | 14/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/)<br>[Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) |
-| 5 | - Theo dõi hướng dẫn khởi tạo cơ sở dữ liệu trên Amazon RDS.<br>- Tìm hiểu quy trình kết nối RDS với máy chủ EC2.<br>- Nghiên cứu cách dùng Security Group để kiểm soát quyền truy cập vào cơ sở dữ liệu. | 15/10/2026 | 15/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/)<br>[Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) |
-| 6 | - Học phương pháp sao lưu và phục hồi dữ liệu trên RDS.<br>- Phân biệt tính năng Automated Backup và DB Snapshot.<br>- Đối chiếu đặc điểm lưu trữ giữa Amazon S3 và Amazon RDS.<br>- Ghi chú và tổng kết kiến thức đã tiếp thu trong tuần.<br>- Học Amazon DynamoDB: Tạo một bảng đơn giản, thêm vài item và so sánh lưu trữ key-value với mô hình quan hệ của RDS. | 16/10/2026 | 16/10/2026 | [Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html)<br>[AWS Cloud Journey](https://cloudjourney.awsfcaj.com/1-explore/)<br>[Amazon DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html) |
+| 2 | - Xem xét tổng quan về Amazon S3 và các trường hợp sử dụng chính.<br>- Tìm hiểu Bucket, Object và cách sắp xếp tệp trong S3.<br>- Khảo sát những Storage Class thường dùng của S3. | 12/10/2026 | 12/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/)<br>[Amazon S3 Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) |
+| 3 | - Thực hiện các bài thực hành Amazon S3 về:<br>&emsp; + Tạo S3 Bucket.<br>&emsp; + Upload và Download tệp.<br>&emsp; + Quản lý Object trong Bucket.<br>- Xem xét policy truy cập và các cơ chế bảo vệ dữ liệu của S3.<br>- Khám phá Amazon CloudFront bằng cách đặt CloudFront trước S3 rồi so sánh phân phối qua cache với truy cập trực tiếp. | 13/10/2026 | 13/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/)<br>[Amazon S3 Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)<br>[Amazon CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html) |
+| 4 | - Tìm hiểu mục đích và các tính năng cơ sở dữ liệu được quản lý của Amazon RDS.<br>- Làm quen với các engine quan hệ như MySQL và PostgreSQL.<br>- Nghiên cứu DB Instance và tiêu chí lựa chọn thông số phù hợp. | 14/10/2026 | 14/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/)<br>[Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) |
+| 5 | - Thực hành tạo cơ sở dữ liệu quan hệ bằng Amazon RDS theo tài liệu hướng dẫn.<br>- Học cách kết nối cơ sở dữ liệu RDS với EC2 Instance.<br>- Tìm hiểu Security Group kiểm soát traffic tới database như thế nào. | 15/10/2026 | 15/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/)<br>[Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) |
+| 6 | - Ôn lại quy trình backup và restore trong Amazon RDS.<br>- So sánh Automated Backup với DB Snapshot.<br>- Đối chiếu mô hình lưu trữ dữ liệu của Amazon S3 và Amazon RDS.<br>- Ghi lại và tổng kết các nội dung chính trong tuần.<br>- Tìm hiểu Amazon DynamoDB bằng cách tạo bảng đơn giản, thêm một vài item và so sánh lưu trữ key-value với mô hình quan hệ của RDS. | 16/10/2026 | 16/10/2026 | [Amazon RDS Documentation](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html)<br>[AWS Cloud Journey](https://cloudjourney.awsfcaj.com/1-explore/)<br>[Amazon DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html) |
 
 ---
 
 ### Kết quả đạt được
 
-- Hiểu rõ Amazon S3 là dịch vụ lưu trữ tệp, hình ảnh và dữ liệu phi cấu trúc trên AWS.
-- Nắm vững các thành phần cơ bản của Amazon S3:
-  - **Bucket:** Không gian lưu trữ dùng để chứa dữ liệu.
-  - **Object:** Tệp tin hoặc đơn vị dữ liệu được lưu trong Bucket.
-  - **Storage Class:** Các phân tầng lưu trữ tối ưu theo tần suất truy cập và chi phí.
-- Thành thạo quy trình tạo Bucket, tải tệp lên và quản lý dữ liệu dựa theo tài liệu hướng dẫn.
-- Nắm bắt công dụng của Amazon RDS trong vận hành các hệ cơ sở dữ liệu như MySQL và PostgreSQL.
-- Biết cách khởi tạo DB Instance và thiết lập kết nối với EC2 theo hướng dẫn.
-- Hiểu rõ hơn về các giải pháp bảo vệ, sao lưu và khôi phục dữ liệu trên RDS.
-- Phân biệt rành mạch: Amazon S3 chuyên về lưu trữ tệp, trong khi Amazon RDS phục vụ lưu trữ và quản lý dữ liệu dạng bảng.
+- Hiểu Amazon S3 lưu trữ tệp, hình ảnh và dữ liệu phi cấu trúc dưới dạng object trên AWS.
+- Nắm các thành phần chính của Amazon S3:
+  - **Bucket:** Vùng chứa logic dành cho các Object trong Amazon S3.
+  - **Object:** Một tệp hoặc đơn vị dữ liệu nằm trong S3 Bucket.
+  - **Storage Class:** Tầng lưu trữ được chọn theo tần suất truy cập và mục tiêu chi phí.
+- Biết cách tạo Bucket, upload Object và quản lý dữ liệu theo hướng dẫn AWS.
+- Hiểu Amazon RDS cung cấp môi trường cơ sở dữ liệu quan hệ được quản lý cho MySQL và PostgreSQL.
+- Biết cách tạo DB Instance và kết nối an toàn với EC2 Instance.
+- Củng cố kiến thức về bảo vệ, sao lưu và khôi phục dữ liệu trên RDS.
+- Phân biệt rõ Amazon S3 dành cho object storage, còn Amazon RDS dành cho dữ liệu quan hệ có cấu trúc.

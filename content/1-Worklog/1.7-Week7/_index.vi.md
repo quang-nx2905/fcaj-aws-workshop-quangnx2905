@@ -6,14 +6,14 @@ chapter: false
 pre: "<b>1.7. </b>"
 ---
 
-# Sao lưu dữ liệu và bảo vệ ứng dụng web trên AWS
+# Sao lưu dữ liệu và bảo mật ứng dụng web với AWS
 
 ### Mục tiêu trong tuần
 
-- Nắm bắt cơ chế hoạt động của AWS Backup trong việc sao lưu dữ liệu tập trung trên AWS.
-- Làm quen với Backup Vault, Backup Plan và quy trình phục hồi dữ liệu.
-- Tìm hiểu AWS WAF và vai trò bảo vệ ứng dụng web trước các lưu lượng độc hại.
-- Biết cách quản trị các bản sao lưu cũng như kiểm soát truy cập vào ứng dụng.
+- Hiểu cách AWS Backup tập trung hóa và tự động hóa việc sao lưu trên AWS.
+- Làm quen với Backup Vault, Backup Plan và các bước phục hồi dữ liệu.
+- Tìm hiểu AWS WAF cùng vai trò bảo vệ ứng dụng web trước traffic không mong muốn.
+- Thực hành quản lý policy sao lưu và kiểm soát request gửi đến ứng dụng web.
 
 ---
 
@@ -21,23 +21,23 @@ pre: "<b>1.7. </b>"
 
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 |---|---|---|---|---|
-| 2 | - Nghiên cứu tổng quan về AWS Backup và mục đích sử dụng.<br>- Tìm hiểu các khái niệm Backup Vault, Backup Plan và Recovery Point.<br>- Khảo sát danh sách tài nguyên hỗ trợ sao lưu như EC2, EBS và RDS.<br>- Học AWS Key Management Service (KMS): Tìm hiểu KMS key dùng để mã hóa dữ liệu backup và rà soát quyền cơ bản cần có để sử dụng key. | 26/10/2026 | 26/10/2026 | [AWS Backup Workshop](https://000013.awsfcaj.com/)<br>[AWS Backup Documentation](https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html)<br>[AWS Key Management Service (KMS)](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html) |
-| 3 | - Theo dõi hướng dẫn thao tác trên AWS Backup:<br>&emsp; + Khởi tạo Backup Vault.<br>&emsp; + Thiết lập Backup Plan.<br>&emsp; + Chỉ định tài nguyên cần sao lưu.<br>&emsp; + Lên lịch sao lưu định kỳ.<br>- Học cách theo dõi tiến trình và trạng thái sao lưu. | 27/10/2026 | 27/10/2026 | [AWS Backup Workshop](https://000013.awsfcaj.com/) |
-| 4 | - Tìm hiểu quy trình phục hồi dữ liệu từ các bản sao lưu.<br>- Làm quen với Recovery Point và Restore Job.<br>- Nắm cách kiểm tra tính toàn vẹn bản sao lưu và thiết lập thời gian lưu giữ. | 28/10/2026 | 28/10/2026 | [AWS Backup Documentation](https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html)<br>[AWS Backup Workshop](https://000013.awsfcaj.com/) |
-| 5 | - Khám phá AWS WAF và mục tiêu bảo mật ứng dụng.<br>- Nghiên cứu Web ACL cùng các quy tắc lọc truy cập cho ứng dụng web.<br>- Hiểu cách AWS WAF kiểm tra lưu lượng HTTP và HTTPS gửi đến. | 29/10/2026 | 29/10/2026 | [AWS WAF Workshop](https://000026.awsfcaj.com/)<br>[AWS WAF Documentation](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html) |
-| 6 | - Tham khảo hướng dẫn cấu hình Web ACL và áp dụng các quy tắc bảo mật.<br>- Phân biệt các hành động xử lý của AWS WAF:<br>&emsp; + Allow.<br>&emsp; + Block.<br>&emsp; + Count.<br>- Tìm hiểu cách giám sát các yêu cầu bị chặn.<br>- Tổng hợp và ghi chú kiến thức trọng tâm trong tuần.<br>- Học Amazon GuardDuty: Bật detector cơ bản của GuardDuty và tìm hiểu ý nghĩa của security finding mà không đi vào điều tra nâng cao. | 30/10/2026 | 30/10/2026 | [AWS WAF Workshop](https://000026.awsfcaj.com/)<br>[AWS WAF Documentation](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html)<br>[Amazon GuardDuty](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) |
+| 2 | - Xem xét mục đích và các khả năng chính của AWS Backup.<br>- Tìm hiểu Backup Vault, Backup Plan và Recovery Point.<br>- Khảo sát các tài nguyên AWS được hỗ trợ như EC2, EBS và RDS.<br>- Học AWS Key Management Service (KMS), gồm cách KMS key mã hóa dữ liệu backup và các quyền cơ bản cần có để dùng key. | 26/10/2026 | 26/10/2026 | [AWS Backup Workshop](https://000013.awsfcaj.com/)<br>[AWS Backup Documentation](https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html)<br>[AWS Key Management Service (KMS)](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html) |
+| 3 | - Thực hiện bài hướng dẫn AWS Backup về:<br>&emsp; + Tạo Backup Vault.<br>&emsp; + Xây dựng Backup Plan.<br>&emsp; + Chọn tài nguyên cần bảo vệ.<br>&emsp; + Lập lịch backup tự động.<br>- Học cách theo dõi trạng thái các backup job. | 27/10/2026 | 27/10/2026 | [AWS Backup Workshop](https://000013.awsfcaj.com/) |
+| 4 | - Khám phá các bước khôi phục dữ liệu từ backup hiện có.<br>- Tìm hiểu Recovery Point và Restore Job.<br>- Học cách xác minh backup và cấu hình thời gian retention. | 28/10/2026 | 28/10/2026 | [AWS Backup Documentation](https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html)<br>[AWS Backup Workshop](https://000013.awsfcaj.com/) |
+| 5 | - Tìm hiểu AWS WAF như một dịch vụ bảo mật ở tầng ứng dụng.<br>- Khảo sát Web ACL và các bộ rule bảo vệ ứng dụng web.<br>- Hiểu cách AWS WAF kiểm tra HTTP và HTTPS traffic đi vào. | 29/10/2026 | 29/10/2026 | [AWS WAF Workshop](https://000026.awsfcaj.com/)<br>[AWS WAF Documentation](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html) |
+| 6 | - Thực hành tạo Web ACL và gắn các rule bảo mật.<br>- Ôn lại các action của AWS WAF:<br>&emsp; + Allow.<br>&emsp; + Block.<br>&emsp; + Count.<br>- Học cách theo dõi request web bị chặn.<br>- Ghi chép và tổng hợp kiến thức chính trong tuần.<br>- Tìm hiểu Amazon GuardDuty bằng cách bật detector cơ bản và xem mục đích của security finding, không thực hiện điều tra nâng cao. | 30/10/2026 | 30/10/2026 | [AWS WAF Workshop](https://000026.awsfcaj.com/)<br>[AWS WAF Documentation](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html)<br>[Amazon GuardDuty](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) |
 
 ---
 
 ### Kết quả đạt được
 
-- Hiểu rõ AWS Backup giúp tự động hóa việc sao lưu và khôi phục dữ liệu trên AWS.
-- Nắm vững các thành phần trọng yếu của AWS Backup:
-  - **Backup Vault:** Kho lưu trữ tập trung các bản sao lưu.
-  - **Backup Plan:** Chính sách định nghĩa lịch trình và quy tắc sao lưu.
-  - **Recovery Point:** Bản sao lưu ghi nhận trạng thái tài nguyên tại một thời điểm cụ thể.
-- Thành thạo quy trình lập Backup Plan, lựa chọn tài nguyên và giám sát tác vụ sao lưu theo hướng dẫn.
-- Nắm được cách thức khôi phục dữ liệu từ bản sao lưu khi xảy ra sự cố.
-- Nhận biết vai trò của AWS WAF trong bảo vệ ứng dụng web bằng cách kiểm tra và sàng lọc yêu cầu truy cập.
-- Làm quen với Web ACL cùng ba hành động xử lý cơ bản: Allow, Block và Count.
-- Hiểu sâu hơn cách kết hợp sao lưu dữ liệu và kiểm soát lưu lượng web để nâng cao độ an toàn cho hệ thống AWS.
+- Hiểu AWS Backup giúp quản lý tập trung việc sao lưu và phục hồi dữ liệu trên AWS.
+- Nắm các thành phần cốt lõi của AWS Backup:
+  - **Backup Vault:** Kho chuyên dụng để lưu và sắp xếp backup.
+  - **Backup Plan:** Policy quy định lịch, rule và thời gian lưu giữ backup.
+  - **Recovery Point:** Bản sao tại một thời điểm, ghi lại trạng thái đã lưu của tài nguyên.
+- Biết cách tạo Backup Plan, chọn tài nguyên và theo dõi backup job qua bài hướng dẫn.
+- Hiểu quy trình phục hồi dữ liệu từ backup khi cần khắc phục sự cố.
+- Nhận biết AWS WAF bảo vệ web application bằng việc kiểm tra và lọc HTTP/HTTPS request.
+- Làm quen với Web ACL và ba action Allow, Block, Count.
+- Hiểu rõ hơn việc kết hợp backup định kỳ với lọc request giúp bảo vệ workload AWS.
