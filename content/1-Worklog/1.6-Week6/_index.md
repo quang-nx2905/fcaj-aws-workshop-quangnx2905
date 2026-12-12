@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.6. </b>"
 ---
 
-# Monitoring Resources and Managing Costs with Amazon CloudWatch and AWS Budgets
+# Monitoring Resources and Managing Costs with Amazon CloudWatch and AWS Budgets — Amazon SNS and AWS CloudTrail
 
 ### Weekly Objectives
 

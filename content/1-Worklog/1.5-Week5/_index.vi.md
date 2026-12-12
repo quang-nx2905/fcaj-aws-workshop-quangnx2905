@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.5. </b>"
 ---
 
-# Quản lý dữ liệu bằng Amazon S3 và Amazon RDS
+# Quản lý dữ liệu bằng Amazon S3 và Amazon RDS — Amazon CloudFront và Amazon DynamoDB
 
 ### Mục tiêu trong tuần
 

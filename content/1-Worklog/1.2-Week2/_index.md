@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.2. </b>"
 ---
 
-# Managing Identities and Permissions with AWS IAM
+# Managing Identities and Permissions with AWS IAM — IAM Access Analyzer and AWS STS
 
 ### Weekly Objectives
 

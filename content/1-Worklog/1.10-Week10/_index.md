@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.10. </b>"
 ---
 
-# Data Analytics and AI Services on AWS
+# Data Analytics and AI Services on AWS — AWS Glue and Amazon QuickSight
 
 ### Weekly Objectives
 

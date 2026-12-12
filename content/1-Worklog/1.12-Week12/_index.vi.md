@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.12. </b>"
 ---
 
-# Củng cố kiến thức, rà soát hệ thống Tindy và hoàn tất báo cáo thực tập
+# Củng cố kiến thức, rà soát hệ thống Tindy và hoàn tất báo cáo thực tập — Amazon Route 53 và AWS Secrets Manager
 
 ### Mục tiêu trong tuần
 

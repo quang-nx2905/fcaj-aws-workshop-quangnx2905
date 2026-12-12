@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.7. </b>"
 ---
 
-# AWS Data Backup and Web Application Protection
+# AWS Data Backup and Web Application Protection — AWS KMS and Amazon GuardDuty
 
 ### Weekly Objectives
 

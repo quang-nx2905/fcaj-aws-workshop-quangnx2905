@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.4. </b>"
 ---
 
-# Thiết kế mạng đám mây bằng Amazon VPC
+# Thiết kế mạng đám mây bằng Amazon VPC — Elastic Load Balancing và VPC Flow Logs
 
 ### Mục tiêu trong tuần
 

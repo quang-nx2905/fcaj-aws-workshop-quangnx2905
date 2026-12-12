@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.2. </b>"
 ---
 
-# Quản trị danh tính và quyền truy cập bằng AWS IAM
+# Quản trị danh tính và quyền truy cập bằng AWS IAM — IAM Access Analyzer và AWS STS
 
 ### Mục tiêu trong tuần
 

@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.5. </b>"
 ---
 
-# Managing Data Storage with Amazon S3 and Amazon RDS
+# Managing Data Storage with Amazon S3 and Amazon RDS — Amazon CloudFront and Amazon DynamoDB
 
 ### Weekly Objectives
 

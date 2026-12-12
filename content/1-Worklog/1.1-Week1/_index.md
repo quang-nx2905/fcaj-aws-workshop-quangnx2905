@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.1. </b>"
 ---
 
-# AWS Foundations and First Steps in Cloud Computing
+# AWS Foundations and First Steps in Cloud Computing — AWS CloudShell and AWS Pricing Calculator
 
 ### Weekly Objectives
 

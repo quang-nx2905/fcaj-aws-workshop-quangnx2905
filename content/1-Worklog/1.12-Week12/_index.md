@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.12. </b>"
 ---
 
-# Consolidating Knowledge, Reviewing Tindy, and Finalizing the Internship Report
+# Consolidating Knowledge, Reviewing Tindy, and Finalizing the Internship Report — Amazon Route 53 and AWS Secrets Manager
 
 ### Weekly Objectives
 

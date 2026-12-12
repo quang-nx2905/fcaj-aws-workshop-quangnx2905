@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.8. </b>"
 ---
 
-# Điện toán serverless với AWS Lambda và Container
+# Điện toán serverless với AWS Lambda và Container — Amazon ECR và Amazon API Gateway
 
 ### Mục tiêu trong tuần
 

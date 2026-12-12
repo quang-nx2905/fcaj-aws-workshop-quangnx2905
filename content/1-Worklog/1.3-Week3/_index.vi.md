@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.3. </b>"
 ---
 
-# Làm việc với máy chủ ảo bằng Amazon EC2
+# Làm việc với máy chủ ảo bằng Amazon EC2 — Systems Manager Session Manager và EC2 Auto Scaling
 
 ### Mục tiêu trong tuần
 

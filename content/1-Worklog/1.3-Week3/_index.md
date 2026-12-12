@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.3. </b>"
 ---
 
-# Working with Virtual Servers through Amazon EC2
+# Working with Virtual Servers through Amazon EC2 — Systems Manager Session Manager and EC2 Auto Scaling
 
 ### Weekly Objectives
 

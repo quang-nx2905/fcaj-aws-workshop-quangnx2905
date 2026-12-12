@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.9. </b>"
 ---
 
-# Tự động hóa triển khai và hạ tầng bằng AWS CloudFormation
+# Tự động hóa triển khai và hạ tầng bằng AWS CloudFormation — AWS CodeBuild và AWS CodePipeline
 
 ### Mục tiêu trong tuần
 

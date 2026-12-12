@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.1. </b>"
 ---
 
-# Bắt đầu tìm hiểu AWS và nền tảng điện toán đám mây
+# Bắt đầu tìm hiểu AWS và nền tảng điện toán đám mây — AWS CloudShell và AWS Pricing Calculator
 
 ### Mục tiêu trong tuần
 

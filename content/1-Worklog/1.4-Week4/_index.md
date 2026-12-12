@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.4. </b>"
 ---
 
-# Designing Cloud Networks with Amazon VPC
+# Designing Cloud Networks with Amazon VPC — Elastic Load Balancing and VPC Flow Logs
 
 ### Weekly Objectives
 

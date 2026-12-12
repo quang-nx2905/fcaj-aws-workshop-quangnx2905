@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.8. </b>"
 ---
 
-# Serverless Computing with AWS Lambda and Containers
+# Serverless Computing with AWS Lambda and Containers — Amazon ECR and Amazon API Gateway
 
 ### Weekly Objectives
 

@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.11. </b>"
 ---
 
-# Optimizing AWS Costs and Consolidating Knowledge
+# Optimizing AWS Costs and Consolidating Knowledge — AWS Compute Optimizer and Cost Anomaly Detection
 
 ### Weekly Objectives
 

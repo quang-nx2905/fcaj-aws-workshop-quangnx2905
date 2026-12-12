@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.7. </b>"
 ---
 
-# Sao lưu dữ liệu và bảo mật ứng dụng web với AWS
+# Sao lưu dữ liệu và bảo mật ứng dụng web với AWS — AWS KMS và Amazon GuardDuty
 
 ### Mục tiêu trong tuần
 

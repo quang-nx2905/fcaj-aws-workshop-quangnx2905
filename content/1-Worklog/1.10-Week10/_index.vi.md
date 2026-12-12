@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.10. </b>"
 ---
 
-# Khám phá dịch vụ phân tích dữ liệu và AI trên AWS
+# Khám phá dịch vụ phân tích dữ liệu và AI trên AWS — AWS Glue và Amazon QuickSight
 
 ### Mục tiêu trong tuần
 

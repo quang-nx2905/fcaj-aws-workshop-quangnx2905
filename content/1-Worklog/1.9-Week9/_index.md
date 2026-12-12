@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.9. </b>"
 ---
 
-# Automating Deployment and Infrastructure with AWS CloudFormation
+# Automating Deployment and Infrastructure with AWS CloudFormation — AWS CodeBuild and AWS CodePipeline
 
 ### Weekly Objectives
 

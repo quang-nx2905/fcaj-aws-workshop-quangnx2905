@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.11. </b>"
 ---
 
-# Tối ưu chi phí AWS và củng cố kiến thức
+# Tối ưu chi phí AWS và củng cố kiến thức — AWS Compute Optimizer và Cost Anomaly Detection
 
 ### Mục tiêu trong tuần
 

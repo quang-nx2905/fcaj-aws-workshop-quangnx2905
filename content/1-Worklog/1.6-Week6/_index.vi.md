@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>1.6. </b>"
 ---
 
-# Theo dõi tài nguyên và quản lý chi phí với Amazon CloudWatch và AWS Budgets
+# Theo dõi tài nguyên và quản lý chi phí với Amazon CloudWatch và AWS Budgets — Amazon SNS và AWS CloudTrail
 
 ### Mục tiêu trong tuần
 
