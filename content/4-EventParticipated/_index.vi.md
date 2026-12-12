@@ -8,7 +8,7 @@ pre: " <b> 4. </b> "
 
 # Các sự kiện đã tham gia trong kỳ thực tập
 
-Trong thời gian thực tập, em đã tham gia hai sự kiện liên quan đến cloud computing, Generative AI, phát triển phần mềm và định hướng nghề nghiệp. Những hoạt động này giúp em liên hệ kiến thức AWS đã học với các bài chia sẻ thực tế, thảo luận kỹ thuật và ví dụ ứng dụng AI.
+Trong thời gian thực tập, em đã tham gia bốn sự kiện liên quan đến cloud computing, Generative AI, phát triển phần mềm và định hướng nghề nghiệp. Những hoạt động này giúp em liên hệ kiến thức AWS đã học với các bài chia sẻ thực tế, thảo luận kỹ thuật và ví dụ ứng dụng AI.
 
 ### [Event 1 — AWS Cloud and AI Day Hanoi 2026](4.1-Event1/)
 
@@ -38,6 +38,15 @@ Buổi kickoff giới thiệu thử thách Buildrathon, mục tiêu, tiêu chí 
 
 AWS Student Community Day Vietnam 2026 là sự kiện cộng đồng dành cho sinh viên quan tâm đến AWS Cloud và Generative AI. Chương trình tạo cơ hội tiếp cận kiến thức thực tế từ các diễn giả, kết nối với những người học và làm công nghệ khác, đồng thời tham gia các hoạt động giao lưu, hỏi đáp và minigame.
 
+### [Event 4 — Trò chuyện cùng Tiến sĩ Werner Vogels: Tương lai của Điện toán đám mây và AI tại Việt Nam](4.4-Event4/)
+
+- **Thời gian:** Thứ Sáu, ngày 02/10/2026
+- **Địa điểm:** Tầng 26, Tòa nhà Bitexco Financial Tower, TP.HCM
+- **Đơn vị tổ chức:** AWS Study Group / First Cloud AI Journey (FCAJ)
+- **Vai trò:** Người tham dự
+
+Buổi trò chuyện tập trung vào nguồn gốc và mô hình kinh tế của AWS, độ tin cậy của các hệ thống quy mô lớn, vai trò của Renaissance Developer và việc phát triển phần mềm có hỗ trợ AI một cách có trách nhiệm. Sự kiện giúp em hiểu rõ hơn về kiến trúc cloud, khả năng phục hồi của hệ thống và tầm quan trọng của việc review, kiểm thử code do AI tạo ra.
+
 ### Giá trị đạt được
 
-Ba sự kiện giúp em hiểu rõ hơn cách cloud và AI được trình bày, triển khai trong thực tế. Đồng thời, em cải thiện khả năng theo dõi các phiên kỹ thuật, chọn lọc ý tưởng có thể áp dụng cho Tindy, mở rộng kết nối cộng đồng và giải thích các quyết định kỹ thuật một cách dễ hiểu.
+Bốn sự kiện giúp em hiểu rõ hơn cách cloud và AI được trình bày, triển khai trong thực tế. Đồng thời, em cải thiện khả năng theo dõi các phiên kỹ thuật, chọn lọc ý tưởng có thể áp dụng cho Tindy, mở rộng kết nối cộng đồng và giải thích các quyết định kỹ thuật một cách dễ hiểu.
