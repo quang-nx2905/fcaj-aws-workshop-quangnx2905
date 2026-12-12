@@ -107,7 +107,7 @@ Nhìn chung, sự kiện mở rộng góc nhìn của em về kiến trúc đám
 
 Các hình ảnh dưới đây ghi lại sự kiện **Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam** vào ngày 2 tháng 10 năm 2026.
 
-{{< site-image src="images/4-EventParticipated/event-4/imageforevent2.jpg" alt="Banner sự kiện trò chuyện cùng Tiến sĩ Werner Vogels" >}}
+{{< site-image src="images/4-EventParticipated/event-4/wernervogels.jpg" alt="Ảnh tập thể tại sự kiện trò chuyện cùng Tiến sĩ Werner Vogels" >}}
 
 {{< site-image src="images/4-EventParticipated/event-4/anhcanhan.jpg" alt="Ảnh cá nhân tại sự kiện trò chuyện cùng Tiến sĩ Werner Vogels" >}}
 

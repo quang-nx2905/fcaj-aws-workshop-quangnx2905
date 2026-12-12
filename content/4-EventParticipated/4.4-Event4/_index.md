@@ -107,7 +107,7 @@ Overall, the event broadened my view of cloud architecture and the technical res
 
 The following photos document the **Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam** on October 2, 2026.
 
-{{< site-image src="images/4-EventParticipated/event-4/imageforevent2.jpg" alt="Fireside Chat with Dr. Werner Vogels event banner" >}}
+{{< site-image src="images/4-EventParticipated/event-4/wernervogels.jpg" alt="Group photo from the Fireside Chat with Dr. Werner Vogels" >}}
 
 {{< site-image src="images/4-EventParticipated/event-4/anhcanhan.jpg" alt="Personal photo from the Fireside Chat event" >}}
 
